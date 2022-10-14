@@ -73,6 +73,41 @@ welcome! just follow me step by step:
 
 - Click `Next`
 
+![IMG](https://www.jea123.tk/OS-Win10-Install-01.png)
+
+- Click `Next`
+
+![IMG](https://www.jea123.tk/OS-Win10-Install-01.png)
+
+- Click `Next`
+
+![IMG](https://www.jea123.tk/OS-Win10-Install-01.png)
+
+- Click `Next`
+
+![IMG](https://www.jea123.tk/OS-Win10-Install-01.png)
+
+- Click `Next`
+
+![IMG](https://www.jea123.tk/OS-Win10-Install-01.png)
+
+- Click `Next`
+
+![IMG](https://www.jea123.tk/OS-Win10-Install-01.png)
+
+- Click `Next`
+
+![IMG](https://www.jea123.tk/OS-Win10-Install-01.png)
+
+- Click `Next`
+
+![IMG](https://www.jea123.tk/OS-Win10-Install-01.png)
+
+- Click `Next`
+
+![IMG](https://www.jea123.tk/OS-Win10-Install-01.png)
+
+
 ### post-Installation
 
 tbd
