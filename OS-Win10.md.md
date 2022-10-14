@@ -73,21 +73,25 @@ WARNING: ensure you have a proper activation code so that you can type in correc
 
 then, just follow me step by step:
 
-1. Click `Next`
+1. localization. select what you need or leave it alone. then Click `Next`
 
 ![IMG](https://www.jea123.tk/img/OS-Win10-Install-01.png)
 
-2. Click `Next`
+2. confirmation for proceeding. Click `Next`
 
 ![IMG](https://www.jea123.tk/img/OS-Win10-Install-02.png)
 
-3. Click `Next`
+3. if you see this, just wait. 
 
 ![IMG](https://www.jea123.tk/img/OS-Win10-Install-03.png)
 
-4. Click `Next`
+4. a list of possible Editions in the Installer. select one. then Click `Next`
 
 ![IMG](https://www.jea123.tk/img/OS-Win10-Install-04.png)
+
+this picture below, just for demostration, is from another Installer)
+
+![IMG](https://www.jea123.tk/img/OS-Win10-Install-04ALT.png)
 
 5. Click `Next`
 
@@ -204,10 +208,6 @@ then, just follow me step by step:
 33. Click `Next`
 
 ![IMG](https://www.jea123.tk/img/OS-Win10-Install-33.png)
-
-24. Click `Next`
-
-![IMG](https://www.jea123.tk/img/OS-Win10-Install-34.png)
 
 ### post-Installation
 
