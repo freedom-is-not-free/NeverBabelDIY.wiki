@@ -69,145 +69,145 @@ welcome! Windows 10 Installer is working now.
 
 WARNING: ensure you have a proper activation code so that you can type in correctly (and then Click `Next`) whenever you see such an image in the course of the Installation:
 
-![IMG](https://www.jea123.tk/img/OS-Win10-Install-00.png)
+![IMG](https://www.jea123.tk/img/OS-Win10-Install-00.png?)
 
 then, just follow me step by step:
 
 1. localization. select what you need or leave it alone. then Click `Next`
 
-![IMG](https://www.jea123.tk/img/OS-Win10-Install-01.png)
+![IMG](https://www.jea123.tk/img/OS-Win10-Install-01.png?)
 
-2. confirmation for proceeding. Click `Next`
+2. confirmation for formal Installation. Click `Next`
 
-![IMG](https://www.jea123.tk/img/OS-Win10-Install-02.png)
+![IMG](https://www.jea123.tk/img/OS-Win10-Install-02.png?)
 
 3. if you see this, just wait. 
 
-![IMG](https://www.jea123.tk/img/OS-Win10-Install-03.png)
+![IMG](https://www.jea123.tk/img/OS-Win10-Install-03.png?)
 
 4. a list of possible Editions in the Installer. select one. then Click `Next`
 
-![IMG](https://www.jea123.tk/img/OS-Win10-Install-04.png)
+![IMG](https://www.jea123.tk/img/OS-Win10-Install-04.png?)
 
-this picture below, just for demostration, is from another Installer)
+this picture below, just for demostration, is from another Installer
 
-![IMG](https://www.jea123.tk/img/OS-Win10-Install-04ALT.png)
+![IMG](https://www.jea123.tk/img/OS-Win10-Install-04ALT.png?)
 
-5. Click `Next`
+5. just check it. then Click `Next`
 
 ![IMG](https://www.jea123.tk/img/OS-Win10-Install-05.png?)
 
 6. Click `Next`
 
-![IMG](https://www.jea123.tk/img/OS-Win10-Install-06.png)
+![IMG](https://www.jea123.tk/img/OS-Win10-Install-06.png?)
 
 7. Click `Next`
 
-![IMG](https://www.jea123.tk/img/OS-Win10-Install-07.png)
+![IMG](https://www.jea123.tk/img/OS-Win10-Install-07.png?)
 
 8. Click `Next`
 
-![IMG](https://www.jea123.tk/img/OS-Win10-Install-08.png)
+![IMG](https://www.jea123.tk/img/OS-Win10-Install-08.png?)
 
 9. Click `Next`
 
-![IMG](https://www.jea123.tk/img/OS-Win10-Install-09.png)
+![IMG](https://www.jea123.tk/img/OS-Win10-Install-09.png?)
 
 10. Click `Next`
 
-![IMG](https://www.jea123.tk/img/OS-Win10-Install-10.png)
+![IMG](https://www.jea123.tk/img/OS-Win10-Install-10.png?)
 
 11. Click `Next`
 
-![IMG](https://www.jea123.tk/img/OS-Win10-Install-11.png)
+![IMG](https://www.jea123.tk/img/OS-Win10-Install-11.png?)
 
 12. Click `Next`
 
-![IMG](https://www.jea123.tk/img/OS-Win10-Install-12.png)
+![IMG](https://www.jea123.tk/img/OS-Win10-Install-12.png?)
 
 13. Click `Next`
 
-![IMG](https://www.jea123.tk/img/OS-Win10-Install-13.png)
+![IMG](https://www.jea123.tk/img/OS-Win10-Install-13.png?)
 
 14. Click `Next`
 
-![IMG](https://www.jea123.tk/img/OS-Win10-Install-14.png)
+![IMG](https://www.jea123.tk/img/OS-Win10-Install-14.png?)
 
 15. Click `Next`
 
-![IMG](https://www.jea123.tk/img/OS-Win10-Install-15.png)
+![IMG](https://www.jea123.tk/img/OS-Win10-Install-15.png?)
 
 16. Click `Next`
 
-![IMG](https://www.jea123.tk/img/OS-Win10-Install-16.png)
+![IMG](https://www.jea123.tk/img/OS-Win10-Install-16.png?)
 
 17. Click `Next`
 
-![IMG](https://www.jea123.tk/img/OS-Win10-Install-17.png)
+![IMG](https://www.jea123.tk/img/OS-Win10-Install-17.png?)
 
 18. Click `Next`
 
-![IMG](https://www.jea123.tk/img/OS-Win10-Install-18.png)
+![IMG](https://www.jea123.tk/img/OS-Win10-Install-18.png?)
 
 19. Click `Next`
 
-![IMG](https://www.jea123.tk/img/OS-Win10-Install-19.png)
+![IMG](https://www.jea123.tk/img/OS-Win10-Install-19.png?)
 
 20. Click `Next`
 
-![IMG](https://www.jea123.tk/img/OS-Win10-Install-20.png)
+![IMG](https://www.jea123.tk/img/OS-Win10-Install-20.png?)
 
 21. Click `Next`
 
-![IMG](https://www.jea123.tk/img/OS-Win10-Install-21.png)
+![IMG](https://www.jea123.tk/img/OS-Win10-Install-21.png?)
 
 22. Click `Next`
 
-![IMG](https://www.jea123.tk/img/OS-Win10-Install-22.png)
+![IMG](https://www.jea123.tk/img/OS-Win10-Install-22.png?)
 
 23. Click `Next`
 
-![IMG](https://www.jea123.tk/img/OS-Win10-Install-23.png)
+![IMG](https://www.jea123.tk/img/OS-Win10-Install-23.png?)
 
 24. Click `Next`
 
-![IMG](https://www.jea123.tk/img/OS-Win10-Install-24.png)
+![IMG](https://www.jea123.tk/img/OS-Win10-Install-24.png?)
 
 25. Click `Next`
 
-![IMG](https://www.jea123.tk/img/OS-Win10-Install-25.png)
+![IMG](https://www.jea123.tk/img/OS-Win10-Install-25.png?)
 
 26. Click `Next`
 
-![IMG](https://www.jea123.tk/img/OS-Win10-Install-26.png)
+![IMG](https://www.jea123.tk/img/OS-Win10-Install-26.png?)
 
 27. Click `Next`
 
-![IMG](https://www.jea123.tk/img/OS-Win10-Install-27.png)
+![IMG](https://www.jea123.tk/img/OS-Win10-Install-27.png?)
 
 28. Click `Next`
 
-![IMG](https://www.jea123.tk/img/OS-Win10-Install-28.png)
+![IMG](https://www.jea123.tk/img/OS-Win10-Install-28.png?)
 
 29. Click `Next`
 
-![IMG](https://www.jea123.tk/img/OS-Win10-Install-29.png)
+![IMG](https://www.jea123.tk/img/OS-Win10-Install-29.png?)
 
 30. Click `Next`
 
-![IMG](https://www.jea123.tk/img/OS-Win10-Install-30.png)
+![IMG](https://www.jea123.tk/img/OS-Win10-Install-30.png?)
 
 31. Click `Next`
 
-![IMG](https://www.jea123.tk/img/OS-Win10-Install-31.png)
+![IMG](https://www.jea123.tk/img/OS-Win10-Install-31.png?)
 
 32. Click `Next`
 
-![IMG](https://www.jea123.tk/img/OS-Win10-Install-32.png)
+![IMG](https://www.jea123.tk/img/OS-Win10-Install-32.png?)
 
 33. Click `Next`
 
-![IMG](https://www.jea123.tk/img/OS-Win10-Install-33.png)
+![IMG](https://www.jea123.tk/img/OS-Win10-Install-33.png?)
 
 ### post-Installation
 
