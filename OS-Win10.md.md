@@ -95,7 +95,7 @@ this picture below, just for demostration, is from another Installer)
 
 5. Click `Next`
 
-![IMG](https://www.jea123.tk/img/OS-Win10-Install-05.png)
+![IMG](https://www.jea123.tk/img/OS-Win10-Install-05.png?)
 
 6. Click `Next`
 
