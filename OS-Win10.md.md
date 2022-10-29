@@ -2,7 +2,7 @@
  
 by ***NeverBabel(writer) & Elsa(tester) & Anna(tester)***  
 License: CC BY-SA https://creativecommons.org/licenses/  
-updated on 23th Oct 2022  
+updated on 29th Oct 2022  
 
 <a name="toc" />
 
@@ -16,7 +16,7 @@ as of 2022, a new Laptop is probably pre-Installed with Windows 10, so you may t
 
 ### means 1: reset the OS
 
-some manufacturers may provide a quick way to reset the OS of your Laptop(***WARNING***: ALL ***DATA*** ON THE DISK WHERE YOUR OS RESIDES WILL BE GONE BY DOING SO; ***BACKUP*** WHAT YOU NEED BEFORE THE RESET), and of coz., you can contact the custome service of your manufacturer to get guide if you need/want to.
+some manufacturers may provide a quick way to reset the OS of your Laptop(***WARNING***: ALL ***DATA*** ON THE DISK WHERE YOUR OS RESIDES WILL BE GONE BY DOING SO; ***BACKUP*** WHAT YOU NEED BEFORE THE RESET), and of coz., you can contact the customer service of your manufacturer to get guide if you need/want to.
 
 ### means 2: reInstall the OS
 
@@ -44,11 +44,18 @@ so I personally recommend Installing Windows 10 yourself.
 
 Download means, (in a network) for one computer to Copy a computer File from another computer
 
-+ [this link][1] is official
++ [official link][1] 
 + or you can Search Online 
 + or you can simply contact Microsoft to retrieve a copy of Windows 10. 
 
-any way, you need to purchase an **Activation Code** from Microsoft. nevertheless, in the case you already have bought a Laptop with Windows 10 pre-Installed(which was already paid by, you know, you the consumer) but you want to Install Windows 10 yourself, can you get the Activation Code - whether from Microsoft or your Laptop manufacturer - for free?
+any way, you need to purchase an Activation Code from Microsoft.
+
+<a name="act-code" />
+
+q: what is **Activation Code**?
+a: Windows is proprietary, so one has to buy it to use it. unlike Hardware, Software is virtual, and could be copied at nearly zero cost, so it is sold in a different way. Microsoft allow people to Download Windows freely([official link][1]), but you must buy an Activation Code to legally use it. you'll see when to use the bought Activation Code in the course of [Installation](#the-i)
+
+nevertheless, in the case you already have bought a Laptop with Windows 10 pre-Installed(which was already paid by, you know, you the consumer) but you want to Install Windows 10 yourself, can you get the Activation Code - whether from Microsoft or your Laptop manufacturer - for free?
 
 [back to toc](#toc)
 
@@ -58,7 +65,7 @@ tbd
 
 [back to toc](#toc)
 
-## Windows 10 - Chapter 3: Burn the Installer into a Bootable Media(like a Bootable Flash Drive)
+## Windows 10 - Chapter 3: Burn the Installer into a USB Flash Drive
 
 **Burn** here means to 'Copy' the Installer to the Flash Drive. Since OS is a special Software, it has to be 'Copied' by a special app, like [Rufus](App-Rufus.md)
 
@@ -66,7 +73,7 @@ once this process is done, the Flash Drive will later be recognized as a Bootabl
 
 [back to toc](#toc)
 
-## Windows 10 - Chapter 4: Install the OS from the Bootable Media(like a Bootable Flash Drive) just made
+## Windows 10 - Chapter 4: Install the OS from the USB Flash Drive just made
 
 I divide the Installation process into 3 parts: 
 
@@ -76,21 +83,17 @@ I divide the Installation process into 3 parts:
 
 let's dive in!
 
-### Windows 10 - Chapter 4.1: pre-Installation
-
-<a name="pre-i" />
+### Windows 10 - Chapter 4.1: pre-Installation <a name="pre-i" />
 
 tbd SEE BIOS
 
 [back to toc](#toc)
 
-### Windows 10 - Chapter 4.2: the Installation
-
-<a name="the-i" />
+### Windows 10 - Chapter 4.2: the Installation <a name="the-i" />
 
 welcome! Windows 10 Installer is working now, finally.
 
-***CAUTION***: in the course of the Installation, if you see such an image below,   just follow its instructions. after dealing with **Activation Code(aka. product key)**, Click `Next`:
+***CAUTION***: in the course of the Installation, if you see such an image below, just follow its instructions. after dealing with **[Activation Code(aka. product key)](#act-code)**, Click `Next`:
 
 ![IMG](https://www.jea123.tk/img/OS-Win10-Install-00.png?)
 
@@ -102,6 +105,8 @@ then, just follow me step by step:
 
 ![IMG](https://www.jea123.tk/img/OS-Win10-Install-01.png?)
 
+PS: one might laught her head off that "your language is not in the list". God, please forgive people like her, for they don't what they're doing. there're so many different languages in the world: as long as two men couldn't literally understand what the other is speaking, they're speaking two different languages, even the two languages are called 'dialects' (due to propaganda by the state or the msm(main stream media) etc)
+
 (2.) **confirmation** for formal Installation. Click `Install now`
 
 ![IMG](https://www.jea123.tk/img/OS-Win10-Install-02.png?)
@@ -110,7 +115,7 @@ if you see this, just wait.
 
 ![IMG](https://www.jea123.tk/img/OS-Win10-Install-02POST.png?)
 
-(3.) a list of possible **Editions** in the Installer. select one. then Click `Next`
+(3.) a list of possible **Editions** in the Installer. select one [you've bought](#act-code)(different Editions are of different price). then Click `Next`
 
 ![IMG](https://www.jea123.tk/img/OS-Win10-Install-03.png?)
 
@@ -118,7 +123,7 @@ this screenshot below, from another Installer of Windows 10, also demostrated th
 
 ![IMG](https://www.jea123.tk/img/OS-Win10-Install-03ALT.png?)
 
-(4.) **license**: just Check `I accept the license terms` for otherwise you can't proceed. then Click `Next`
+(4.) **license**: just Check `I accept the license terms` (by Clicking the small square just left to it) for otherwise you can't proceed. then Click `Next`
 
 ![IMG](https://www.jea123.tk/img/OS-Win10-Install-04.png?)
 ![IMG](https://www.jea123.tk/img/OS-Win10-Install-04MOD.png?)
@@ -128,11 +133,17 @@ this screenshot below, from another Installer of Windows 10, also demostrated th
 ![IMG](https://www.jea123.tk/img/OS-Win10-Install-05.png?)
 ![IMG](https://www.jea123.tk/img/OS-Win10-Install-05MOD.png?)
 
+Note: the Disk we've prepared hasn't been used yet
+
 (6.) the only item highlighted in blue is the **Disk** where our Windows 10 is to be Installed. (***LAST WARNING***: ALL ***DATA*** ON THIS DISK WILL BE GONE BY DOING SO; ***BACKUP*** WHAT YOU NEED BEFORE THE RESET). ready? then Click `Next`
 
 ![IMG](https://www.jea123.tk/img/OS-Win10-Install-06.png?)
 
+Note: the Disk we've prepared is being used from now on
+
 (7.) just wait. since this is the main process of the Installation, it may take some time(from minutes to hours, depending on how fast your PC, esp. the Disk, is), you may take a cup of coffee :)
+
+PS: I call it the main process because this is when Windows is Installed and is the most time costing. 
 
 ![IMG](https://www.jea123.tk/img/OS-Win10-Install-07.png?)
 
@@ -146,9 +157,11 @@ this screenshot below, from another Installer of Windows 10, also demostrated th
 
 (9.) unless you need a special `keyboard layout`, otherwise just Click `Yes`
 
+PS: you needn't know what 'keyboard layout" means
+
 ![IMG](https://www.jea123.tk/img/OS-Win10-Install-09.png?)
 
-(10.) unless you need a `second keyboard layout`, otherwise just Click `Skip`
+(10.) you don't need a `second keyboard layout`, so just Click `Skip`
 
 ![IMG](https://www.jea123.tk/img/OS-Win10-Install-10.png?)
 
@@ -160,10 +173,10 @@ but if you see this, it means your **network** is ***NOT*** connected. and you c
 
 ![IMG](https://www.jea123.tk/img/OS-Win10-Install-11ALT.png?)
 
-then you can:
+then you can try Clicking one of the two Buttons (I personally prefer the 1st one)
 
-+ Click `Connect now` to retry
-+ or Click `Continue with limited setup`, which is also OK
+1. Click `Continue with limited setup`
+2. Click `Connect now` to retry
 
 ![IMG](https://www.jea123.tk/img/OS-Win10-Install-11ALT2.png?)
 
@@ -245,115 +258,171 @@ welcome! now Windows 10 is **Installed** and ready for use, although we can [**u
 
 [back to toc](#toc)
 
-### Windows 10 - Chapter 4.3: post-Installation
-
-<a name="post-i" />
+### Windows 10 - Chapter 4.3: post-Installation <a name="post-i" />
 
 ---
 
 <a name="update" />
 
-**update** Windows 10
+**update**
 
-tbd
+the 1st thing we need to do after the Installation is to Update the OS because our OS Installer may not be the latest:
+
+***CAUTION BEGIN***  
+
+a network connection is required to Update Windows.  
+but for a Laptop today, its Wirelss Adapter may not work properly if the Laptop is newer than your OS Installer.  
+the solution is to Update the the Driver of the Wirelss Adapter.  
+but, have you found something? - yes, this is a dead loop.  
+luckily, the Wired Adapter works well, usallly.  
+so the true solution is to Update in a Wired way.  
+once your Laptop is Updated to latest, your Wirelss Adapter should, normally, work well now.
+
+***CAUTION END***
+
+(1.) type in `update` in the Search Box, then Click `Check for updates` <a name="update-1" />
+
+![IMG](https://www.jea123.tk/img/OS-Win10-Configure-Update-1.png)
+
+(2.) if you see `You're not up to date`, Click `Check for updates`
+
+![IMG](https://www.jea123.tk/img/OS-Win10-Configure-Update-2.png)
+
+(3.) you will then see something like `Checking for updates...`
+
+![IMG](https://www.jea123.tk/img/OS-Win10-Configure-Update-3.png)
+
+(4.) when you see all `Status` are `Pending restart`, Click `Restart now`. (here in this Screenshot below, one `Status` is `Downloading - 84%`, so be patient, wait)
+
+![IMG](https://www.jea123.tk/img/OS-Win10-Configure-Update-4.png)
+
+(5.) once restarted and then you're in Windows again, repeat [step 1](#update-1). then if you see `You're up to date`, it's done; otherwise repeat the steps
+
+![IMG](https://www.jea123.tk/img/OS-Win10-Configure-Update-5.png)
 
 ---
 
 [back to toc](#toc)
 
-## Windows 10 - Chapter 5: Configure the OS
+## Windows 10 - Chapter 5: Configure the OS <a name="configure" />
 
-<a name="configure" />
-
-here we are to Configure Windows 10, and after that(about 5 minutes) you'll quickly know, in practice, what 'Configure' means.
-
-first, we'll inspect if the [**Hardwares**](#cfg-hw) are working porperly. usually, they're audio, video, and network(wired/wireless).
-
-next, we'll Configure the [**Taskbar**](#cfg-tb). Taskbar is the bottom bar on the Desktop of Windows 10. it's called 'Taskbar' because in the computer world, a task roughly means an opened app and Taskbar is where the icons of the opened apps stay.
-
-in the end, we'll Configure [**other**](#cfg-other) useful Options
+here we are to Configure Windows 10, and after that(about 5 minutes) you'll quickly know, from practice, what 'Configure' means.
 
 let's start!
 
-### Windows 10 - Chapter 5.1: Configure the OS: Hardware
+### Windows 10 - Chapter 5.1: Configure the OS: Hardware <a name="cfg-hw" />
 
-<a name="cfg-hw" />
-
----
-
-audio:
-
-![IMG](https://www.jea123.tk/img/OS-Win10-Configure-Hardware-audio?) 
+first, we'll inspect if the **Hardwares** are working porperly.  
+usually, they're **audio**, **video**, and **network**(Wired/Wireless).  
+if any of them does ***NOT*** work well, the first thing to do is to **[Update](#update)** (its **Driver**)
 
 ---
 
-video:
+**audio**: Click on the Icon(an image representing a Program etc.) of the loudspeakers, then Click the small volume bar. normally, you will hear a sound, which indicates that audio is OK.
 
-![IMG](https://www.jea123.tk/img/OS-Win10-Configure-Hardware-video?) 
-
-![IMG](https://www.jea123.tk/img/OS-Win10-Configure-Hardware-video2?) 
+![IMG](https://www.jea123.tk/img/OS-Win10-Configure-Hardware-audio.png) 
 
 ---
 
-network:
+**video**: if your screen isn't flickering, it's likely that video is OK. 
+
+---
+
+**network**: just try accessing a well-know Website in a browser
 
 ---
 
 [back to toc](#toc)
 
-### Windows 10 - Chapter 5.2: Configure the OS: Taskbar
+### Windows 10 - Chapter 5.2: Configure the OS: Taskbar <a name="cfg-tb" />
 
-<a name="cfg-tb" />
+next, we'll Configure the [**Taskbar**](#cfg-tb).
 
-![IMG](https://www.jea123.tk/img/OS-Win10-Configure-Taskbar?) 
+Taskbar is the bottom bar on the Desktop of Windows 10. it's called 'Taskbar' because in the computer world, a task roughly means an opened app and Taskbar is where the Icons of the opened apps stay.
 
-![IMG](https://www.jea123.tk/img/OS-Win10-Configure-Taskbar-news?) 
+![IMG](https://www.jea123.tk/img/OS-Win10-Configure-Taskbar.png) 
 
-![IMG](https://www.jea123.tk/img/OS-Win10-Configure-Taskbar-newsMOD?)
+(1.) [optional] turn off `News`, which is very annoying:
+
+![IMG](https://www.jea123.tk/img/OS-Win10-Configure-Taskbar-newsPRE.png) 
+
+Right-Click anywhere blank on the Taskbar,  
+then in the Context Menu, Move mouse to `News and interests`  
+then in the Secondary Menu, Click `Turn off`
+
+![IMG](https://www.jea123.tk/img/OS-Win10-Configure-Taskbar-news.png) 
+
+now it's gone:
+
+![IMG](https://www.jea123.tk/img/OS-Win10-Configure-Taskbar-newsMOD.png)
+
+(2.) [optional] turn off `Cortana`, which is against your ***PRIVACY***(like ***Voice Recognization***):
+
+Right-Click anywhere blank on the Taskbar,  
+then in the Context Menu, Uncheck `Show Cortana button` by Clicking it
+
+![IMG](https://www.jea123.tk/img/OS-Win10-Configure-Taskbar-Cortana.png)
+
+now it's gone:
  
-![IMG](https://www.jea123.tk/img/OS-Win10-Configure-Taskbar-Cortana?)
- 
-![IMG](https://www.jea123.tk/img/OS-Win10-Configure-Taskbar-CortanaMOD?) 
+![IMG](https://www.jea123.tk/img/OS-Win10-Configure-Taskbar-CortanaMOD.png) 
 
-![IMG](https://www.jea123.tk/img/OS-Win10-Configure-Taskbar-Search?) 
+(3.) [optional] show `Search Icon` instead of `Search Box`, which uses up too much space of the Taskbar:
 
-![IMG](https://www.jea123.tk/img/OS-Win10-Configure-Taskbar-SearchMOD?) 
+Right-Click anywhere blank on the Taskbar,  
+then in the Context Menu, Move mouse to `Search`  
+then in the Secondary Menu, Click `Show search icon`
 
-![IMG](https://www.jea123.tk/img/OS-Win10-Configure-Taskbar-SearchMODALT?) 
+![IMG](https://www.jea123.tk/img/OS-Win10-Configure-Taskbar-Search.png) 
 
-![IMG](https://www.jea123.tk/img/OS-Win10-Configure-Taskbar-TaskView?) 
+now the Search Box is gone and only the Search Icon is here:
 
-![IMG](https://www.jea123.tk/img/OS-Win10-Configure-Taskbar-TaskViewMOD?) 
+![IMG](https://www.jea123.tk/img/OS-Win10-Configure-Taskbar-SearchMOD.png) 
 
-![IMG](https://www.jea123.tk/img/OS-Win10-Configure-Taskbar-Email?) 
+(4.) [optional] hide the Icon of `Task View` if you would rather use the Hotkey `WIN + TAB`:
 
-![IMG](https://www.jea123.tk/img/OS-Win10-Configure-Taskbar-EmailMOD?) 
+Right-Click anywhere blank on the Taskbar,  
+then in the Context Menu, Uncheck `Show Task View button` by Clicking it
 
-![IMG](https://www.jea123.tk/img/OS-Win10-Configure-Taskbar-OneDrive?) 
+![IMG](https://www.jea123.tk/img/OS-Win10-Configure-Taskbar-TaskView.png) 
 
-![IMG](https://www.jea123.tk/img/OS-Win10-Configure-Taskbar-OneDrive2?) 
+now it's gone:
 
-![IMG](https://www.jea123.tk/img/OS-Win10-Configure-Taskbar-OneDrive3?) 
+![IMG](https://www.jea123.tk/img/OS-Win10-Configure-Taskbar-TaskViewMOD.png) 
 
-![IMG](https://www.jea123.tk/img/OS-Win10-Configure-Taskbar-OneDrive4?) 
+(5.) [optional] Unpin `Email` if you don't use Email Clients much:
 
-![IMG](https://www.jea123.tk/img/OS-Win10-Configure-Taskbar-OneDrive5?) 
+Right-Click on the Icon of Email,  
+then in the Context Menu, Click `Unpin from Taskbar`
 
-![IMG](https://www.jea123.tk/img/OS-Win10-Configure-Taskbar-OneDrive6?) 
+![IMG](https://www.jea123.tk/img/OS-Win10-Configure-Taskbar-Email.png) 
 
 [back to toc](#toc)
 
-### Windows 10 - Chapter 5.3: Configure the OS: others
+### Windows 10 - Chapter 5.3: Configure the OS: others <a name="cfg-other" />
 
-<a name="cfg-other" />
-
-![IMG](https://www.jea123.tk/img/OS-Win10-Configure-FS1?) 
-
-![IMG](https://www.jea123.tk/img/OS-Win10-Configure-FSMOD?) 
+in the end, we'll Configure other useful Options:
 
 ---
 
-***ADVANCED BEGIN***
+<a name="cfg-fs" />
+
+for ***SECURITY*** reason, I strongly recommend you turn on `File name extensions` and `Hidden items`:
+
+(1.) launch Windows Explorer (a Shortcut is to press the Hotkey `WIN + E`)
+
+(2.1) Click `View`, then Check `File name extensions` by Clicking on the small square just left to it  
+(2.2) Click `View`, then Check `Hidden items` by Clicking on the small square just left to it
+
+![IMG](https://www.jea123.tk/img/OS-Win10-Configure-FS1.png) 
+
+(3.) Click `View` to Verify the two are Checked
+
+![IMG](https://www.jea123.tk/img/OS-Win10-Configure-FS1MOD.png) 
+
+---
+
+***ADVANCED BEGINs*** (**ignore** this section if you're a beginner)
 
 + `Rename` PC
 + ***NO*** `Remote Assistance`
@@ -361,7 +430,7 @@ network:
     + ***NO*** `System Protection`/`System Restore` 
     + (CLI in Admin Mode): `powercfg /h off`
 
-***ADVANCED END***
+***ADVANCED ENDs***
 
 ---
 
