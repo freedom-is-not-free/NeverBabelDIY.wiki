@@ -2,7 +2,7 @@
  
 by ***NeverBabel(writer) & Elsa(tester) & Anna(tester)***  
 License: CC BY-SA https://creativecommons.org/licenses/  
-updated on 23th Oct 2022  
+updated on 29th Oct 2022  
 
 <a name="toc" />
 
@@ -25,9 +25,10 @@ q: are you making basic grammar mistakes? you don't begin a sentence capitalized
 a: this is the intentional **style** of this technical blog: (almost) all words are lowercase except for:
 
 1. proper names
-2. computer terms(unless they are already widely used by common people and are even known well by a newcomer)
+2. computer jargon(unless they are already widely used by common people and are even known well by a newcomer)
 
 ---
+
 q: **what** is this tutorial about? 
  
 a: to teach to Install & Configure & use [Softwares](#sw):
@@ -49,9 +50,7 @@ a:
 
 q: what is **Hardware/Software/OS/Install/Configure**?  
 
-a:
-
-<a name="hw" />
+a: <a name="hw" />
 
 **Hardware**, in computers, means something you can touch  
 <u>**e.g.**</u>: a smartphone, its screen, its loudspeaker(s); a keyboard, a mouse;
@@ -167,9 +166,7 @@ last but not least: my advice on how to master this tutorial: ***use in daily li
 
 [back to toc](#toc)
 
-## chapter 1: Windows
-
-<a name="win" />
+## chapter 1: Windows <a name="win" />
 
 1. [Install(&Update) & Configure **Windows**](OS-Win10.md) 
 2. Install & Configure **Drivers**, if necessary
@@ -177,9 +174,7 @@ last but not least: my advice on how to master this tutorial: ***use in daily li
 
 [back to toc](#toc)
 
-## chapter 2: GNU/Linux (you can try if you are ***NOT*** an absolute beginner)
-
-<a name="linux" />
+## chapter 2: GNU/Linux (you can try if you are ***NOT*** an absolute beginner) <a name="linux" />
 
 1. Install(&Update) & Configure **GNU/Linux**
 2. Install & Configure **Drivers**, if necessary
