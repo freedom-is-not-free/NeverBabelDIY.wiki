@@ -2,7 +2,7 @@
  
 by ***NeverBabel(writer) & Elsa(tester) & Anna(tester)***  
 License: CC BY-SA https://creativecommons.org/licenses/  
-updated on 16th Oct 2022  
+updated on 29th Oct 2022  
 
 <a name="toc" />
 
@@ -38,11 +38,15 @@ updated on 16th Oct 2022
 
 ![IMG](https://www.jea123.tk/img/App-Rufus-DL-1.png)
 
-once done, the `.exe` File(`rufus-3.20.exe`) should be under such a Path:  
+once done, the `.exe` File(`rufus-3.20.exe`) should be under such a **Path**:  
 *`C:\Users\YOUR-USERNAME\Downloads\`*
+
+***NOTE***: if you only see `rufus-3.20`, that's probably because its Extension is hidden, and it could be shown by doing [this](OS-Win10.md#cfg-fs)
     
 <u>**e.g.**</u> your username is 'BidenCurve', then the Path is:  
 *`C:\Users\BidenCurve\Downloads\`*
+
+PS: '\' is the "Path Separator" in Windows
 
 ![IMG](https://www.jea123.tk/img/App-Rufus-DL-2.png)
  
@@ -50,6 +54,12 @@ once done, the `.exe` File(`rufus-3.20.exe`) should be under such a Path:
 
 by the way, if you're using GNU/Linux to Download, then the `.exe` File should be under such a Path:  
 *`/home/YOUR-USERNAME/Downloads/`*
+
+PS: '/' is called "Path Separator" in GNU/Linux
+
+PS: you may ask why '\' and '/' if you're inquisitive? why not just '/', as '/' was used as "Path Separator" much earlier than '/'? I guess that's because Microsoft wanted to be different :)
+
+---
     
 [back to toc](#toc)
 
@@ -73,7 +83,9 @@ needn't
 
 ## Rufus- Chapter 5: use
 
-first of all, **plug** the prepared USB Flash Drive into a USB Port of the PC (better **USB 2.0**, which is ***NOT*** painted in **blue**; better **without a USB cable**; better a **rear instead of a front** Port if your PC is a Desktop one).
+---
+
+first of all, **plug** the prepared USB Flash Drive into a USB Port of the PC (better **USB 2.0**, which is ***NOT*** painted in **blue**, the color for USB 3; better **without an extended USB cable**; better a **rear instead of a front** Port if your PC is a Desktop one).
 
 <u>**e.g.**</u> I use a USB Flash Drive Labeled `FLA_D_WIN`, and you can see it's Mounted as D:(Drive D)
 
@@ -129,9 +141,17 @@ after some seconds(or minutes), there pops a Dialog displaying the Checksums/Has
 usually there should be nothing wrong.  
 Click `OK`
 
+(4) if your PC is too old, `GPT` should be adjust to `MBR` while `UEFI` should be adjust to `BIOS`:
+
+but how to know that your PC is too old? one method is:
+
+when you're Installing OS, you see some Screenshot like this:
+
+ tbd 
+
 ![IMG](https://www.jea123.tk/img/App-Rufus-Run-3b.png)
   
-(4.) Click `START`
+(5.) Click `START`
 
 ![IMG](https://www.jea123.tk/img/App-Rufus-Run-4.png)
 
@@ -147,7 +167,7 @@ just wait for some minutes to some tens of minutes
 
 ![IMG](https://www.jea123.tk/img/App-Rufus-Run-4d.png)
 
-(5.) when you see `READY` highlighted in green, it's done. (if any Dialog appears, Click `Close`). Click `CLOSE`, which is right next to `START`
+(6.) when you see `READY` highlighted in green, it's done. (if any Dialog appears, Click `Close`). Click `CLOSE`, which is right next to `START`
 
 ![IMG](https://www.jea123.tk/img/App-Rufus-Run-5.png)
 
@@ -155,9 +175,10 @@ and now you can see the USB Flash Drive is reLabeled and is used much of its Spa
 
 ![IMG](https://www.jea123.tk/img/App-Rufus-Run-5POST.png)
 
-
 ---
 
 last but not least, don't forget to **safely remove** your Flash Drive(there are multiple means to achieve this)
+
+---
 
 [back to toc](#toc)
