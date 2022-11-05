@@ -1,0 +1,621 @@
+# DIY the Software System of your PC - terms
+ 
+by ***NeverBabel(writer) & Elsa(tester) & Anna(tester)***  
+License: CC BY-SA https://creativecommons.org/licenses/  
+updated on 16th Oct 2022  
+
+<a name="toc" />
+
+[toc]
+
+## terms
+
+(tbd) examples
+
+### App <a name="app" />
+
+App = Applicaion
+
+<u>**e.g.**</u> Firefox 
+
+[back to toc](#toc)
+
+### Browser <a name="browser" />
+
+Browser = Web Browser: an App to surf on Internet  
+
+<u>**e.g.**</u> 
+
++ Firefox
++ Chromium
+
+PS: there are other kinds Browsers, like a File Browser, yet Browser alone usually means a Web Browser
+
+[back to toc](#toc)
+
+### Command <a name="command" />
+
+a Command is:
+
++ an app name: like `firefox`
+
+[back to toc](#toc)
+
+### Configure/Configuration <a name="configure" />
+
+Configure(verb)/Configuration(noun) = Set(verb)/Setting(noun) = Option(noun) = Preference(noun) (for 99+% of the time)  
+
+it means to let Software work as you Command, as long as the author of the Software provides those Commands
+
+<u>**e.g.**</u> when you change your password, you Configure 
+
+[back to toc](#toc)
+
+### Context Menu <a name="context-menu" />
+
+the Menu that appears when you Right-Click
+
+[back to toc](#toc)
+
+### Copy/Cut/Paste <a name="cp" />
+
+for Copy/Cut/Paste Text, SEE:
+
++ [Copy inside a Terminal](OS-Win10.md#term-copy)
+
+for Copy/Cut/Paste File(s), SEE [basic File operations](App-WindowsExplorer.md) (tbd)
+
+[back to toc](#toc)
+
+### Disk <a name="disk" />
+
+a Disk is where computer Files reside. let me use similarity to help explain:
+
++ a **Disk** is like a hotel
++ **Partition** to Disk is like room to house.  
++ **Format** to Partition is like refurbish to room.  
++ **Mount** to Partition is like number to room (like Room 106)
+  
+so a Disk has to be **Part**ed then **Format**ted then **Mount**ed *before use*.
+
+more words about Mount: a Disk Partition must be given a Path to use - this is Mount
+
+<u>**e.g.**</u> of Mount:
+
++ (in GNU/Linux) `/`
++ (in Windows) `C:`(read as "Drive C")
+ 
+[back to toc](#toc)
+
+### Dir <a name="dir" />
+
+Dir = Directory = Folder
+ 
+a Dir is a special File for it's able to contains other Files.  
+
+refer to [Basic File Operations](App-WindowsExplorer.md tbd)
+
+[back to toc](#toc)
+
+### Distribution <a name="distribution" />
+
+as *GNU/Linux* is free, it has many Distributions:
+
++ Debian, Ubuntu, Tails(Live)
++ Federa, CentOS
++ OpenSUSE
++ Arch
++ Gentoo
++ LFS
++ Alphine, Puppy, Tinycore
++ Queos, Whonix(2 VMs)
++ BackTrack(for Hackers)
+
+[back to toc](#toc)
+
+### Download <a name="download" />
+
+Download simply means to Copy File(s) from another computer to the one you're using via network
+
+[back to toc](#toc)
+
+### Edition <a name="edition" />
+
+[back to toc](#toc)
+
+### Execute/Executable <a name="execute" />
+
+Execute: roughly means Run
+
+[back to toc](#toc)
+
+### Extension <a name="extension" />
+
+the last part(after the last dot '.') of the name of a File.  
+
+it tells what Type/Format the File is.  
+
+<u>**e.g.**</u> the Extension of a File named 'Readme.txt' is 'txt', so 'Readme.txt' is a Text File.
+
+more words about Extension: Extension may be changed on purpose, but the File Type/Format doesn't change.
+
+<u>**e.g.**</u> 'Readme.txt' is Renamed to 'Readme.ext', but it's still a Text File, although people may be confused.
+
+[back to toc](#toc)
+
+### File <a name="file" />
+
+refer to [Basic File Operations](App-WindowsExplorer.md tbd)
+
+[back to toc](#toc)
+
+### File Format <a name="file-format" />
+
+SEE [Extension](#extension)
+
+[back to toc](#toc)
+
+### FS <a name="fs" />
+
+FS = File System  
+
+[back to toc](#toc)
+
+### Format(noun) <a name="format-n" />
+
+Format = [File Format](#file-format)
+
+[back to toc](#toc)
+
+### Format(verb) <a name="format-v" />
+
+SEE [Disk](#disk)
+
+[back to toc](#toc)
+
+### FOSS <a name="foss" />
+
+FOSS = Free and Open-Source Software
+
+[back to toc](#toc)
+
+### Free Software <a name="free" />
+
+Free Software is Open-Source whilist Open-Source is ***NOT necessarily*** Free Software
+
+[back to toc](#toc)
+
+### CLI
+
+CLI = Command Line Interface  
+
+opposite of GUI. 
+
+you can take CLI as "a black box" where you type Commands like `ls`  
+
+### GUI <a name="gui" />
+
+GUI = Graphics User Interface
+
+opposite of CLI
+
+[back to toc](#toc)
+
+### Hardware <a name="hardware" />
+
+Hardware, in computers, means something you can touch 
+ 
+<u>**e.g.**</u>: 
+
++ a smartphone
++ its screen
++ its loudspeaker(s)
++ a keyboard
++ a mouse
++ a Flash Drive, etc. 
+
+[back to toc](#toc)
+
+### Hash/Checksum
+
+<a name="hash" />
+
+Hash is the digest of some data, like a File.  
+If two Files share the same Hash, they probably are the same File in practice; but if **not**, they must be different Files.
+
+<u>**e.g.**</u> Bob sends Alice a big File whose Hash is `12345678`. Alice receives the File and verify if its Hash is `12345678`.
+
+[back to toc](#toc)
+
+### Install/Uninstall <a name="install" />
+
+Install a Software is like inviting that Software into your OS so that later it can be used. 
+ 
+sometimes an Installer is also called **Setup**
+
+and below is a brief **history** of Install:
+
+**Stone Age**: in the ancient time of computers, to Install a Software was as easy as an pie:  
+**Copy/Download** the File(s) of the Software
+
+**Bronze Age**: then people found it more convenient to Download the Files in **Packed** form(tbd) 7-Zip) 
+
+Stone Age and Bronze Age are primitive, but the main ***SECURITY/PRIVACY*** risk is ONLY (apart from the possible risk from the original Program):  
+the Files are tampered in the course of Downloading
+ 
+**Iron Age**: as Softwares were getting more and more sophisticated, people began to use Installers to help Intall.
+ 
+(an **Installer** is essentially an Executable File that Install(like Copying Files of the Software) (semi-)automatically if Executed)
+
+**Silver Age**: sometimes the Installer itself is **Packed** again to reduce File Size
+
+***SECURITY/PRIVACY*** risk: Stone Age and Bronze Age reduce some transparency of the course of Installation
+
+**Golden Age**: you just need to know the name(or even just part of it, like a keyword) of an app, then Search it in an **app Repository** like "App Store" or "Google Play", then Click 'Install' and wait to be told it's Installed.
+
+so what happend in this process? let's autopsy it: it's barely a combination of the traditional three-step Iron/Silver way of Installtion: 
+ 
++ Search Online the official Website, then go to its Homepage (or Download Page)
++ Download the Installer
++ Install
++ (optional) Delete the Installer
+
+it's convenient, but when it comes to ***MONOPOLY***, its dangerous because your ***FREEDOM of CHOICE*** is being threatened, <u>**e.g.**</u>
+
++ Apple removed a VPN from its "App Store"
++ Google removed an IM from its "Google Play"
++ etc.
+
+if you're thinking, you might ask: even that happens, people could still Download & Install manually, right?
+
+the answer is: many (if not most) app providers (esp. smartphone apps) do ***NOT*** have their own Websites nowadays for such reasons:
+
++ save money
++ save time
++ save energy
++ sloth
++ etc.
+
+anyway, if most people just know the Golden Age way of use an App, then it seems this is inevitalbe. **I hope I'm wrong**.
+
+well, what is the next Age?  
+
+maybe **Diamond Age**: like GNU/Linux. in GNU/Linux, ***any Age*** is welcome and is well-supported and people know that, so ***NO MONOPOLY***
+
+maybe **Shithole Age**: without your knowing and consent, all kinds of Softwares are already in your computer/smartphone/etc, and retrieve/do whatever they want; and you are not even allowed to complain because that is hate speech and thus you are committing hate crime so now you are the enemy of the state/public
+
+maybe **Cloud/Hell Age**: you needn't Install an app at all. all you need is a network Link to use a particular app. sounds perfect? i'm skeptical unless the old ways also exist widespread.
+
+PS: I invented the ages names myself, so they're not conventional names.
+
+[back to toc](#toc)
+
+### Mount <a name="mount" />
+
+SEE [Disk](#disk)
+
+[back to toc](#toc)
+
+### Offline <a name="offline" />
+
+Offline means your computer is disconnected from network
+
+opposite of Online
+
+[back to toc](#toc)
+
+### Online <a name="online" />
+
+Online means your computer is connected to network
+
+opposite of Offline
+
+[back to toc](#toc)
+
+### Open-Source <a name="open-source" />
+
+SEE [FOSS](#foss)
+
+[back to toc](#toc)
+
+### Option <a name="option" />
+
+Option(noun) = Configure(verb)/Configuration(noun)
+
+[back to toc](#toc)
+
+### OS <a name="os" />
+
+OS = Operating System  
+
+it's a (special) Software.   
+
+here are some <u>**examples**</u> to help you understand what OS is. 
+
++ if you have a new smartphone, you're already having inside it an OS(**iOS** for iPhones, **Android** otherwise) that is Running since the smartphone is powered on. 
++ if a laptop, then probably **macOS** for iMac, or **Windows** for PC. 
++ if a non-laptop PC that is DIYed, then Install yourself **GNU/Linux**([here][1] is the story behind this name) or **Windows**
++ most OSes come with some *pre-Installed(aka. Integrated/Built-in)* **apps** <u>**e.g.**</u>> the Phone app, the Message app, the Email app, the IM(acronym for "Instant Message") app, the Browser app, the Camera app, the Image Viewer app, the Sound Recorder app, the Audio Player app, the Video Player App, etc. 
++ ***IMPORTANT*** even *pre-Installed* **apps** are ***NOT*** part of an OS, they were just *pre-Installed* for lazy people(here 'lazy' is a neutral word) 
++ OS Runs *before* any app, so it's usually the first Software to Install if not yet
++ OS doesn't stop Running until shut down
++ when you change something like your password, you are using OS;
++ when you Install/Uninstall an app, you are using OS; 
++ when you launch/quit an app, you are using OS; 
++ when you switch from one app to another, you are using OS
++ etc.	
++ OS also helps apps use *Hardware*s properly, <u>**e.g.**</u> when you watch some video on a Website with a Browser, your Browser is using Hardwares like network, screen, loudspeakers, etc., all of which well managed by OS.
+
+here are some <u>**examples**</u> of the mainstream OSes, as of 2022:
+  
++ GNU/Linux is an OS on PC, and GNU/Linux is like a free country(you have a word on both private and public affaris)
++ Windows is an OS on PC, and Windows is like a authoritarian country(you have a word on private but not public affaris)
++ macOS is an OS on PC, and macOS is like a totalitarian country(you have a word on neither private nor public affaris)
++ Android is an OS on smartphone, and Android is like a authoritarian country
++ iOS is an OS on smartphone, and iOS is like a totalitarian country 
+
+[back to toc](#toc)
+
+### Path <a name="path" />
+
+Path is the address of a computer File. <u>**e.g.**</u> 
+
++ `/home/debian/` is a Path in Linux
++ `C:\Users\Windows\` is a Path in Windows
+
+PS: `/` or `\` is the "Path Separator" in GNU/Linux or Windows, respectively.  [details](#path-separator)
+
+[back to toc](#toc)
+
+### Path Separator<a name="path-separator" />
+
+`/` or `\` is the "Path Separator" in GNU/Linux or Windows, respectively.   
+`/` is called 'slash'
+`\` is called 'backslash'
+
+PS: you may ask why `/` and `\` if you're inquisitive? why not just `/`, as `/` was used as "Path Separator" much earlier than `/`? I guess that's because Microsoft wanted to be different :)
+
+[back to toc](#toc)
+
+### Pack/Unpack <a name="pack" />
+
+to Pack File(s) means to put the File(s) into a single new File.
+
+<u>**e.g.**</u> you have three Files of a app called 'myApp' in a Dir called 'myApp':  
+
++ `myApp.exe` //the main Program File
++ `myApp.asc` //the Signature File (for ***SECURITY***) of the main Program File
++ `myApp.ini` //the Configuration File of myApp  
+
+you want to publish myApp on your own Website so that others can Download it.  
+
+so you Pack them into one single File called `myApp.zip` so that others only need to Download once rather than three times.
+
+PS: when you Pack, you can select the three Files and Pack, or you can select the Dir `myApp` and Pack. either is conventional.  
+
+for more examples, you can refer to [7-Zip](App-7-Zip.md) (tbd)
+
+[back to toc](#toc)
+
+### Part/Partition <a name="part" />
+
+SEE [Disk](#disk)
+
+[back to toc](#toc)
+
+### PC <a name="pc" />
+
+PC = Personal Computer, ***NOT*** Political Correctness
+
+[back to toc](#toc)
+
+### Performance <a name="performance" />
+
+Performance means whether a computer or a software is running fast or slow
+
+[back to toc](#toc)
+
+### Preference <a name="pref" />
+
+Preference(noun) = Configure(verb)/Configuration(noun)
+
+[back to toc](#toc)
+
+### Process <a name="process" />
+
+Process = a Running Program (img: (tbd)
+
+[back to toc](#toc)
+
+### Program(noun) <a name="program" />
+
+Program = a Runnable/Executable File of a Software. <u>**examples**</u>:
+
++ `rufus-3.20.exe` (read [Rufus](App-Rufus.md) and you'll get the idea)
+
+[back to toc](#toc)
+
+### Program(verb) <a name="program-v" />
+
+we use Softwares. however, where do Softwares come from? from Programming
+
+[back to toc](#toc)
+
+### Run/Runnable <a name="run" />
+
+Run: if we launch a Software, that Software is called to be 'Running' now, and it doesn't stop Running until exits.
+
+[back to toc](#toc)
+
+### Set/Setting <a name="set" />
+
+Set(verb)/Setting(noun) = Configure(verb)/Configuration(noun)
+
+[back to toc](#toc)
+
+### Software <a name="software" />
+
+Software, on the contrary (of Hardware), means something you are unable to touch  
+
+<u>**e.g.**</u>: apps.  
+some may argue that they can be touched, but technically it's the screen that is touched.
+
+[back to toc](#toc)
+
+### Task <a name="task" />
+
+roughly means Process (img: (tbd)
+
+[back to toc](#toc)
+
+### Uninstall <a name="uninstall" />
+
+SEE [Install/Uninstall](#install)
+
+[back to toc](#toc)
+
+### Unpack <a name="unpack" />
+
+SEE [Pack/Unpack](#pack)
+
+[back to toc](#toc)
+
+### Version <a name="version" />
+
+SEE <u>**examples**</u>: [Rufus](#App-Rufus.md#version)
+
+[back to toc](#toc)
+
+## tbd
+
+* Account
+* Addon
+* Address Bar //file manger, browser
+* Admin
+* App Manager
+* Archive
+* Associate
+* AutoUpdate
+
+* Binary
+* BIOS
+* Boot
+* BT
+* Bug
+* Built-in
+* Burn
+* Button
+
+* Certificate
+* CHM
+* Client
+* Cloud
+* Context Menu
+* Control Panel
+* Convert
+* Converter
+
+* Desktop
+* Dialog
+* DjVu
+* DNS
+* DoH
+* Domain
+* Drag & Drop
+* Drive
+
+* eBook Manager
+* Edition
+* Editor
+* Encrypt
+* ESNI
+* EV
+* Extract
+
+* File Search
+* File Size
+* Flash
+* Full Installer
+
+* Gnome
+* Group
+* Guest
+
+* Hacker
+* Homepage
+* Host
+* Hotkey
+* HTTPS
+
+* Icon
+* IDE
+* IM
+* Image
+* Integrated
+* IP
+* ISO
+
+* Job
+
+* Local
+* Login
+
+* Markdown
+* Memory
+* Main Menu
+
+* Network Adapter
+* NFO
+
+* Offline/Standalone/Full
+* Online Installer
+* Online Service
+* OS-Burner
+
+* Package
+* PDF
+* Physical Machine
+* Pin //an App
+* Progress-bar
+* Proxy
+
+* RAM
+* Resolve # about DNS
+
+* Screencast
+* Screenshot
+* Server
+* Shared Directory
+* Shard Folder //VM or LAN?
+* Shell
+* Shortkey
+* Signature
+* Snapshot
+* SS
+* SSR
+* System Proxy
+
+* Tab # Browser/File Manager
+* Taskbar
+* Task Manager
+* Terminal
+* Text
+* Text Editor
+* Toolbar
+
+* Upload
+
+* Viewer
+* Virutal Machine
+* VM
+
+* Webpage
+* Webserver
+* Wiki
+* Window
+* *Windows* Menu
+* Working Directory
+
+
+
+[1]: https://www.gnu.org/gnu/linux-and-gnu.en.html
