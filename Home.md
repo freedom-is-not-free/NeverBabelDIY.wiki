@@ -25,17 +25,16 @@ q: are you making basic grammar mistakes? you don't begin a sentence capitalized
 a: this is the intentional **style** of this technical blog: (almost) all words are lowercase except for:
 
 1. proper names
-2. computer jargon(unless they are already widely used by common people and are even known well by a newcomer)
+2. computer jargon(unless they are already widely used by common people and are even known well by a newcomer). here is [my list of most of the terms used](terms.md), but you needn't study them, for (most time) I'll Link to a particular term if necessary.
 
 ---
 
 q: **what** is this tutorial about? 
  
-a: to teach to Install & Configure & use [Softwares](#sw):
-
+a: to teach to Install & Configure & use [Softwares](#terms.md#software):
  
-1. [OS](#os)es: [GNU/Linux](#linux) or [Windows](#win)
-2. apps: <u>**e.g.**</u> VLC/MPC-HC the Video Player
+1. [OS](#terms.md#os)es: [GNU/Linux](#linux) or [Windows](#win)
+2. apps: <u>**e.g.**</u> VLC/MPC-HC the Video Player(tbd)
 
 ---
 
@@ -43,68 +42,31 @@ q: **what** is ***NOT*** this tutorial about?
 
 a:
 
-1. [Hardware](#hw) DIY
+1. [Hardware](#terms.md#hardware) DIY
 2. devices other than PC(Personal Computer), like smartphones
 
 ---
 
-q: what is **Hardware/Software/OS/Install/Configure**?  
+q: what is **Hardware/Software/OS/etc.**?  
 
-a: <a name="hw" />
+a: <a name="hw" /> **[Hardware](terms.md#hardware)**
 
-**Hardware**, in computers, means something you can touch  
-<u>**e.g.**</u>: a smartphone, its screen, its loudspeaker(s); a keyboard, a mouse;
-a flash drive, etc.  
+<a name="sw" /> **[Software](terms.md#software)**
 
-<a name="sw" />
+<a name="foss" /> about the Softwares introduced: (mostly) **[FOSS](terms.md#foss)**. Windows is not FOSS, but it's a good beginning for beginners, and it's pre-Installed by most Laptop manufacturers.
 
-**Software**, on the contrary, means something you are unable to touch  
-<u>**e.g.**</u>: apps. some may argue that they can be touched, but technically it's the screen that is touched.
+<a name="os" /> **[OS](terms.md#os)**
 
-about the Softwares introduced: (mostly) **FOSS**(Free and Open-Source Software). (Windows is not FOSS, but it's a good beginning for beginners, and it's pre-Installed by most Laptop manufacturers.)
+<a name="install" /> **[Install](terms.md#install)**
 
-<a name="os" />
+<a name="cfg" /> **[Configure(verb)/Configuration(noun) = Set(verb)/Setting(noun) = Option(noun) = Preference(noun)](terms.md#configure)** (for 99+% of the time)  
 
-**OS** = Operating System  
+<a name="run" /> **[Run/Execute](terms.md#run)**
 
-it's a (special) *Software*.   
+<a name="prog" /> **[Program](terms.md#program)**
 
-here are some <u>**examples**</u> to help you understand what OS is. 
+<a name="proc" /> **[Process/Task](terms.md#process)**
 
-+ if you have a new smartphone, you're already having inside it an OS(**iOS** for iPhones, **Android** otherwise) that is Running since the smartphone is powered on. 
-+ if a laptop, then probably **macOS** for iMac, or **Windows** for PC. 
-+ if a DIYed PC, then Install yourself **GNU/Linux**([here][1] is the story behind this name) or **Windows**
-+ most OSes come with some *pre-Installed* **apps** <u>**e.g.**</u>> the Phone app, the Message app, the Email app, the IM(acronym for "Instant Message") app, the Browser app, the Camera app, the Sound Recorder app, the Audio Player app, the Video Player App, etc. 
-+ ***IMPORTANT*** even *pre-Installed* **apps** are ***NOT*** part of an OS, they were just *pre-Installed* for lazy people(here 'lazy' is a neutral word) 
-+ OS Runs *before* any app, so it's usually the first Software to Install if not yet
-+ OS doesn't stop Running until shut down
-+ when you change something like your password, you are using OS;
-+ when you Install/Uninstall an app, you are using OS; 
-+ when you launch/quit an app, you are using OS; 
-+ when you switch from one app to another, you are using OS
-+ etc.	
-+ OS also helps apps use *Hardware*s properly, <u>**e.g.**</u> when you watch some video on a website with a Browser, your Browser are using Hardwares like network, screen, loudspeakers, etc., all of which well managed by OS.
-
-here are some <u>**examples**</u> of the mainstream OSes, as of 2022:
-  
-+ GNU/Linux is an OS on PC, and Linux is like a free country(you have a word on both private and public affaris)
-+ Windows is an OS on PC, and Windows is like a authoritarian country(you have a word on private but not public affaris)
-+ macOS is an OS on PC, and macOS is like a totalitarian country(you have a word on neither private nor public affaris)
-+ Android is an OS on smartphone, and Android is like a authoritarian country
-+ iOS is an OS on smartphone, and iOS is like a totalitarian country 
-
-<a name="ins" />
- 
-simply speaking, **Install** a Software means to invite that Software into your OS so that later it can be used.
-
-<a name="cfg" />
- 
-**Configure(verb)/Configuration(noun)  = Set(verb)Setting(noun) = Option(noun) = Preference(noun)** (for 99+% of the time)  
-
-it means to let Software work as you command, as long as the author of the Software provides those commands
-
-<u>**e.g.**</u> when you change your password, you Configure 
- 
 ---
 
 q: **why**?  
@@ -144,7 +106,7 @@ q: what is the **cost** to learn this tutorial?
 a:
 
 1. time 
-2. a PC(Personal Computer), whether a Desktop or a Laptop 
+2. a PC(Personal Computer), whether laptop or not
 3. a network connection 
 4. endure the inconvenience deliberately brought by many others because you are different from them, i.e, you are individual rather than collective
 
@@ -158,19 +120,19 @@ last but not least: my advice on how to master this tutorial: ***use in daily li
 
 ## chapter 0: prerequisite
 
-1. you know how to use a **keyboard** (like typing letters(including uppercase)/igits)
+1. you know how to use a **keyboard** (like typing letters(including uppercase)/digits)
 2. you know how to use a **mouse**(like Move/Click/Left-Click/Right-Click/Double-Click/Scroll)
 3. you have some experience in using an **OS**, even that's just a smartphone
 4. you have some experience in using a **Browser**, even that's just the default Browser in a smartphone
-5. you'd *better* have some experience in **File operations**, like Copy/Paste a File from a computer to a flash drive
+5. you'd *better* have some experience in **File operations**, like Copy/Paste a File from a computer to a Flash Drive. otherwise, please read & practice [basic File operations](App-WindowsExplorer.md) at first (tbd)
 
 [back to toc](#toc)
 
 ## chapter 1: Windows <a name="win" />
 
 1. [Install(&Update) & Configure **Windows**](OS-Win10.md) 
-2. Install & Configure **Drivers**, if necessary
-3. Install & Configure & use **Apps** under Windows
+2. Install & Configure **[Drivers](Driver.md)**, if necessary
+3. Install & Configure & use **[apps](Apps.md)** under Windows
 
 [back to toc](#toc)
 
@@ -190,6 +152,5 @@ tbd(to-be-done)
 
 
 
-[1]: https://www.gnu.org/gnu/linux-and-gnu.en.html
 
 
