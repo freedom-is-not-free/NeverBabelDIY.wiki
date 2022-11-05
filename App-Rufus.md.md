@@ -15,14 +15,14 @@ updated on 29th Oct 2022
 **pros**: FOSS, powerful, stable, easy of use, lightweigh(1.3MB as of 2022)  
 **cons**: only under Windows
 
-**official website**: https://rufus.ie
+**official Website**: https://rufus.ie
 
 [back to toc](#toc)
 
 ## Rufus - Chapter 0: prerequisite
 
-+ you have a **Flash Drive** of at least **8GB** outside the PC
-+ you have ***NO*** ***DATA** you need on this Flash Drive, or you have ***BACKUPed*** them
++ you have a **USB Flash Drive** of at least **8GB** outside the PC
++ you have ***NO*** ***DATA*** you need on this USB Flash Drive, or you have ***[BACKUP](BACKUP.md)***ed them
 + you have the **File of the OS Installer**
 + you have a **PC** Running **Windows**
 + you have a **network** connection
@@ -31,17 +31,19 @@ updated on 29th Oct 2022
 
 ## Rufus - Chapter 1: Download an Installer 
 
-1. launch a browser
+Download simply means to Copy File(s) from another computer to the one you're using via network:
+
+1. launch a Browser
 2. access https://rufus.ie/
 3. Scroll down to the section of `Download`
-4. Click `Rufus 3.20`(as of 2022) to Download (here '3.20' is the Version, and it will grow bigger if the author of Rufus Upgrades Rufus).
+4. Click `Rufus 3.20`(as of 2022) to Download <a name="version" />(here '3.20' is the Version, and it will grow bigger if the author of Rufus Upgrades Rufus).
 
 ![IMG](https://www.jea123.tk/img/App-Rufus-DL-1.png)
 
 once done, the `.exe` File(`rufus-3.20.exe`) should be under such a **Path**:  
 *`C:\Users\YOUR-USERNAME\Downloads\`*
 
-***NOTE***: if you only see `rufus-3.20`, that's probably because its Extension is hidden, and it could be shown by doing [this](OS-Win10.md#cfg-fs)
+***NOTE***: if you only see `rufus-3.20`, that's probably because its Extension is hidden, and it could be shown by [Configuring Windows] (OS-Win10.md#cfg-fs)
     
 <u>**e.g.**</u> your username is 'BidenCurve', then the Path is:  
 *`C:\Users\BidenCurve\Downloads\`*
@@ -57,15 +59,53 @@ by the way, if you're using GNU/Linux to Download, then the `.exe` File should b
 
 PS: '/' is called "Path Separator" in GNU/Linux
 
-PS: you may ask why '\' and '/' if you're inquisitive? why not just '/', as '/' was used as "Path Separator" much earlier than '/'? I guess that's because Microsoft wanted to be different :)
+PS2: you may ask why '\' and '/' if you're inquisitive? why not just '/', as '/' was used as "Path Separator" much earlier than '/'? I guess that's because Microsoft wanted to be different :)
 
 ---
     
 [back to toc](#toc)
 
-## Rufus - Chapter 2: (for SECURITY; optional) Verify the Installer
+## Rufus - Chapter 2: (for ***SECURITY***; optional) Verify the Installer
 
-tbd
+(1.) launch a browser
+
+(2.) access https://rufus.ie/
+
+(3.) Scroll down to the section of `Usage`
+
+(4.) see `Akeo Consulting`? don't know what it means? that's all right, just follow me
+
+![IMG](https://www.jea123.tk/img/App-Rufus-Verify-0.png)
+
+(5.) launch [Windows Explorer](App-WindowsExplorer.md) (tbd)
+
+(6.) Click `Downloads`
+
+(7.) Right-Click the `.exe` File(`rufus-3.20.exe`), then on the [Context Menu](terms.md#context-menu), Click `Properties`
+
+![IMG](https://www.jea123.tk/img/App-Rufus-Verify-1.png)
+
+(8.) in the pop-up Dialog (I call it `Dialog 1`), Click `Digital Signatures`, then Click the 1st item in the `Signature list`, then Click `Details`
+
+![IMG](https://www.jea123.tk/img/App-Rufus-Verify-2.png)
+
+(9.) in the 2nd pop-up Dialog (I call it `Dialog 2`), do you see `This digital signature is OK.` and `Akeo Consulting`? watch carefully: the latter must be identical to what you've seen at https://rufus.ie/
+
+then Click `View Certificate`
+
+![IMG](https://www.jea123.tk/img/App-Rufus-Verify-3.png)
+
+(10.) in the 3rd pop-up Dialog (I call it `Dialog 3`), do you see `Akeo Consulting` again? 
+
+also, do you see `Valid from`? ensure it's not expired
+
+![IMG](https://www.jea123.tk/img/App-Rufus-Verify-4.png)
+
+(11.) Click `OK` in Dialog 3
+
+(12.) Click `OK` in Dialog 2
+
+(13.) Click `OK` in Dialog 1
 
 [back to toc](#toc)
 
@@ -85,15 +125,15 @@ needn't
 
 ---
 
-first of all, **plug** the prepared USB Flash Drive into a USB Port of the PC (better **USB 2.0**, which is ***NOT*** painted in **blue**, the color for USB 3; better **without an extended USB cable**; better a **rear instead of a front** Port if your PC is a Desktop one).
+first of all, **plug** the prepared USB Flash Drive into a USB Port of the PC (better **USB 2.0**, which is ***NOT*** painted in **blue**, the color for USB 3; better **without an extended USB cable**; better a **rear instead of a front** Port if your PC is not a laptop).
 
-<u>**e.g.**</u> I use a USB Flash Drive Labeled `FLA_D_WIN`, and you can see it's Mounted as D:(Drive D)
+<u>**e.g.**</u> I use a USB Flash Drive Labeled `FLA_D_WIN`, and you can see it's [Mount](terms.md#mount)ed as `D:`(read as "Drive D")
 
 ![IMG](https://www.jea123.tk/img/App-Rufus-Run-0PRE.png)
 
 ---
 
-next, Double Click the Downloaded Rufus *`.exe`* File to launch Rufus
+next, Double-Click the Downloaded Rufus *`.exe`* File to launch Rufus (
 
 if out pops a Dialog titled `User Account Control`, just Click `Yes`
 
@@ -118,7 +158,7 @@ well, now let' start formally!
     1. Move your mouse so that the mouse Cursor points at the device you select
     2. Click on it
 
-(2.) select the File of the OS Installer (an *.iso* File) in the `Boot selection` section. details of how:
+(2.) select, in the `Boot selection` section, the File of the OS Installer (an *.iso* File). details of how:
 
 (2.1.) Click `SELECT`
 
@@ -133,51 +173,63 @@ now you can see the File of the OS Installer is selected
 
 ![IMG](https://www.jea123.tk/img/App-Rufus-Run-2MOD.png)
 
-(3.) we can also Verify the File of the OS Installer here by Clicking the 'check' symbol
+(3.) (optional) we can also Verify the File of the OS Installer here by Clicking the symbol of check:
 
 ![IMG](https://www.jea123.tk/img/App-Rufus-Run-3.png)
 
-after some seconds(or minutes), there pops a Dialog displaying the Checksums/Hashes of the File of the OS Installer.  
+after some seconds(or minutes), there pops a Dialog displaying the Hashes/Checksums of the File of the OS Installer.  
 usually there should be nothing wrong.  
+
 Click `OK`
 
-(4) if your PC is too old, `GPT` should be adjust to `MBR` while `UEFI` should be adjust to `BIOS`:
-
-but how to know that your PC is too old? one method is:
-
-when you're Installing OS, you see some Screenshot like this:
-
- tbd 
-
 ![IMG](https://www.jea123.tk/img/App-Rufus-Run-3b.png)
-  
-(5.) Click `START`
+ 
+(4) if your PC is too old, `GPT` should be adjust to `MBR` while `UEFI` should be adjust to `BIOS`. details of how:
+
+1. Click `\/` on the rightmost of the bar below `Partition scheme`. now you should see a Dropdown List of 2 items: `GPT` and `MBR`
+2. select `MBR`: 
+    1. Move your mouse so that the mouse Cursor points at `MBR`
+    2. Click on it
 
 ![IMG](https://www.jea123.tk/img/App-Rufus-Run-4.png)
 
-if out pops a Dialog like this, Click `OK`
+now you can see `MBR` is selected, and also `BIOS` is selected automatically accordingly
 
-![IMG](https://www.jea123.tk/img/App-Rufus-Run-4b.png)
+![IMG](https://www.jea123.tk/img/App-Rufus-Run-4MOD.png)
 
-if out pops a Dialog ***WARNING*** you, just confirm nothing is wrong. ready? then Click `OK`
+PS: how to know that your PC is too old? one method is:
 
-![IMG](https://www.jea123.tk/img/App-Rufus-Run-4c.png)
+if you see some Screenshot like below when Installing OS:
 
-just wait for some minutes to some tens of minutes
-
-![IMG](https://www.jea123.tk/img/App-Rufus-Run-4d.png)
-
-(6.) when you see `READY` highlighted in green, it's done. (if any Dialog appears, Click `Close`). Click `CLOSE`, which is right next to `START`
+(tbd) 
+ 
+(5.) Click `START`
 
 ![IMG](https://www.jea123.tk/img/App-Rufus-Run-5.png)
 
+if out pops a Dialog like this, Click `OK`
+
+![IMG](https://www.jea123.tk/img/App-Rufus-Run-5b.png)
+
+if out pops a Dialog ***WARNING*** you, just confirm. ready? then Click `OK`
+
+![IMG](https://www.jea123.tk/img/App-Rufus-Run-5c.png)
+
+wait for some minutes to some tens of minutes
+
+![IMG](https://www.jea123.tk/img/App-Rufus-Run-5d.png)
+
+(6.) when you see `READY` highlighted in green, it's done. (if any Dialog appears, Click `Close`). Click `CLOSE`, which is right next to `START`
+
+![IMG](https://www.jea123.tk/img/App-Rufus-Run-6.png)
+
 and now you can see the USB Flash Drive is reLabeled and is used much of its Space
 
-![IMG](https://www.jea123.tk/img/App-Rufus-Run-5POST.png)
+![IMG](https://www.jea123.tk/img/App-Rufus-Run-6POST.png)
 
 ---
 
-last but not least, don't forget to **safely remove** your Flash Drive(there are multiple means to achieve this)
+last but not least, don't forget to **[safely remove](OS-Win10.md#safely-remove)** your Flash Drive
 
 ---
 
