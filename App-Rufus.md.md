@@ -10,7 +10,7 @@ updated on 29th Oct 2022
 
 ## Rufus- preface
 
-**Rufus** is an app to make your Flash Drive an OS Installer.
+**Rufus** is an app to make your USB Flash Drive an OS Installer.
 
 **pros**: FOSS, powerful, stable, easy of use, lightweigh(1.3MB as of 2022)  
 **cons**: only under Windows
@@ -21,10 +21,10 @@ updated on 29th Oct 2022
 
 ## Rufus - Chapter 0: prerequisite
 
-+ you have a **USB Flash Drive** of at least **8GB** outside the PC
++ you have a **USB Flash Drive** of at least **8G** outside the [PC](terms.md#pc)
 + you have ***NO*** ***DATA*** you need on this USB Flash Drive, or you have ***[BACKUP](BACKUP.md)***ed them
 + you have the **File of the OS Installer**
-+ you have a **PC** Running **Windows**
++ you have a **[PC](terms.md#pc)** [Running](terms.md#run) **Windows**
 + you have a **network** connection
 
 [back to toc](#toc)
@@ -67,7 +67,7 @@ PS2: you may ask why '\' and '/' if you're inquisitive? why not just '/', as '/'
 
 ## Rufus - Chapter 2: (for ***SECURITY***; optional) Verify the Installer
 
-(1.) launch a browser
+(1.) launch a Browser
 
 (2.) access https://rufus.ie/
 
@@ -77,7 +77,7 @@ PS2: you may ask why '\' and '/' if you're inquisitive? why not just '/', as '/'
 
 ![IMG](https://www.jea123.tk/img/App-Rufus-Verify-0.png)
 
-(5.) launch [Windows Explorer](App-WindowsExplorer.md) (tbd)
+(5.) launch [Windows Explorer](App-WindowsExplorer.md#launch)(a Shortcut is to press the [Hotkey](terms.md#hotkey) `WIN+E`) <a name="hotkey-we" />
 
 (6.) Click `Downloads`
 
@@ -97,7 +97,7 @@ then Click `View Certificate`
 
 (10.) in the 3rd pop-up Dialog (I call it `Dialog 3`), do you see `Akeo Consulting` again? 
 
-also, do you see `Valid from`? ensure it's not expired
+also, do you see `Valid from` ... ? ensure it's not expired
 
 ![IMG](https://www.jea123.tk/img/App-Rufus-Verify-4.png)
 
@@ -125,9 +125,9 @@ needn't
 
 ---
 
-first of all, **plug** the prepared USB Flash Drive into a USB Port of the PC (better **USB 2.0**, which is ***NOT*** painted in **blue**, the color for USB 3; better **without an extended USB cable**; better a **rear instead of a front** Port if your PC is not a laptop).
+first of all, **plug** the prepared USB Flash Drive into a USB Port of the [PC](terms.md#pc) (better **USB 2.0**, which is ***NOT*** painted in **blue**, the color for USB 3; better **without an extended USB cable**; better a **rear instead of a front** Port if your [PC](terms.md#pc) is not a laptop).
 
-<u>**e.g.**</u> I use a USB Flash Drive Labeled `FLA_D_WIN`, and you can see it's [Mount](terms.md#mount)ed as `D:`(read as "Drive D")
+<u>**e.g.**</u> I use a USB Flash Drive of 8G Labeled `FLA_D_WIN`, and you can see it's [Mount](terms.md#mount)ed as `D:`(read as "Drive D")
 
 ![IMG](https://www.jea123.tk/img/App-Rufus-Run-0PRE.png)
 
@@ -177,14 +177,14 @@ now you can see the File of the OS Installer is selected
 
 ![IMG](https://www.jea123.tk/img/App-Rufus-Run-3.png)
 
-after some seconds(or minutes), there pops a Dialog displaying the Hashes/Checksums of the File of the OS Installer.  
+after some seconds(or minutes), there pops a Dialog displaying the [Hashes/Checksums](terms.md#hash) of the File of the OS Installer.  
 usually there should be nothing wrong.  
 
 Click `OK`
 
 ![IMG](https://www.jea123.tk/img/App-Rufus-Run-3b.png)
  
-(4) if your PC is too old, `GPT` should be adjust to `MBR` while `UEFI` should be adjust to `BIOS`. details of how:
+(4) if your [PC](terms.md#pc) is too old, `GPT` should be adjust to `MBR` while `UEFI` should be adjust to `BIOS`. details of how:
 
 1. Click `\/` on the rightmost of the bar below `Partition scheme`. now you should see a Dropdown List of 2 items: `GPT` and `MBR`
 2. select `MBR`: 
@@ -197,7 +197,7 @@ now you can see `MBR` is selected, and also `BIOS` is selected automatically acc
 
 ![IMG](https://www.jea123.tk/img/App-Rufus-Run-4MOD.png)
 
-PS: how to know that your PC is too old? one method is:
+PS: how to know that your [PC](terms.md#pc) is too old? one method is:
 
 if you see some Screenshot like below when Installing OS:
 
@@ -229,7 +229,7 @@ and now you can see the USB Flash Drive is reLabeled and is used much of its Spa
 
 ---
 
-last but not least, don't forget to **[safely remove](OS-Win10.md#safely-remove)** your Flash Drive
+last but not least, don't forget to **[safely remove](OS-Win10.md#safely-remove)** your USB Flash Drive
 
 ---
 
