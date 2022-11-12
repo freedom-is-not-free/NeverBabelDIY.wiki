@@ -29,9 +29,29 @@ Browser = Web Browser: an App to surf on Internet
 + Firefox
 + Chromium
 
-PS: there are other kinds Browsers, like a File Browser, yet Browser alone usually means a Web Browser
+PS: there are other kinds of Browsers, like a File Browser, yet Browser alone usually means a Web Browser
 
 [back to toc](#toc)
+
+### Case-Sensative <a name="case-sensative" />
+
+Case-Sensative: upper-case and lower-case are different.
+
+<u>**e.g.**</u>
+
++ passwords are Case-Sensative
++ File names in GNU/Linux are Case-Sensative
++ File names in Windows are ***NOT*** Case-Sensative
+
+[back to toc](#toc)
+
+### CLI
+
+CLI = Command Line Interface  
+
+opposite of GUI. 
+
+you can take CLI as "a black box" where you type Commands like `ls`  
 
 ### Command <a name="command" />
 
@@ -45,15 +65,22 @@ a Command is:
 
 Configure(verb)/Configuration(noun) = Set(verb)/Setting(noun) = Option(noun) = Preference(noun) (for 99+% of the time)  
 
-it means to let Software work as you Command, as long as the author of the Software provides those Commands
+it means to let Software work as you Command, as long as the author of the Software provides those Commands.
 
-<u>**e.g.**</u> when you change your password, you Configure 
+<u>**e.g.**</u> 
+
++ when you change your password, you Configure 
++ [Configure Windows](#OS-Win10.md#cfg)
 
 [back to toc](#toc)
 
 ### Context Menu <a name="context-menu" />
 
 the Menu that appears when you Right-Click
+
+<u>e.g.</u>
+
++ [in Windows](OS-Win10.md#cm)
 
 [back to toc](#toc)
 
@@ -63,7 +90,7 @@ for Copy/Cut/Paste Text, SEE:
 
 + [Copy inside a Terminal](OS-Win10.md#term-copy)
 
-for Copy/Cut/Paste File(s), SEE [basic File operations](App-WindowsExplorer.md) (tbd)
+for Copy/Cut/Paste File(s), SEE [basic File operations](App-WindowsExplorer.md#fm)
 
 [back to toc](#toc)
 
@@ -93,7 +120,7 @@ Dir = Directory = Folder
  
 a Dir is a special File for it's able to contains other Files.  
 
-refer to [Basic File Operations](App-WindowsExplorer.md tbd)
+refer to [basic File Operations](App-WindowsExplorer.md#md)
 
 [back to toc](#toc)
 
@@ -121,6 +148,12 @@ Download simply means to Copy File(s) from another computer to the one you're us
 
 ### Edition <a name="edition" />
 
+a Software could have multiple Editions
+
+<u>**e.g.**</u>
+
++ [Windows](OS-Win10.md#edition)
+
 [back to toc](#toc)
 
 ### Execute/Executable <a name="execute" />
@@ -141,11 +174,13 @@ more words about Extension: Extension may be changed on purpose, but the File Ty
 
 <u>**e.g.**</u> 'Readme.txt' is Renamed to 'Readme.ext', but it's still a Text File, although people may be confused.
 
+[related Configuration in Windows](OS-Win10.md#extension)
+
 [back to toc](#toc)
 
 ### File <a name="file" />
 
-refer to [Basic File Operations](App-WindowsExplorer.md tbd)
+refer to [basic File Operations](App-WindowsExplorer.md#fm)
 
 [back to toc](#toc)
 
@@ -155,9 +190,9 @@ SEE [Extension](#extension)
 
 [back to toc](#toc)
 
-### FS <a name="fs" />
+### File Manager <a name="fm" />
 
-FS = File System  
+refer to [Windows Explorer](App-WindowsExplorer.md#fm)
 
 [back to toc](#toc)
 
@@ -185,13 +220,11 @@ Free Software is Open-Source whilist Open-Source is ***NOT necessarily*** Free S
 
 [back to toc](#toc)
 
-### CLI
+### FS <a name="fs" />
 
-CLI = Command Line Interface  
+FS = File System  
 
-opposite of GUI. 
-
-you can take CLI as "a black box" where you type Commands like `ls`  
+[back to toc](#toc)
 
 ### GUI <a name="gui" />
 
@@ -218,12 +251,36 @@ Hardware, in computers, means something you can touch
 
 ### Hash/Checksum
 
-<a name="hash" />
+<a name="hash" /> tbd
 
 Hash is the digest of some data, like a File.  
 If two Files share the same Hash, they probably are the same File in practice; but if **not**, they must be different Files.
 
 <u>**e.g.**</u> Bob sends Alice a big File whose Hash is `12345678`. Alice receives the File and verify if its Hash is `12345678`.
+
+[back to toc](#toc)
+
+### Hotkey <a name="hotkey" />
+
+a kind of Shortkey by pressing a combination of keys
+
+<u>**e.g.**</u>
+
++ CTRL+ALT+DEL
++ CTRL+ALT+F7
++ [ALT+TAB](OS-Win10.md#hotkey-at)
++ [WIN+E](OS-Win10.md#hotkey-we)
++ WIN+R
+
+[back to toc](#toc)
+
+### Icon <a name="icon" />
+
+Icon = an image representing a Program etc.
+
+<u>**e.g.**</u> 
+
++ [the Icon for the System Volume in Windows](OS-Win10.md#icon)
 
 [back to toc](#toc)
 
@@ -238,7 +295,7 @@ and below is a brief **history** of Install:
 **Stone Age**: in the ancient time of computers, to Install a Software was as easy as an pie:  
 **Copy/Download** the File(s) of the Software
 
-**Bronze Age**: then people found it more convenient to Download the Files in **Packed** form(tbd) 7-Zip) 
+**Bronze Age**: then people found it more convenient to Download the Files in **Packed** form 
 
 Stone Age and Bronze Age are primitive, but the main ***SECURITY/PRIVACY*** risk is ONLY (apart from the possible risk from the original Program):  
 the Files are tampered in the course of Downloading
@@ -260,7 +317,9 @@ so what happend in this process? let's autopsy it: it's barely a combination of 
 + Install
 + (optional) Delete the Installer
 
-it's convenient, but when it comes to ***MONOPOLY***, its dangerous because your ***FREEDOM of CHOICE*** is being threatened, <u>**e.g.**</u>
+it's convenient, but when it comes to ***MONOPOLY***, its dangerous because your ***FREEDOM of CHOICE*** is being threatened
+
+<u>**e.g.**</u>
 
 + Apple removed a VPN from its "App Store"
 + Google removed an IM from its "Google Play"
@@ -304,11 +363,32 @@ opposite of Online
 
 [back to toc](#toc)
 
+### Offline/Local Account <a name="offline-account" />
+
+Offline/Local Account means the Account infomation is ***NOT*** on Internet and you need ***NOT*** be Online to use it.
+
+opposite of Online Account
+
+[back to toc](#toc)
+
 ### Online <a name="online" />
 
 Online means your computer is connected to network
 
 opposite of Offline
+
+[back to toc](#toc)
+
+### Online Account <a name="online-account" />
+
+Online Account means the Account infomation is on Internet and you've got to be Online to use it.
+
+opposite of Offline/Local Account
+
+<u>**e.g.**</u>
+
++ an IM Account
++ an Email Account 
 
 [back to toc](#toc)
 
@@ -356,9 +436,37 @@ here are some <u>**examples**</u> of the mainstream OSes, as of 2022:
 
 [back to toc](#toc)
 
+### Pack/Unpack <a name="pack" />
+
+to Pack File(s) means to put the File(s) into a single new File.
+
+<u>**e.g.**</u> you have three Files of a app called 'myApp' in a Dir called 'myApp':  
+
++ `myApp.exe` //the main Program File
++ `myApp.asc` //the Signature File (for ***SECURITY***) of the main Program File
++ `myApp.ini` //the Configuration File of myApp  
+
+you want to publish myApp on your own Website so that others can Download it.  
+
+so you Pack them into one single File called `myApp.zip` so that others only need to Download once rather than three times.
+
+PS: when you Pack, you can select the three Files and Pack, or you can select the Dir `myApp` and Pack. either is conventional.  
+
+for more examples, you can refer to [7-Zip](App-7-Zip.md) 
+
+[back to toc](#toc)
+
+### Part/Partition <a name="part" />
+
+SEE [Disk](#disk)
+
+[back to toc](#toc)
+
 ### Path <a name="path" />
 
-Path is the address of a computer File. <u>**e.g.**</u> 
+Path is the address of a computer File.
+
+<u>**e.g.**</u> 
 
 + `/home/debian/` is a Path in Linux
 + `C:\Users\Windows\` is a Path in Windows
@@ -377,32 +485,6 @@ PS: you may ask why `/` and `\` if you're inquisitive? why not just `/`, as `/` 
 
 [back to toc](#toc)
 
-### Pack/Unpack <a name="pack" />
-
-to Pack File(s) means to put the File(s) into a single new File.
-
-<u>**e.g.**</u> you have three Files of a app called 'myApp' in a Dir called 'myApp':  
-
-+ `myApp.exe` //the main Program File
-+ `myApp.asc` //the Signature File (for ***SECURITY***) of the main Program File
-+ `myApp.ini` //the Configuration File of myApp  
-
-you want to publish myApp on your own Website so that others can Download it.  
-
-so you Pack them into one single File called `myApp.zip` so that others only need to Download once rather than three times.
-
-PS: when you Pack, you can select the three Files and Pack, or you can select the Dir `myApp` and Pack. either is conventional.  
-
-for more examples, you can refer to [7-Zip](App-7-Zip.md) (tbd)
-
-[back to toc](#toc)
-
-### Part/Partition <a name="part" />
-
-SEE [Disk](#disk)
-
-[back to toc](#toc)
-
 ### PC <a name="pc" />
 
 PC = Personal Computer, ***NOT*** Political Correctness
@@ -412,6 +494,16 @@ PC = Personal Computer, ***NOT*** Political Correctness
 ### Performance <a name="performance" />
 
 Performance means whether a computer or a software is running fast or slow
+
+[back to toc](#toc)
+
+### Pin/Unpin <a name="pin" />
+
+a kind of Shortcut
+
+<u>**e.g.**</u>
+
++ [the Pinned Email Icon](OS-Win10.md#email)
 
 [back to toc](#toc)
 
@@ -457,7 +549,8 @@ Set(verb)/Setting(noun) = Configure(verb)/Configuration(noun)
 
 Software, on the contrary (of Hardware), means something you are unable to touch  
 
-<u>**e.g.**</u>: apps.  
+<u>**e.g.**</u>: apps 
+ 
 some may argue that they can be touched, but technically it's the screen that is touched.
 
 [back to toc](#toc)
@@ -465,6 +558,10 @@ some may argue that they can be touched, but technically it's the screen that is
 ### Task <a name="task" />
 
 roughly means Process (img: (tbd)
+
+<u>**e.g.**</u>
+
++ [the Taskbar in Windows](OS-Win10.md#taskbar) is bar on which the Icons of Running Programs reside (Pinned Programs too, but that's a Shortcut for convenience)
 
 [back to toc](#toc)
 
@@ -477,6 +574,12 @@ SEE [Install/Uninstall](#install)
 ### Unpack <a name="unpack" />
 
 SEE [Pack/Unpack](#pack)
+
+[back to toc](#toc)
+
+### Unpin <a name="unpin" />
+
+SEE [Pin](#pin)
 
 [back to toc](#toc)
 
@@ -510,7 +613,6 @@ SEE <u>**examples**</u>: [Rufus](#App-Rufus.md#version)
 * CHM
 * Client
 * Cloud
-* Context Menu
 * Control Panel
 * Convert
 * Converter
@@ -547,7 +649,6 @@ SEE <u>**examples**</u>: [Rufus](#App-Rufus.md#version)
 * Hotkey
 * HTTPS
 
-* Icon
 * IDE
 * IM
 * Image
@@ -575,7 +676,6 @@ SEE <u>**examples**</u>: [Rufus](#App-Rufus.md#version)
 * Package
 * PDF
 * Physical Machine
-* Pin //an App
 * Progress-bar
 * Proxy
 
@@ -588,7 +688,6 @@ SEE <u>**examples**</u>: [Rufus](#App-Rufus.md#version)
 * Shared Directory
 * Shard Folder //VM or LAN?
 * Shell
-* Shortkey
 * Signature
 * Snapshot
 * SS
@@ -596,7 +695,6 @@ SEE <u>**examples**</u>: [Rufus](#App-Rufus.md#version)
 * System Proxy
 
 * Tab # Browser/File Manager
-* Taskbar
 * Task Manager
 * Terminal
 * Text
