@@ -12,7 +12,7 @@ updated on 29th Oct 2022
 
 **Rufus** is an app to make your USB Flash Drive an OS Installer.
 
-**pros**: FOSS, powerful, stable, easy of use, lightweigh(1.3MB as of 2022)  
+**pros**: FOSS, powerful, stable, easy of use, lightweigh(1.3MB as of 2022, [Version](terms.md#version) 3.20)  
 **cons**: only under Windows
 
 **official Website**: https://rufus.ie
@@ -23,7 +23,7 @@ updated on 29th Oct 2022
 
 + you have a **USB Flash Drive** of at least **8G** outside the [PC](terms.md#pc)
 + you have ***NO*** ***DATA*** you need on this USB Flash Drive, or you have ***[BACKUP](BACKUP.md)***ed them
-+ you have the **File of the OS Installer**
++ you have the **[File](terms.md#file) of the OS Installer**
 + you have a **[PC](terms.md#pc)** [Running](terms.md#run) **Windows**
 + you have a **network** connection
 
@@ -31,19 +31,19 @@ updated on 29th Oct 2022
 
 ## Rufus - Chapter 1: Download an Installer 
 
-Download simply means to Copy File(s) from another computer to the one you're using via network:
+Download simply means to Copy [File](terms.md#file)(s) from another computer to the one you're using via network:
 
 1. launch a Browser
 2. access https://rufus.ie/
 3. Scroll down to the section of `Download`
-4. Click `Rufus 3.20`(as of 2022) to Download <a name="version" />(here '3.20' is the Version, and it will grow bigger if the author of Rufus Upgrades Rufus).
+4. Click `Rufus 3.20`(as of 2022) to Download <a name="version" />(here '3.20' is the [Version](terms.md#version) number)
 
 ![IMG](https://www.jea123.tk/img/App-Rufus-DL-1.png)
 
-once done, the `.exe` File(`rufus-3.20.exe`) should be under such a **Path**:  
+once done, the *`.exe`* [File](terms.md#file) (*`rufus-3.20.exe`*) should be under such a Path:  
 *`C:\Users\YOUR-USERNAME\Downloads\`*
 
-***NOTE***: if you only see `rufus-3.20`, that's probably because its Extension is hidden, and it could be shown by [Configuring Windows] (OS-Win10.md#cfg-fs)
+***NOTE***: if you only see *`rufus-3.20`*, that's probably because its Extension is hidden, and it could be shown by [Configuring Windows] (OS-Win10.md#cfg-fs)
     
 <u>**e.g.**</u> your username is 'BidenCurve', then the Path is:  
 *`C:\Users\BidenCurve\Downloads\`*
@@ -54,7 +54,7 @@ PS: '\' is the "Path Separator" in Windows
  
 ---
 
-by the way, if you're using GNU/Linux to Download, then the `.exe` File should be under such a Path:  
+by the way, if you're using GNU/Linux to Download, then the *`.exe`* [File](terms.md#file) should be under such a Path:  
 *`/home/YOUR-USERNAME/Downloads/`*
 
 PS: '/' is called "Path Separator" in GNU/Linux
@@ -65,7 +65,7 @@ PS2: you may ask why '\' and '/' if you're inquisitive? why not just '/', as '/'
     
 [back to toc](#toc)
 
-## Rufus - Chapter 2: (for ***SECURITY***; optional) Verify the Installer
+## Rufus - Chapter 2: (for ***SECURITY***; optional) Verify the Installer <a name="verify" />
 
 (1.) launch a Browser
 
@@ -81,7 +81,7 @@ PS2: you may ask why '\' and '/' if you're inquisitive? why not just '/', as '/'
 
 (6.) Click `Downloads`
 
-(7.) Right-Click the `.exe` File(`rufus-3.20.exe`), then on the [Context Menu](terms.md#context-menu), Click `Properties`
+(7.) Right-Click the *`.exe`* [File](terms.md#file) (*`rufus-3.20.exe`*), then on the [Context Menu](terms.md#context-menu), Click `Properties`
 
 ![IMG](https://www.jea123.tk/img/App-Rufus-Verify-1.png)
 
@@ -127,13 +127,17 @@ needn't
 
 first of all, **plug** the prepared USB Flash Drive into a USB Port of the [PC](terms.md#pc) (better **USB 2.0**, which is ***NOT*** painted in **blue**, the color for USB 3; better **without an extended USB cable**; better a **rear instead of a front** Port if your [PC](terms.md#pc) is not a laptop).
 
-<u>**e.g.**</u> I use a USB Flash Drive of 8G Labeled `FLA_D_WIN`, and you can see it's [Mount](terms.md#mount)ed as `D:`(read as "Drive D")
+at this moment, you can launch [Windows Explorer](App-WindowsExplorer.md#launch)(a Shortcut is to press the [Hotkey](terms.md#hotkey) `WIN+E`) to verify it's [Mount](terms.md#mount)ed
+
+<u>**e.g.**</u> I use a USB Flash Drive of 8G Labeled `FLA_D_WIN`, and you can see it's [Mount](terms.md#mount)ed as *`D:`*(read as "Drive D")
+
+PS: sometimes you see nothing, but it's still possible that everything is OK. maybe Windows couldn't recognize the USB Flash Drive but Rufus could.
 
 ![IMG](https://www.jea123.tk/img/App-Rufus-Run-0PRE.png)
 
 ---
 
-next, Double-Click the Downloaded Rufus *`.exe`* File to launch Rufus (
+next, launch [Windows Explorer](App-WindowsExplorer.md#launch)(a Shortcut is to press the [Hotkey](terms.md#hotkey) `WIN+E`) & navigate to and Double-Click the Downloaded Rufus *`.exe`* [File](terms.md#file) to launch Rufus (
 
 if out pops a Dialog titled `User Account Control`, just Click `Yes`
 
@@ -158,26 +162,26 @@ well, now let' start formally!
     1. Move your mouse so that the mouse Cursor points at the device you select
     2. Click on it
 
-(2.) select, in the `Boot selection` section, the File of the OS Installer (an *.iso* File). details of how:
+(2.) select, in the `Boot selection` section, the [File](terms.md#file) of the OS Installer (an *.iso* [File](terms.md#file)). details of how:
 
 (2.1.) Click `SELECT`
 
 ![IMG](https://www.jea123.tk/img/App-Rufus-Run-2.png)
 
-(2.2.) navigate to the File of the OS Installer & Click it, then Click `Open`
+(2.2.) navigate to the [File](terms.md#file) of the OS Installer & Click it, then Click `Open`
 
 ![IMG](https://www.jea123.tk/img/App-Rufus-Run-2b.png)
 ![IMG](https://www.jea123.tk/img/App-Rufus-Run-2c.png)
 
-now you can see the File of the OS Installer is selected
+now you can see the [File](terms.md#file) of the OS Installer is selected
 
 ![IMG](https://www.jea123.tk/img/App-Rufus-Run-2MOD.png)
 
-(3.) (optional) we can also Verify the File of the OS Installer here by Clicking the symbol of check:
+(3.) (optional) we can also Verify the [File](terms.md#file) of the OS Installer here by Clicking the symbol of check:
 
 ![IMG](https://www.jea123.tk/img/App-Rufus-Run-3.png)
 
-after some seconds(or minutes), there pops a Dialog displaying the [Hashes/Checksums](terms.md#hash) of the File of the OS Installer.  
+after some seconds(or minutes), there pops a Dialog displaying the [Hashes/Checksums](terms.md#hash) of the [File](terms.md#file) of the OS Installer.  
 usually there should be nothing wrong.  
 
 Click `OK`
