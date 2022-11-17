@@ -20,6 +20,19 @@ App = Applicaion
 
 [back to toc](#toc)
 
+### Associate <a name="associate" />
+
+when you Open a File, it's either a Program or not:
+
++ if it's a Program: it's launched
++ if it's not a Program: a default Program is launched and this File is Opened by that Program; so all Files with the same Extension as this File are called **Associated** with that Program
+
+<u>**e.g.**</u>
+
++ (in Windows) *`.TXT`* File is by default Associated with the Program *`notepad.exe`*
+
+[back to toc](#toc)
+
 ### Browser <a name="browser" />
 
 Browser = Web Browser: an App to surf on Internet  
@@ -76,7 +89,7 @@ it means to let Software work as you Command, as long as the author of the Softw
 
 ### Context Menu <a name="context-menu" />
 
-the Menu that appears when you Right-Click
+the menu that appears when you Right-Click
 
 <u>e.g.</u>
 
@@ -109,8 +122,8 @@ more words about Mount: a Disk Partition must be given a Path to use - this is M
 
 <u>**e.g.**</u> of Mount:
 
-+ (in GNU/Linux) `/`
-+ (in Windows) `C:`(read as "Drive C")
++ (in GNU/Linux) *`/`*
++ (in Windows) *`C:`*(read as "Drive C")
  
 [back to toc](#toc)
 
@@ -144,6 +157,8 @@ as *GNU/Linux* is free, it has many Distributions:
 
 Download simply means to Copy File(s) from another computer to the one you're using via network
 
+opposite of Upload
+
 [back to toc](#toc)
 
 ### Edition <a name="edition" />
@@ -166,13 +181,13 @@ Execute: roughly means Run
 
 the last part(after the last dot '.') of the name of a File.  
 
-it tells what Type/Format the File is.  
+it tells what Format/Type the File is.  
 
 <u>**e.g.**</u> the Extension of a File named 'Readme.txt' is 'txt', so 'Readme.txt' is a Text File.
 
-more words about Extension: Extension may be changed on purpose, but the File Type/Format doesn't change.
+more words about Extension: Extension may be changed on purpose, but the File Format/Type doesn't change.
 
-<u>**e.g.**</u> 'Readme.txt' is Renamed to 'Readme.ext', but it's still a Text File, although people may be confused.
+<u>**e.g.**</u> 'Readme.txt' is Renamed to 'Readme.exe', but it's still a Text File, although people may be confused.
 
 [related Configuration in Windows](OS-Win10.md#extension)
 
@@ -195,6 +210,10 @@ SEE [Extension](#extension)
 refer to [Windows Explorer](App-WindowsExplorer.md#fm)
 
 [back to toc](#toc)
+
+### File Type <a name="file-type" />
+
+File Type = [File Format](#file-format)
 
 ### Format(noun) <a name="format-n" />
 
@@ -262,15 +281,51 @@ If two Files share the same Hash, they probably are the same File in practice; b
 
 ### Hotkey <a name="hotkey" />
 
-a kind of Shortkey by pressing a combination of keys
+a kind of Shortkey by pressing a combination of keys or just a key: press and then release all the keys at the same time (although accurately speaking, the 1st key is pressed about 0.1 second earlier)
 
-<u>**e.g.**</u>
+<u>**e.g.**</u> of a combination of keys:
 
-+ CTRL+ALT+DEL
-+ CTRL+ALT+F7
-+ [ALT+TAB](OS-Win10.md#hotkey-at)
-+ [WIN+E](OS-Win10.md#hotkey-we)
-+ WIN+R
++ `CTRL+ALT+DEL`
++ `CTRL+ALT+F7`
+
++ (Windows only) `WIN+R`: to open a Dialog to Execute a Command
++ (Windows only) `WIN+E`: to launch [Windows Explorer](App-WindowsExplorer.md) <u>**e.g.**</u> [here](OS-Win10.md#hotkey-we)
+
++ `ALT+TAB`: to switch between Window-s <u>**e.g.**</u> [here](OS-Win10.md#hotkey-at)
+
++ `ALT+F4`: to close a Window/File
++ `CTRL+W`: to close a Window/File
+
++ `CTRL+O`: to Open a Window/File
++ `CTRL+S`: to Save a Window/File
+
++ `CTRL+HOME`: to go to the beginning of a File
++ `CTRL+END`: to go to the end of a File
+
++ `CTRL+F`: to Find //its CLI counterpart: [*grep*](How-to-use-grep.html) (tbd)
+
++ `CTRL+A`: to Select All
++ `CTRL+C`: to Copy 
++ `CTRL+X`: to Cut
++ `CTRL+V`: to Paste 
+
+<u>**e.g.**</u> of just a key:
+
++ (Windows only) `WIN`: to Open the Windows menu: <u>**e.g.**</u> [here](App-7-Zip.md#hotkey-win)
+
+VIDEO link of find, switching! (tbd)
+
+#### in CLI
+
+* Press the `Up` key for n times: auto-type the previous n-th Command.  
+Alternatively, type that Command manually.
+* Press the `Down` key for n times: auto-type the next n-th Command.  
+Alternatively, type that Command manually.
+* Press the `Tab` key for ONE time: auto-complete if there is only one candidate.  
+Alternatively, type that Command manually.
+* Press the `Tab` key for TWO times: list all candidates.  
+Alternatively, type that Command manually.
+* Press the `Enter` key: to execute a Command.
 
 [back to toc](#toc)
 
@@ -346,6 +401,25 @@ maybe **Shithole Age**: without your knowing and consent, all kinds of Softwares
 maybe **Cloud/Hell Age**: you needn't Install an app at all. all you need is a network Link to use a particular app. sounds perfect? i'm skeptical unless the old ways also exist widespread.
 
 PS: I invented the ages names myself, so they're not conventional names.
+
+[back to toc](#toc)
+
+### Main Window <a name="main-window" />
+
+when you launch an app, you will see a Window, usually.  
+that Window is called the Main Window (of that app)
+
+<u>**e.g.**</u>:
+
++ [the Main Window of 7-Zip](App-7-Zip.md#mw)
+
+[back to toc](#toc)
+
+### Main Menu <a name="main-menu" />
+
+<u>**examples of Main Menu**</u>:
+
++ [the Main Menu of 7-Zip](App-7-Zip.md#mm)
 
 [back to toc](#toc)
 
@@ -442,17 +516,28 @@ to Pack File(s) means to put the File(s) into a single new File.
 
 <u>**e.g.**</u> you have three Files of a app called 'myApp' in a Dir called 'myApp':  
 
-+ `myApp.exe` //the main Program File
-+ `myApp.asc` //the Signature File (for ***SECURITY***) of the main Program File
-+ `myApp.ini` //the Configuration File of myApp  
++ *`myApp.exe`* //the main Program File
++ *`myApp.asc`* //the Signature File (for ***SECURITY***) of the main Program File
++ *`myApp.ini`* //the Configuration File of myApp  
 
 you want to publish myApp on your own Website so that others can Download it.  
 
-so you Pack them into one single File called `myApp.zip` so that others only need to Download once rather than three times.
+so you Pack them into one single File called *`myApp.zip`* so that others only need to Download once rather than three times.
 
-PS: when you Pack, you can select the three Files and Pack, or you can select the Dir `myApp` and Pack. either is conventional.  
+PS: when you Pack, you can select the three Files and Pack, or you can select the Dir *`myApp`* and Pack. either is conventional.  
 
 for more examples, you can refer to [7-Zip](App-7-Zip.md) 
+
+[back to toc](#toc)
+
+### Parent Dir <a name="parent-dir" />
+
+<u>**e.g.**</u> let's use a Path *`/home/I/Downloads`* as an example:
+
++ *`/home/I/`* is the Parent Dir of *`/home/I/Downloads`* 
++ *`/home/`* is the Parent Dir of *`/home/I/`* 
++ *`/`* is the Parent Dir of *`/home/`* 
++ *`/`* has no Parent Dir
 
 [back to toc](#toc)
 
@@ -468,20 +553,18 @@ Path is the address of a computer File.
 
 <u>**e.g.**</u> 
 
-+ `/home/debian/` is a Path in Linux
-+ `C:\Users\Windows\` is a Path in Windows
++ *`/home/debian/`* is a Path in Linux
++ *`C:\Users\Windows\`* is a Path in Windows
 
-PS: `/` or `\` is the "Path Separator" in GNU/Linux or Windows, respectively.  [details](#path-separator)
+PS: *`/`* or *`\`* is the "Path Separator" in GNU/Linux or Windows, respectively.  [details](#path-separator)
 
 [back to toc](#toc)
 
 ### Path Separator<a name="path-separator" />
 
-`/` or `\` is the "Path Separator" in GNU/Linux or Windows, respectively.   
-`/` is called 'slash'
-`\` is called 'backslash'
+*`/`*('slash') or *`\`*('backslash') is the "Path Separator" in GNU/Linux or Windows, respectively.   
 
-PS: you may ask why `/` and `\` if you're inquisitive? why not just `/`, as `/` was used as "Path Separator" much earlier than `/`? I guess that's because Microsoft wanted to be different :)
+PS: you may ask why *`/`* AND *`\`* if you're inquisitive? why not just *`/`*, as *`/`* was used as "Path Separator" much earlier than *`/`*? I guess that's because Microsoft (they develop Windows) wanted to be different :)
 
 [back to toc](#toc)
 
@@ -523,7 +606,7 @@ Process = a Running Program (img: (tbd)
 
 Program = a Runnable/Executable File of a Software. <u>**examples**</u>:
 
-+ `rufus-3.20.exe` (read [Rufus](App-Rufus.md) and you'll get the idea)
++ *`rufus-3.20.exe`* (refer to [Rufus](App-Rufus.md) and you'll get the idea)
 
 [back to toc](#toc)
 
@@ -545,6 +628,16 @@ Set(verb)/Setting(noun) = Configure(verb)/Configuration(noun)
 
 [back to toc](#toc)
 
+### Shortkey <a name="shortkey" />
+
+Shortkey is quicker than Clicking with a mouse 
+
+<u>**e.g.**</u>
+
++ `CTRL+S' to Save the File that is being edited  
+
+ALSO SEE [Hotkey](#hotkey)
+
 ### Software <a name="software" />
 
 Software, on the contrary (of Hardware), means something you are unable to touch  
@@ -554,6 +647,12 @@ Software, on the contrary (of Hardware), means something you are unable to touch
 some may argue that they can be touched, but technically it's the screen that is touched.
 
 [back to toc](#toc)
+
+### Tab <a name="tab" />
+
+<u>**examples of Tab**</u>:
+
++ [Tab in 7-Zip](App-7-Zip.md#tab)
 
 ### Task <a name="task" />
 
@@ -583,9 +682,18 @@ SEE [Pin](#pin)
 
 [back to toc](#toc)
 
+### Upload <a name="upload" />
+
+Upload simply means to Copy File(s) from the computer you're using to another one via network
+
+opposite of Download
+
+[back to toc](#toc)
+
 ### Version <a name="version" />
 
-SEE <u>**examples**</u>: [Rufus](#App-Rufus.md#version)
+Version is a number indicating that the author(s) of a Software has updated his(here 'his' including 'her') Software.  
+it usually starts from 1 or 1.0 or 0.1 or 0.0.1, etc, then goes up
 
 [back to toc](#toc)
 
@@ -646,7 +754,6 @@ SEE <u>**examples**</u>: [Rufus](#App-Rufus.md#version)
 * Hacker
 * Homepage
 * Host
-* Hotkey
 * HTTPS
 
 * IDE
@@ -701,7 +808,6 @@ SEE <u>**examples**</u>: [Rufus](#App-Rufus.md#version)
 * Text Editor
 * Toolbar
 
-* Upload
 
 * Viewer
 * Virutal Machine
