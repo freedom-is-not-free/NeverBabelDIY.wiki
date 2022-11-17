@@ -26,6 +26,23 @@ however, it's possible that your laptop manufacturer has added some Softwares ot
 
 so I personally recommend Installing Windows 10 yourself.
 
+---
+
+***ADVANCED BEGINs*** (**ignore** this section if you're a beginner)
+
+Windows XP - Configuration:
+
++ create a password
+
+Windows XP - Driver:
+
++ AHCI
++ Chipset + video + audio + LAN: bundled
+
+***ADVANCED ENDs***
+
+---
+
 [back to toc](#toc)
 
 ## Windows 10 - Chapter 0: prerequisite
@@ -36,13 +53,13 @@ so I personally recommend Installing Windows 10 yourself.
 4. you have ***NO*** ***DATA*** you need on this [DISK](terms.md#disk), or you have ***[BACKUP](BACKUP.md)***ed them
 5. you have a **USB Flash Drive** of at least **8G** outside the [PC](terms.md#pc)
 6. you have ***NO*** ***DATA*** you need on this USB Flash Drive, or you have ***[BACKUP](BACKUP.md)***ed them
-7. you have a **[PC](terms.md#pc)** [Running](terms.md#run) an OS(like Windows)(it could be the same [PC](terms.md#pc) mentioned in the above prerequisites, or another one), so that it can be used to Download, Verify & Burn the Installer of our OS
+7. you have a **[PC](terms.md#pc)** [Running](terms.md#run) an OS(like Windows)(it could be the same [PC](terms.md#pc) mentioned in the above prerequisites, or another one), so that it can be used to [Download](terms.md#download), Verify & Burn the Installer of our OS
 
 [back to toc](#toc)
 
 ## Windows 10 - Chapter 1: Download an Installer 
 
-Download simply means to Copy File(s) from another computer to the one you're using via network. and here are some means to retrieve a Windows Installer;
+Download simply means to Copy [File](terms.md#file)(s) from another computer to the one you're using via network. and here are some means to retrieve a Windows Installer;
 
 + [official Link][1] 
 + Search Online (means Search on Internet) 
@@ -69,7 +86,7 @@ you can use Windows or GNU/Linux to Verify. here are the details:
 
 (2.) launch [Windows Explorer](App-WindowsExplorer.md#launch)(a Shortcut is to press the [Hotkey](terms.md#hotkey) `WIN+E`) <a name="hotkey-we" />
 
-(3.) navigate to the File of the OS Installer, then:
+(3.) navigate to the [File](terms.md#file) of the OS Installer, then:
 
 1. Right-Click on it
 2. then on the [Context Menu](terms.md#context-menu), Move mouse to `7-Zip`
@@ -114,7 +131,7 @@ then:
 
 (1.) launch [Terminal](App-Terminal.md) (tbd)
 
-(2.) navigate to the File of the OS Installer
+(2.) navigate to the [File](terms.md#file) of the OS Installer
 
 (3.) type `sha256sum FILENAME`
 
@@ -496,6 +513,7 @@ for ***SECURITY*** reason, I strongly recommend you turn on `File name extension
 
 ***ADVANCED BEGINs*** (**ignore** this section if you're a beginner)
 
++ DNS for ***PRIVACY***
 + `Rename` PC
 + ***NO*** `Remote Assistance`
 + (for a VM)
