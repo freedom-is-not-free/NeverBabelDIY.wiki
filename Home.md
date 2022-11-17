@@ -31,7 +31,7 @@ a: this is the intentional **style** of this technical blog: (almost) all words 
 
 q: **what** is this tutorial about? 
  
-a: to teach to Install & Configure & use [Softwares](#terms.md#software):
+a: to teach to Install & Configure & use [Softwares](#terms.md#software) including:
  
 1. [OS](#terms.md#os)es: [GNU/Linux](#linux) or [Windows](#win)
 2. apps: <u>**e.g.**</u> VLC/MPC-HC the Video Player(tbd)
@@ -124,7 +124,7 @@ last but not least: my advice on how to master this tutorial: ***use in daily li
 2. you know how to use a **mouse**(like Move/Click/Left-Click/Right-Click/Double-Click/Scroll)
 3. you have some experience in using an **OS**, even that's just a smartphone
 4. you have some experience in using a **Browser**, even that's just the default Browser in a smartphone
-5. you'd *better* have some experience in **File operations**, like Copy/Paste a File from a computer to a Flash Drive. otherwise, please read & practice [basic File operations](App-WindowsExplorer.md) at first (tbd)
+5. you'd *better* have some experience in **[File](terms.md#file) operations**, like Copy/Paste a [File](terms.md#file) from a computer to a Flash Drive. otherwise, please read & practice [basic File operations](App-WindowsExplorer.md#fm) at first
 
 [back to toc](#toc)
 
