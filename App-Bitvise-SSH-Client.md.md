@@ -1,4 +1,4 @@
-# DIY the Software System of your PC - Bitvise SSH Client
+# DIY the [Software](terms.md#software) System of your PC - Bitvise SSH Client
  
 by ***NeverBabel(writer) & Elsa(tester) & Anna(tester)***  
 License: CC BY-SA https://creativecommons.org/licenses/  
