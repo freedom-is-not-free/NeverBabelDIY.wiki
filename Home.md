@@ -1,8 +1,8 @@
-# DIY(Do It Yourself) the Software System of your PC(Personal Computer, NOT Political Correctness) 
+# DIY(Do It Yourself) the [Software](terms.md#software) System of your PC(Personal Computer, NOT Political Correctness) 
  
 by ***NeverBabel(writer) & Elsa(tester) & Anna(tester)***  
 License: CC BY-SA https://creativecommons.org/licenses/  
-updated on 29th Oct 2022  
+updated on 19th Nov 2022  
 
 <a name="toc" />
 
@@ -25,15 +25,15 @@ q: are you making basic grammar mistakes? you don't begin a sentence capitalized
 a: this is the intentional **style** of this technical blog: (almost) all words are lowercase except for:
 
 1. proper names
-2. computer jargon(unless they are already widely used by common people and are even known well by a newcomer). here is [my list of most of the terms used](terms.md), but you needn't study them, for (most time) I'll Link to a particular term if necessary.
+2. computer jargon(unless they are already widely used by common people and are even known well by a novince). here is [my list of most of the terms used](terms.md), but you needn't study them, for (most time) I'll Link to a particular term if necessary.
 
 ---
 
 q: **what** is this tutorial about? 
  
-a: to teach to Install & Configure & use [Softwares](#terms.md#software) including:
+a: to teach to [Install](terms.md#install) & [Configure](terms.md#configure) & use [Software](terms.md#software) including:
  
-1. [OS](#terms.md#os)es: [GNU/Linux](#linux) or [Windows](#win)
+1. [OS](terms.md#os): [GNU/Linux](#linux) or [Windows](#win)
 2. apps: <u>**e.g.**</u> VLC/MPC-HC the Video Player(tbd)
 
 ---
@@ -42,18 +42,20 @@ q: **what** is ***NOT*** this tutorial about?
 
 a:
 
-1. [Hardware](#terms.md#hardware) DIY
-2. devices other than PC(Personal Computer), like smartphones
+1. [Hardware](terms.md#hardware) DIY
+2. devices other than [PC](terms.md#pc), like smartphones
 
 ---
 
 q: what is **Hardware/Software/OS/etc.**?  
 
-a: <a name="hw" /> **[Hardware](terms.md#hardware)**
+a: 
+
+<a name="hw" /> **[Hardware](terms.md#hardware)**
 
 <a name="sw" /> **[Software](terms.md#software)**
 
-<a name="foss" /> about the Softwares introduced: (mostly) **[FOSS](terms.md#foss)**. Windows is not FOSS, but it's a good beginning for beginners, and it's pre-Installed by most Laptop manufacturers.
+<a name="foss" /> about the [Software](terms.md#software) introduced: (mostly) **[FOSS](terms.md#foss)**. [Windows](#win) is not [FOSS](terms.md#foss), but it's a good beginning for beginners, and it's pre-Installed by most laptop manufacturers.
 
 <a name="os" /> **[OS](terms.md#os)**
 
@@ -71,7 +73,7 @@ a: <a name="hw" /> **[Hardware](terms.md#hardware)**
 
 q: **why**?  
 
-a: for God, for liberty/freedom
+a: for God, for liberty/freedom. and I recommend [FSF](https://www.fsf.org/) and [EFF](https://www.eff.org/) as long as they stick to their principle: liberty/freedom/privacy/free speech etc. PS: shame on ACLU (I donated to them before), which is 'woke' now and is straying away from their principle like free speech.
 
 ---
 
@@ -89,15 +91,15 @@ q: **whom** is ***NOT*** this tutorial for?
 
 a:
 
-1. those who don't care about freedom 
+1. those who don't care about freedom, or pretend to care (although they don't realize that themselves) 
 2. or have no interest at all in computers 
-3. or are already familiar with PC
+3. or are already familiar such computers
 
 ---
 
 q: what is the **prerequisite** to learn this tutorial?  
 
-a: SEE Chapter 0: prerequisite
+a: SEE [Chapter 0: prerequisite](#pre)
 
 ---
 
@@ -106,45 +108,47 @@ q: what is the **cost** to learn this tutorial?
 a:
 
 1. time 
-2. a PC(Personal Computer), whether laptop or not
+2. a [PC](terms.md#pc), whether laptop or not
 3. a network connection 
-4. endure the inconvenience deliberately brought by many others because you are different from them, i.e, you are individual rather than collective
+4. endure the inconvenience deliberately brought by many others because you are different from them, i.e, you are individual rather than collective. PS: I admire team working and enjoy truly voluntary sharing and helping, otherwise I'd not have started this tutorial to help those who are in need, but cllective is something else.
 
 ---
 
 ---
 
-last but not least: my advice on how to master this tutorial: ***use in daily life*** your DIYed Software System
+last but not least: my advice on how to master this tutorial: ***use in daily life*** your DIYed [Software](terms.md#software System
 
 [back to toc](#toc)
 
-## chapter 0: prerequisite
+## chapter 0: prerequisite <a name="pre" />
 
-1. you know how to use a **keyboard** (like typing letters(including uppercase)/digits)
-2. you know how to use a **mouse**(like Move/Click/Left-Click/Right-Click/Double-Click/Scroll)
-3. you have some experience in using an **OS**, even that's just a smartphone
-4. you have some experience in using a **Browser**, even that's just the default Browser in a smartphone
-5. you'd *better* have some experience in **[File](terms.md#file) operations**, like Copy/Paste a [File](terms.md#file) from a computer to a Flash Drive. otherwise, please read & practice [basic File operations](App-WindowsExplorer.md#fm) at first
+1. you know how to use a **keyboard**, <u>**e.g.**</u> type letters(including uppercase)/digits, better if you know how to press `ENTER`(or called `RETURN`)/`ESC` and even [Hotkey](terms.md#hotkey)s 
+2. you know how to use a **mouse**, <u>**e.g.**</u> Move/Click(=Left-CLick)/Left-Click/Right-Click/Double-Click/Scroll a mouse
+3. you have some experience in using an **[OS](terms.md#os)**, even that's just of a smartphone
+4. you have some experience in using a **[Browser](terms.md#browser)**, even that's just the default [Browser](terms.md#browser) in a smartphone
+5. you'd ***better*** have some experience in **[basic File Operations](App-WindowsExplorer.md#fm)**, like Copy/Cut/Paste etc. otherwise, please read & practice [basic File operations](App-WindowsExplorer.md#fm) before you use [Software](terms.md#software)
+
+in a word, you can be close to an absolute beginner but are ***NOT***
 
 [back to toc](#toc)
 
 ## chapter 1: Windows <a name="win" />
 
-1. [Install(&Update) & Configure **Windows**](OS-Win10.md) 
-2. Install & Configure **[Drivers](Driver.md)**, if necessary
-3. Install & Configure & use **[apps](Apps.md)** under Windows
+1. [Install](terms.md#install)(&update) & [Configure](terms.md#configure) [**Windows**](OS-Win10.md) 
+2. [Install](terms.md#install) & [Configure](terms.md#configure) **[Drivers](Driver.md)**, if necessary
+3. [Install](terms.md#install) & [Configure](terms.md#configure) & use **[apps](Apps.md)**
 
 [back to toc](#toc)
 
-## chapter 2: GNU/Linux (you can try if you are ***NOT*** an absolute beginner) <a name="linux" />
+## chapter 2: GNU/Linux (you can try if you are ***NOT*** a newbie) <a name="linux" />
 
-1. Install(&Update) & Configure **GNU/Linux**
-2. Install & Configure **Drivers**, if necessary
-3. Install & Configure & use **Apps** under GNU/Linux
+1. [Install](terms.md#install)(&update) & [Configure](terms.md#configure) [**GNU/Linux**](OS-Deb10.md) 
+2. [Install](terms.md#install) & [Configure](terms.md#configure) **[Drivers](Driver.md)**, if necessary
+3. [Install](terms.md#install) & [Configure](terms.md#configure) & use **[apps](Apps.md)**
 
 [back to toc](#toc)
 
-## chapter 3: VM(Virtual Machine), when you are ***NOT*** a newbie
+## chapter 3: [VM](terms.md#vm), when you are ***NOT*** a novice
 
 tbd(to-be-done)
 
