@@ -1,8 +1,8 @@
-# DIY the Software System of your PC - Windows 10 
+DIY(Do It Yourself) the [Software](terms.md#software) System of your PC(Personal Computer, NOT Political Correctness) - Windows 10 
  
 by ***NeverBabel(writer) & Elsa(tester) & Anna(tester)***  
 License: CC BY-SA https://creativecommons.org/licenses/  
-updated on 29th Oct 2022  
+updated on 19th Nov 2022  
 
 <a name="toc" />
 
@@ -10,21 +10,21 @@ updated on 29th Oct 2022
 
 ## Windows 10 - preface
 
-as has been mentioned, although Windows is NOT a FOSS(Free and Open-Source Software) OS, it's an OS good to begin from. and some beginners might even later get used to a FOSS OS(like GNU/Linux).
+as has been mentioned, although Windows is not a [FOSS](terms.md#foss) [OS](terms.md#os), it's an [OS](terms.md#os) easy to begin with. and some beginners might even later get used to a [FOSS](terms.md#foss) [OS](terms.md#os), like [GNU/Linux](OS-Deb10.md).
 
-as of 2022, a new laptop is probably pre-Installed with Windows 10, so you may think you needn't Install it yourself. but what if your Windows 10 is in a mess? here are two means for such a situation:
+as of 2022, a new laptop is probably pre-[Install](terms.md#install)ed with Windows 10, so you may think you needn't [Install](terms.md#install) it yourself. but what if your Windows 10 is in a mess? here are two means for such a situation:
 
-### means 1: reset the OS
+### means 1: reset the [OS](terms.md#os)
 
-some manufacturers may provide a quick way to reset the OS of your laptop(***WARNING***: ALL ***DATA*** ON THE [DISK](terms.md#disk) WHERE YOUR OS RESIDES WILL BE GONE BY DOING SO; ***[BACKUP](BACKUP.md)*** WHAT YOU NEED BEFORE THE RESET), and of coz., you can contact the customer service of your manufacturer to get guide if you need/want to.
+some manufacturers may provide a quick way to reset the [OS](terms.md#os) of your laptop(***WARNING***: ***ALL DATA*** ON THE [DISK](terms.md#disk) WHERE YOUR [OS](terms.md#os) RESIDES WILL BE ***ERASED*** BY DOING SO; ***[BACKUP](BACKUP.md)*** WHAT YOU NEED BEFORE THE RESET), and of coz., you can contact the customer service of your manufacturer to get guide if you need/want to.
 
-### means 2: reInstall the OS
+### means 2: re[Install](terms.md#Install) the [OS](terms.md#os)
 
-however, it's possible that your laptop manufacturer has added some Softwares other than Windows 10. although many of them are harmless(yet perhaps slow down your [PC](terms.md#pc)), some are ***NOT*** friendly or even harmful and is hence called **Malware**. 
+however, it's possible that your laptop manufacturer has added some [Software](terms.md#software) other than Windows 10. although many of them are harmless(yet perhaps slow down your [PC](terms.md#pc)), some are ***NOT harmless*** and is hence called **Malware**.
 
-<u>**for example**</u>, you can Search Online (means Search on Internet) "malware laptop build-in". and if you can see no related result pages at all, change a Search Engine because it's likely that that Search Engine is compromised - at least at this moment on this issue.
+proof: you can Search [Online](terms.md#online) "malware laptop build-in". if you can't see related result pages at all, change a [Search Engine](terms.md#se) because it's likely that that Search Engine is compromised - at least at this moment on this issue.
 
-so I personally recommend Installing Windows 10 yourself.
+so I personally recommend [Install](terms.md#install)ing Windows 10 yourself.
 
 ---
 
@@ -47,22 +47,24 @@ Windows XP - Driver:
 
 ## Windows 10 - Chapter 0: prerequisite
 
-1. you have a **[PC](terms.md#pc)** for the OS to be Installed
-2. you have a **network** connection because you need to Update your OS if your Installer is not the latest (this implies that being Offline until Update is practical)
-3. you have a **[DISK](terms.md#disk)**(better be an SSD so that your OS won't be too slow, as of 2022) of at least about **128G** ready for use inside the [PC](terms.md#pc)
-4. you have ***NO*** ***DATA*** you need on this [DISK](terms.md#disk), or you have ***[BACKUP](BACKUP.md)***ed them
-5. you have a **USB Flash Drive** of at least **8G** outside the [PC](terms.md#pc)
-6. you have ***NO*** ***DATA*** you need on this USB Flash Drive, or you have ***[BACKUP](BACKUP.md)***ed them
-7. you have a **[PC](terms.md#pc)** [Running](terms.md#run) an OS(like Windows)(it could be the same [PC](terms.md#pc) mentioned in the above prerequisites, or another one), so that it can be used to [Download](terms.md#download), Verify & Burn the Installer of our OS
++ you have a **[PC](terms.md#pc)** for the [OS](terms.md#os) to be [Install](terms.md#install)ed
++ you have a **network** connection because you need to update your [OS](terms.md#os) if your [Install](terms.md#install)er is not the latest (this implies that being [Offline](terms.md#offline) in the course of [Install](terms.md#install)ation is practical)
++ you have a **[DISK](terms.md#disk)** (better be an **SSD** so that your [OS](terms.md#os) won't be too slow, as of 2022) ready for use inside the [PC](terms.md#pc) of at least about **128GB**  
++ you have ***NO DATA*** you need on this [DISK](terms.md#disk), or you have ***[BACKUP](BACKUP.md)***ed them
++ you have a **USB Flash Drive** ready for use outside the [PC](terms.md#pc) of at least **8GB**
++ you have ***NO DATA*** you need on this USB Flash Drive, or you have ***[BACKUP](BACKUP.md)***ed them
++ you have a **[PC](terms.md#pc)** [Run](terms.md#run)ning an [OS](terms.md#os)(like Windows) so that it can be used to [Download](#download), [Verify](#verify) & Burn(#burn) the [Install](terms.md#install)er of our [OS](terms.md#os). it could be the same [PC](terms.md#pc) mentioned in the prerequisites #1, or another one
 
 [back to toc](#toc)
 
-## Windows 10 - Chapter 1: Download an Installer 
+## Windows 10 - Chapter 1: [Download](terms.md#download) an [Install](terms.md#install)er <a name="download" />
 
-Download simply means to Copy [File](terms.md#file)(s) from another computer to the one you're using via network. and here are some means to retrieve a Windows Installer;
+Download means [this](terms.md#download)
+
+here are some means to retrieve a Windows [Install](terms.md#install)er;
 
 + [official Link][1] 
-+ Search Online (means Search on Internet) 
++ Search [Online](terms.md#online)
 + contact Microsoft
 
 any way, you need to purchase an Activation Code from Microsoft.
@@ -70,13 +72,13 @@ any way, you need to purchase an Activation Code from Microsoft.
 <a name="act-code" />
 
 q: what is **Activation Code**?  
-a: Windows is proprietary, so one has to buy it to use it. unlike Hardware, Software is virtual, and could be copied at nearly zero cost, so it is sold in a different way. Microsoft allow people to Download Windows freely([official Link][1]), but you must buy an Activation Code to legally use it. as for when to use the bought Activation Code, it's in the course of [Installation](#the-i)
+a: Windows is proprietary, so one has to buy it to use it. unlike [Hardware](terms.md#hardware), [Software](terms.md#software) is virtual, and could be Copied at nearly zero cost, so it is sold in a different way. Microsoft allow people to [Download](terms.md#download) Windows freely([official Link][1]), but you must buy an Activation Code to legally use it. as for when to use the bought Activation Code, it's in the course of [Installation](#act-code-install)
 
-nevertheless, in the case you already have bought a laptop with Windows 10 pre-Installed(which was already paid by, you know, you the consumer) but you want to Install Windows 10 yourself due to the reason mentioned earlier, can you get the Activation Code - whether from Microsoft or your laptop manufacturer - for free?
+nevertheless, in the case you already have bought a laptop with Windows 10 pre-[Install](terms.md#install)ed(which was already paid by, you know, you the consumer) but you want to [Install](terms.md#install) Windows 10 yourself due to the reason mentioned earlier, can you get the Activation Code - whether from Microsoft or your laptop manufacturer - for free?
 
 [back to toc](#toc)
 
-## Windows 10 - Chapter 2: (for ***SECURITY***; optional) Verify the Installer
+## Windows 10 - Chapter 2: (for ***SECURITY***; optional) Verify the [Install](terms.md#install)er <a name="verify" />
 
 you can use Windows or GNU/Linux to Verify. here are the details:
 
@@ -86,11 +88,11 @@ you can use Windows or GNU/Linux to Verify. here are the details:
 
 (2.) launch [Windows Explorer](App-WindowsExplorer.md#launch)(a Shortcut is to press the [Hotkey](terms.md#hotkey) `WIN+E`) <a name="hotkey-we" />
 
-(3.) navigate to the [File](terms.md#file) of the OS Installer, then:
+(3.) navigate to the [File](terms.md#file) of the OS [Install](terms.md#install)er, then:
 
 1. Right-Click on it
 2. then on the [Context Menu](terms.md#context-menu), Move mouse to `7-Zip`
-3. then on the secondary [Context Menu](terms.md#context-menu), Move mouse to `CRC SHA`
+3. then on the [Secondary Menu](terms.md#secondary-menu), Move mouse to `CRC SHA`
 4. then Click `SHA-256`
 
 ![IMG](https://www.jea123.tk/img/App-7-Zip-use-Verify-1.png)
@@ -99,11 +101,11 @@ you can use Windows or GNU/Linux to Verify. here are the details:
 
 ![IMG](https://www.jea123.tk/img/App-7-Zip-use-Verify-2.png)
 
-(5.) in the pop-up Dialog titled `Checksum information`, Double-Click the line of `SHA256`
+(5.) on the pop-up Dialog titled `Checksum information`, Double-Click the line of `SHA256`
 
 ![IMG](https://www.jea123.tk/img/App-7-Zip-use-Verify-3.png)
 
-(6.) in the pop-up Dialog titled `SHA256`, select the only line by Double-Clicking it
+(6.) on the pop-up Dialog titled `SHA256`, select the sole line by Double-Clicking it
 
 ![IMG](https://www.jea123.tk/img/App-7-Zip-use-Verify-4.png)
 
@@ -115,13 +117,13 @@ then:
 
 ![IMG](https://www.jea123.tk/img/App-7-Zip-use-Verify-4b.png)
 
-(7.) Click `OK` of the previous Dialog titled `Checksum information`
+(7.) close the previous Dialog titled `Checksum information` by Clicking `OK` on it
 
-(8.) Search Online (means Search on Internet):
+(8.) Search [Online](terms.md#online):
 
-1. launch a Browser
-2. go to a Search Engine
-3. in the Search Box of the Search Engine, press `CTRL + V`([Paste](terms.md#cp)) to Search & Verify
+1. launch a [Browser](terms.md#browser)
+2. go to a [Search Engine](terms.md#se)
+3. in the Search Box of the [Search Engine](terms.md#se), press `CTRL+V` to Paste to Search then Verify
 
 ![IMG](https://www.jea123.tk/img/App-7-Zip-use-Verify-5.png)
 
@@ -131,7 +133,7 @@ then:
 
 (1.) launch [Terminal](App-Terminal.md) (tbd)
 
-(2.) navigate to the [File](terms.md#file) of the OS Installer
+(2.) navigate to the [Parent Dir](terms.md#parent-dir) of the [File](terms.md#file) of the OS [Install](terms.md#install)er
 
 (3.) type `sha256sum FILENAME`
 
@@ -145,17 +147,17 @@ then:
 
 [back to toc](#toc)
 
-## Windows 10 - Chapter 3: Burn the Installer into a USB Flash Drive
+## Windows 10 - Chapter 3: Burn the [Install](terms.md#install)er into a USB Flash Drive <a name="burn" />
 
-**Burn** here means to 'Copy' the Installer to the USB Flash Drive. since OS is a special Software, its Installer has to be 'Copied' by a special app, like **Rufus**. details of how: click [here](App-Rufus.md)
+**Burn** here means to 'Copy' the [Install](terms.md#install)er to the USB Flash Drive. since [OS](terms.md#os) is a special [Software](terms.md#software), its [Install](terms.md#install)er has to be 'Copied' by a special app, like **[Rufus](App-Rufus.md)**.
 
-once this process is done, the USB Flash Drive will later be recognized as a Bootable(tbd) device by your [PC](terms.md#pc) during the Installation of the OS
+once this process is done, the USB Flash Drive will later be recognized as a Bootable(tbd) device by your [PC](terms.md#pc) during the [Install](terms.md#install)ation of the [OS](terms.md#os)
 
 [back to toc](#toc)
 
-## Windows 10 - Chapter 4: Install the OS from the USB Flash Drive just made
+## Windows 10 - Chapter 4: [Install](terms.md#install) the [OS](terms.md#os) from the USB Flash Drive just made
 
-I divide the Installation process into 3 parts: 
+I divide the [Install](terms.md#install)ation process into 3 parts: 
 
 + [pre-Installation](#pre-i)
 + [the-Installation](#the-i)
@@ -163,17 +165,17 @@ I divide the Installation process into 3 parts:
 
 let's dive in!
 
-### Windows 10 - Chapter 4.1: pre-Installation <a name="pre-i" />
+### Windows 10 - Chapter 4.1: pre-[Install](terms.md#install)ation <a name="pre-i" />
 
 (tbd) SEE BIOS
 
 [back to toc](#toc)
 
-### Windows 10 - Chapter 4.2: the Installation <a name="the-i" />
+### Windows 10 - Chapter 4.2: the [Install](terms.md#install)ation <a name="the-i" />
 
-welcome! Windows 10 Installer is working now, finally.
+welcome! Windows 10 [Install](terms.md#install)er is working now, finally.
 
-***CAUTION***: in the course of the Installation, if you see such an image below, just follow the instructions on the image. after dealing with **[Activation Code(aka. product key)](#act-code)**, Click `Next`:
+***CAUTION***: in the course of the [Install](terms.md#install)ation, if you see such an image below, just follow the instructions on the image to deal with **[Activation Code(aka. product key)](#act-code)**. after that, Click `Next`: <a name="act-code-install" />
 
 ![IMG](https://www.jea123.tk/img/OS-Win10-Install-00.png?)
 
@@ -185,9 +187,9 @@ then, just follow me step by step:
 
 ![IMG](https://www.jea123.tk/img/OS-Win10-Install-01.png?)
 
-PS: one might laught her head off that "your language is not in the list". God, please forgive people like her, for they don't what they're saying. there're so many different languages in the world: as long as two men couldn't literally understand what the other is speaking, they're speaking two different languages, even the two languages are called 'dialects' (due to propaganda by the state or the msm(main stream media) etc)
+PS: one might laught her head off that "your language is not in the list". God, please forgive people like her, for they don't what they're saying. there're so many different languages in the world: as long as two men couldn't literally understand what the other is speaking, they're speaking two different languages, even the two languages are called 'dialects' (due to propaganda by the state or the msm(main stream media) etc). 
 
-(2.) **confirmation** for formal Installation. Click `Install now`
+(2.) **confirmation** for formal [Install](terms.md#install)ation. Click `Install now`
 
 ![IMG](https://www.jea123.tk/img/OS-Win10-Install-02.png?)
 
@@ -195,35 +197,37 @@ if you see this, just wait.
 
 ![IMG](https://www.jea123.tk/img/OS-Win10-Install-02POST.png?)
 
-(3.) a list of possible **[Editions](#terms.md#edition)** in the Installer. select one [you've bought](#act-code)(you know, different Editions are of different price). then Click `Next` <a name="edition"/>
+(3.) a list of possible **[Edition](#terms.md#edition)s** in the [Install](terms.md#install)er. select one [you've bought](#act-code)(you know, different [Edition](#terms.md#edition) are of different price) by Clicking that [Edition](#terms.md#edition). then Click `Next` <a name="edition"/>
 
 ![IMG](https://www.jea123.tk/img/OS-Win10-Install-03.png?)
 
-(this screenshot below, from another Installer of Windows 10, also demostrated this same step.)
+(this [Screenshot](terms.md#screenshot) below, from another [Install](terms.md#install)er of Windows 10, also demostrated this same step.)
 
 ![IMG](https://www.jea123.tk/img/OS-Win10-Install-03ALT.png?)
 
 (4.) **license**: just Check `I accept the license terms` (by Clicking the small square just left to it) for otherwise you can't proceed. then Click `Next`
 
 ![IMG](https://www.jea123.tk/img/OS-Win10-Install-04.png?)
+
 ![IMG](https://www.jea123.tk/img/OS-Win10-Install-04MOD.png?)
 
-(5.) we want a fresh Installation, ***NOT*** upgrading an exising Windows, so Click `Custom: Install Windows only (advanced)`
+(5.) we want a fresh [Install](terms.md#install)ation, ***NOT*** upgrading an exising Windows, so Click `Custom: [Install](terms.md#install) Windows only (advanced)`
 
 ![IMG](https://www.jea123.tk/img/OS-Win10-Install-05.png?)
+
 ![IMG](https://www.jea123.tk/img/OS-Win10-Install-05MOD.png?)
 
-***Note***: the [DISK](terms.md#disk) we've prepared hasn't been used yet. it will be used in the next step
+***NOTE***: the [DISK](terms.md#disk) we've prepared hasn't been used yet. it will be used in the next step
 
-(6.) the only item highlighted in blue is the **[DISK](terms.md#disk)** where our Windows 10 is to be Installed. (***LAST WARNING***: ALL ***DATA*** ON THIS [DISK](terms.md#disk) WILL BE GONE BY DOING SO; ***[BACKUP](Backup.md)*** WHAT YOU NEED BEFORE THE RESET). ready? then Click `Next`
+(6.) the sole item highlighted in blue is the **[DISK](terms.md#disk)** where our Windows 10 is to be [Install](terms.md#install)ed. and if there are multiple items, you need to select one of them to use. (***LAST WARNING***: ***ALL DATA*** ON THIS [DISK](terms.md#disk) WILL BE ***ERASED*** BY DOING SO; ***[BACKUP](BACKUP.md)*** WHAT YOU NEED NOW). ready? then Click `Next`
 
 ![IMG](https://www.jea123.tk/img/OS-Win10-Install-06.png?)
 
-***Note***: the [DISK](terms.md#disk) we've prepared is being used from the moment you Click `Next`
+***NOTE***: the [DISK](terms.md#disk) we've prepared is being used from the moment you Click `Next`
 
-(7.) just wait. since this is the main process of the Installation, it may take some time(from minutes to hours, depending on how fast your [PC](terms.md#pc), esp. the [DISK](terms.md#disk), is), you may take a cup of coffee :)
+(7.) just wait. since this is the main process of the [Install](terms.md#install)ation, it may take some time(from minutes to hours, depending on how fast your [PC](terms.md#pc), esp. the [DISK](terms.md#disk), is. that's why **SSD** was recommended), you may take a cup of coffee :)
 
-PS: I call it the main process because this is when Windows is Installed and is the most time costing. 
+PS: I call it the main process because this is when Windows is Copied and [Install](terms.md#install)ed and is the most time costing. 
 
 ![IMG](https://www.jea123.tk/img/OS-Win10-Install-07.png?)
 
@@ -253,7 +257,7 @@ but if you see this, it means your **network** is ***NOT*** connected. and you c
 
 ![IMG](https://www.jea123.tk/img/OS-Win10-Install-11ALT.png?)
 
-then you can try Clicking one of the two Buttons (I personally prefer the 1st one)
+then you can try Clicking one of the two following Buttons (I personally prefer the 1st one)
 
 1. Click `Continue with limited setup`
 2. Click `Connect now` to retry
@@ -288,10 +292,11 @@ if you see this, click `Domain join instead` to create a **[Local/Offline Accoun
 
 1. Click `\/` on the rightmost of the bar highlighted in blue with text `Security question (1 of 3)`. now you should see a Dropdown List of questions
 2. select a question: 
-    1. Move your mouse so that the mouse Cursor points at the question you select
+    1. Move your mouse so that the mouse Cursor points at the question you are to select
     2. Click on it
 
 ![IMG](https://www.jea123.tk/img/OS-Win10-Install-16.png?)
+
 ![IMG](https://www.jea123.tk/img/OS-Win10-Install-16MOD.png?)
 
 if you've done nothing wrong, now the bar should display the question you've selected.  
@@ -315,10 +320,12 @@ now type your answer to the question in the `Your answer` field (and remember th
 
 ![IMG](https://www.jea123.tk/img/OS-Win10-Install-20.png?)
 
-(21.) if you see this, turn ***OFF*** ***ALL*** of them for your ***PRIVACY***. ***CAUTION***: you may need to Scroll to do that, so do ***NOT*** Click `Accept` in haste. then, once you are sure, Click `Accept`
+(21.) if you see this, ***turn OFF ALL*** of them for your ***PRIVACY***. ***CAUTION***: you may need to Scroll to do that, so do ***NOT*** Click `Accept` in haste. then, once you are certain *** ALL ARE OFF*** Click `Accept`
 
 ![IMG](https://www.jea123.tk/img/OS-Win10-Install-21.png?)
+
 ![IMG](https://www.jea123.tk/img/OS-Win10-Install-21MOD.png?)
+
 ![IMG](https://www.jea123.tk/img/OS-Win10-Install-21MOD2.png?)
 
 (22.) if you see this, Click `Not now` for your ***PRIVACY***
@@ -331,39 +338,37 @@ if you see this, just wait
 
 ---
 
-welcome! now Windows 10 is **Installed** and ready for use, although we can [**update**](#update) & [**Configure**](#configure) it first 
+welcome! now Windows 10 is **[Install](terms.md#install)ed** and ready for use, although we can [**update**](#update) & [**Configure**](#configure) it first 
 
 ![IMG](https://www.jea123.tk/img/OS-Win10-Install-23.png?)
 
 [back to toc](#toc)
 
-### Windows 10 - Chapter 4.3: post-Installation <a name="post-i" />
+### Windows 10 - Chapter 4.3: post-[Install](terms.md#install)ation <a name="post-i" />
 
 ---
 
 <a name="update" />
 
-**update**
+the 1st thing we need to do after the [Install](terms.md#install)ation is to **update** the [OS](terms.md#os) because our [OS](terms.md#os) [Install](terms.md#install)er may be outdated.
 
-the 1st thing we need to do after the Installation is to Update the OS because our OS Installer may not be the latest:
+***CAUTION BEGINs***  
 
-***CAUTION BEGIN***  
+a network connection is required to update the [OS](terms.md#os).
 
-a network connection is required to Update Windows.  
-and for a laptop, the network is usually connected through the Wireless Adapter of the laptop.  
+and a Wireless Adapter is usually what such a network connection depends on if you're using a laptop  
 
-but the Wirelss Adapter may not work properly if the laptop is newer than your OS Installer.  
+but the Wirelss Adapter might not work properly if the laptop is newer than your [OS](terms.md#os) [Install](terms.md#install)er.  
 
-the solution is to Update the the Driver of the Wirelss Adapter.  
+so the solution is to update the [OS](terms.md#os) so that the Wireless Adapter would work properly 
 
-but, have you found something? - yes, this is a dead loop: the Wireless Adapter must work properly first for us to adopt this solution.  
+wait, have you found something? - yes, this is a dead loop: the Wireless Adapter must work properly first of all for us to adopt this solution.  
 
-luckily, the Wired Adapter of the laptop works well, usallly.  
-so the true solution is to Update the the Driver of the Wirelss Adapter in a Wired way.  
+so the true solution is still update the [OS](terms.md#os), yet in a Wired way, which, luckily, usallly works well even your [OS]terms.md#os) is not the latest
 
-once your laptop is Updated to latest, your Wirelss Adapter should, normally, work properly now.
+once your laptop is updated to latest, your Wirelss Adapter should, normally, work properly from now on.
 
-***CAUTION END***
+***CAUTION ENDs***
 
 (1.) type in `update` in the Search Box, then Click `Check for updates` <a name="update-1" />
 
@@ -377,11 +382,11 @@ once your laptop is Updated to latest, your Wirelss Adapter should, normally, wo
 
 ![IMG](https://www.jea123.tk/img/OS-Win10-Configure-Update-3.png)
 
-(4.) when you see all `Status` are `Pending restart`, Click `Restart now`. (here in this Screenshot below, one `Status` is `Downloading - 84%`, so be patient, wait)
+(4.) when you see all `Status` are `Pending restart`, Click `Restart now`. (here in this [Screenshot](terms.md#screenshot) below, one `Status` is `Downloading - 84%`, so be patient, wait)
 
 ![IMG](https://www.jea123.tk/img/OS-Win10-Configure-Update-4.png)
 
-(5.) once restarted and then you're in Windows again, repeat [step 1](#update-1). then if you see `You're up to date`, it's done; otherwise repeat the steps
+(5.) once restarted and then you're in Windows again, repeat from [step 1](#update-1). then if you see `You're up to date`, it's done; otherwise repeat the steps
 
 ![IMG](https://www.jea123.tk/img/OS-Win10-Configure-Update-5.png)
 
@@ -389,45 +394,41 @@ once your laptop is Updated to latest, your Wirelss Adapter should, normally, wo
 
 [back to toc](#toc)
 
-## Windows 10 - Chapter 5: Configure the OS <a name="cfg" />
+## Windows 10 - Chapter 5: [Configure](terms.md#configure) the [OS](terms.md#os) <a name="cfg" />
 
-here we are to Configure Windows 10, and after that(about 5 minutes) you'll quickly know, from practice, what 'Configure' means.
+here we are to [Configure](terms.md#configure) the [OS](terms.md#os), and after that(about 5 minutes) you'll quickly know, from practice, what 'Configure' means.
 
 let's start!
 
-### Windows 10 - Chapter 5.1: Configure the OS: Hardware <a name="cfg-hw" />
+### Windows 10 - Chapter 5.1: [Configure](terms.md#configure) the [OS](terms.md#os): [Hardware](terms.md#hardware) <a name="cfg-hw" />
 
-first, we'll inspect if the **Hardwares** are working porperly.  
+first, we'll inspect if the **[Hardware](terms.md#hardware)** are working porperly.  
 usually, they're **audio**, **video**, and **network(Wired/Wireless)**.  
-if any of them does ***NOT*** work properly, the first thing to do is to **[Update](#update)** (its **Driver**)
+if any of them does ***NOT*** work properly, the first thing to do is to **[update](#update)** (its **[Driver](terms.md#driver)**)
 
 ---
 
 <a name="icon" />
 
-**audio**: Click on the [Icon](#terms.md#icon) of the loudspeakers, then Click the small volume bar. normally, you will hear a sound, which indicates that audio is OK. then Click anywhere blank on Desktop to disappear the [Icon](#terms.md#icon)
+**audio**: Click the [Icon](#terms.md#icon) of the loudspeakers, then on the appearing volume scale, Click the small volume bar. normally, you will hear a sound, which indicates that audio is OK. then Click anywhere blank on [Desktop](terms.md#desktop) to disappear the volume scale
 
 ![IMG](https://www.jea123.tk/img/OS-Win10-Configure-Hardware-audio.png) 
 
 ---
 
-**video**: if your screen isn't flickering, it's likely that video is OK. 
+**video**: if your screen isn't flickering, it's likely that video is OK. if you're still not sure, try and see if you can [adjust the Resolution](#a-r)
 
 ---
 
-**network**: just try accessing a well-know Website in a Browser
+**network**: just try accessing a well-know [Website](terms.md#website) in a [Browser](terms.md#browser)
 
 ---
 
 [back to toc](#toc)
 
-### Windows 10 - Chapter 5.2: Configure the OS: Taskbar <a name="cfg-tb" />
+### Windows 10 - Chapter 5.2: [Configure](terms.md#configure) the [OS](terms.md#os): [Taskbar](terms.md#taskbar) <a name="cfg-tb" />
 
-next, we'll Configure the Taskbar.
-
-<a name="taskbar" />
-
-Taskbar is the bottom bar on the Desktop of Windows 10. it's called 'Taskbar' because in the computer world, a task roughly means an opened app(or exactly, a [Running](terms.md#run) Program(terms.md#program)) and Taskbar is where the [Icon](#terms.md#icon)s of the opened apps stay.
+next, we'll [Configure](terms.md#configure) the [Taskbar](terms.md#taskbar). <a name="taskbar" />
 
 ![IMG](https://www.jea123.tk/img/OS-Win10-Configure-Taskbar.png) 
 
@@ -435,9 +436,9 @@ Taskbar is the bottom bar on the Desktop of Windows 10. it's called 'Taskbar' be
 
 ![IMG](https://www.jea123.tk/img/OS-Win10-Configure-Taskbar-newsPRE.png) 
 
-Right-Click anywhere blank on the Taskbar,  
+Right-Click anywhere blank on the [Taskbar](terms.md#taskbar),  
 then in the [Context Menu](terms.md#context-menu), Move mouse to `News and interests`  
-then in the Secondary Menu, Click `Turn off` <a name="cm" />
+then in the [Secondary Menu](terms.md#secondary-menu), Click `Turn off` <a name="cm" />
 
 ![IMG](https://www.jea123.tk/img/OS-Win10-Configure-Taskbar-news.png) 
 
@@ -447,7 +448,7 @@ now it's gone:
 
 (2.) [optional] turn off `Cortana`, which is against your ***PRIVACY***(like ***Voice Recognization***):
 
-Right-Click anywhere blank on the Taskbar,  
+Right-Click anywhere blank on the [Taskbar](terms.md#taskbar),  
 then in the [Context Menu](terms.md#context-menu), Uncheck `Show Cortana button` by Clicking it
 
 ![IMG](https://www.jea123.tk/img/OS-Win10-Configure-Taskbar-Cortana.png)
@@ -456,11 +457,11 @@ now it's gone:
  
 ![IMG](https://www.jea123.tk/img/OS-Win10-Configure-Taskbar-CortanaMOD.png) 
 
-(3.) [optional] show `Search Icon` instead of `Search Box`, which uses up too much space of the Taskbar:
+(3.) [optional] show `Search Icon` instead of `Search Box`, which uses up too much space of the [Taskbar](terms.md#taskbar):
 
-Right-Click anywhere blank on the Taskbar,  
+Right-Click anywhere blank on the [Taskbar](terms.md#taskbar),  
 then in the [Context Menu](terms.md#context-menu), Move mouse to `Search`  
-then in the Secondary Menu, Click `Show search icon`
+then in the [Secondary Menu](terms.md#secondary-menu), Click `Show search icon`
 
 ![IMG](https://www.jea123.tk/img/OS-Win10-Configure-Taskbar-Search.png) 
 
@@ -470,7 +471,7 @@ now the Search Box is gone and only the Search [Icon](#terms.md#icon) is here:
 
 (4.) [optional] hide the [Icon](#terms.md#icon) of `Task View` if you would rather use the [Hotkey](terms.md#hotkey) `WIN+TAB`: <a name="hotkey-at" />
 
-Right-Click anywhere blank on the Taskbar,  
+Right-Click anywhere blank on the [Taskbar](terms.md#taskbar),  
 then in the [Context Menu](terms.md#context-menu), Uncheck `Show Task View button` by Clicking it
 
 ![IMG](https://www.jea123.tk/img/OS-Win10-Configure-Taskbar-TaskView.png) 
@@ -479,7 +480,7 @@ now it's gone:
 
 ![IMG](https://www.jea123.tk/img/OS-Win10-Configure-Taskbar-TaskViewMOD.png) 
 
-(5.) [optional] [Unpin](terms.md#unpin) `Email` if you don't use Email Clients much:
+(5.) [optional] [Unpin](terms.md#unpin) `Email` if you don't use Email Client app(s) much:
 
 Right-Click on the [Icon](#terms.md#icon) of Email,  
 then in the [Context Menu](terms.md#context-menu), Click `Unpin from Taskbar` <a name="email" />
@@ -488,15 +489,15 @@ then in the [Context Menu](terms.md#context-menu), Click `Unpin from Taskbar` <a
 
 [back to toc](#toc)
 
-### Windows 10 - Chapter 5.3: Configure the OS: others <a name="cfg-other" />
+### Windows 10 - Chapter 5.3: [Configure](terms.md#configure) the [OS](terms.md#os): others <a name="cfg-other" />
 
-in the end, we'll Configure other useful Options:
+in the end, we'll [Configure](terms.md#configure) others:
 
 ---
 
 <a name="cfg-fs" />
 
-for ***SECURITY*** reason, I strongly recommend you turn on `File name extensions` and `Hidden items`: <a name="extension" />
+for ***SECURITY*** reason, I strongly recommend you turn on `File name extensions` and `Hidden items` to show them in [Windows Explorer](App-WindowsExplorer.md): <a name="extension" />
 
 (1.) launch [Windows Explorer](App-WindowsExplorer.md#launch)(a Shortcut is to press the [Hotkey](terms.md#hotkey) `WIN+E`) <a name="hotkey-we" />
 
@@ -526,26 +527,73 @@ for ***SECURITY*** reason, I strongly recommend you turn on `File name extension
 
 [back to toc](#toc)
 
-## Windows 10 - Chapter 6: use the OS
+## Windows 10 - Chapter 6: use the [OS](terms.md#os)
 
-now that the OS is Installed and Configured, and [common Harewares are working properly](#cfg-hw), we can proceed:
+now that the [OS](terms.md#os) is [Install](terms.md#install)ed and [Configure](terms.md#configure)d, and [common Harewares are working properly](#cfg-hw), we can proceed:
 
-+ if you have some uncommon Hardwares, Install [Drivers](Driver.md) for them
-+ otherwise go Install [apps](Apps.md)
-+ or you can try [GNU/Linux](OS-Deb10.md) or [VM](VM.md)
-+ or read troubelshooting and how-to below
++ if you have some uncommon [Hardware](terms.md#hardware), [Install](terms.md#install) [Driver](terms.md#driver)s
++ otherwise go [Install](terms.md#install) [apps](Apps.md)
++ or you can try [GNU/Linux](OS-Deb10.md)
++ or you can even try [VM](terms.md#VM)
++ or read troubelshoot and howto from below
 
-### Windows 10: troubleshooting & how-to
+tbd: Shortkey
 
-#### how to **safely remove** a USB Flash? <a name="safely-remove" />
-
-there are multiple means to achieve this
+### howto shut down/restart Windows 10 <a name="sd-r-w" />
 
 (tbd)
 
-#### how to make USB Flash Write fast again
+### howto adjust the Resolution of a Display in Windows 10 <a name="a-r" />
+
+(tbd)
+
+### howto safely remove a USB Flash in Windows 10? <a name="safely-remove" />
+
+there are multiple means to achieve this:
+
++ you can wait for minutes to tens of minutes
++ you can [shutdown/restart your Windows](#sd-r)
++
+
+(tbd)
+
+### howto make USB Flash Write fast again
 
 https://blog.oxplot.com/make-usb-flash-write-fast-again
+
+### howto remove a Drive Letter in Windows 10
+
+***ADVANCED BEGINs*** (**ignore** this section if you're a beginner)
+
+(1.) the GUI way
+
+`compmgmt.msc` -> `Disk Management`
+
+(2.) the CLI way
+
+```
+diskpart
+list disk
+select disk
+list part
+select partition
+attributes volume
+attributes volume clear NoDefaultDriveLetter
+attributes volume clear hidden
+```
+
+***ADVANCED ENDs***
+
+### troubleshoot `The specified path does not exist` in Windows 10
+
+#### symptom
+
+you see `The specified path does not exist` on a pop-up Dialog when Double-Clicking an *`.exe`* [File](terms.md#file)
+  
+#### solution
+
+probably, the *`.exe`* [File](terms.md#file) was [Execute](terms.md#execute)d Remotely, i.e., ***NOT*** on your Local Drive.  
+so [Copy](terms.md#cp) the *`.exe`* [File](terms.md#file) to a [Dir](terms.md#dir) in Local Drive and Double-Click the [Copied ](terms.md#cp) [File](terms.md#file]
 
 [back to toc](#toc)
 
