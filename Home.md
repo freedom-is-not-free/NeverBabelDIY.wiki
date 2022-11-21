@@ -116,17 +116,17 @@ a:
 
 ---
 
-last but not least: my advice on how to master this tutorial: ***use in daily life*** your DIYed [Software](terms.md#software System
+last but not least: my advice on how to master this tutorial: <u>**use in daily life**</u> your DIYed [Software](terms.md#software System
 
 [back to toc](#toc)
 
 ## chapter 0: prerequisite <a name="pre" />
 
-1. you know how to use a **keyboard**, <u>**e.g.**</u> type letters(including uppercase)/digits, better if you know how to press `ENTER`(or called `RETURN`)/`ESC` and even [Hotkey](terms.md#hotkey)s 
-2. you know how to use a **mouse**, <u>**e.g.**</u> Move/Click(=Left-CLick)/Left-Click/Right-Click/Double-Click/Scroll a mouse
+1. you know how to use a **keyboard**, <u>**e.g.**</u> type letters(including uppercase)/digits, better if you know how to press `ENTER`(or called `RETURN`)/`ESC` and even [Hotkey](terms.md#hotkey) 
+2. you know how to use a **mouse**, <u>**e.g.**</u> Move/Click(=Left-CLick)/Left-Click/Right-Click/Double-Click/Scroll/Drag&Drop a mouse
 3. you have some experience in using an **[OS](terms.md#os)**, even that's just of a smartphone
 4. you have some experience in using a **[Browser](terms.md#browser)**, even that's just the default [Browser](terms.md#browser) in a smartphone
-5. you'd ***better*** have some experience in **[basic File Operations](App-WindowsExplorer.md#fm)**, like Copy/Cut/Paste etc. otherwise, please read & practice [basic File operations](App-WindowsExplorer.md#fm) before you use [Software](terms.md#software)
+5. you'd ***BETTER*** have some experience in **[basic File Operations](App-WindowsExplorer.md#fm)**, like Copy/Cut/Paste etc. otherwise, please read & practice [basic File operations](App-WindowsExplorer.md#fm) before you use [Software](terms.md#software)
 
 in a word, you can be close to an absolute beginner but are ***NOT***
 
@@ -135,7 +135,7 @@ in a word, you can be close to an absolute beginner but are ***NOT***
 ## chapter 1: Windows <a name="win" />
 
 1. [Install](terms.md#install)(&update) & [Configure](terms.md#configure) [**Windows**](OS-Win10.md) 
-2. [Install](terms.md#install) & [Configure](terms.md#configure) **[Drivers](Driver.md)**, if necessary
+2. [Install](terms.md#install) & [Configure](terms.md#configure) **[Driver](terms.md#driver)**s, if necessary
 3. [Install](terms.md#install) & [Configure](terms.md#configure) & use **[apps](Apps.md)**
 
 [back to toc](#toc)
@@ -143,7 +143,7 @@ in a word, you can be close to an absolute beginner but are ***NOT***
 ## chapter 2: GNU/Linux (you can try if you are ***NOT*** a newbie) <a name="linux" />
 
 1. [Install](terms.md#install)(&update) & [Configure](terms.md#configure) [**GNU/Linux**](OS-Deb10.md) 
-2. [Install](terms.md#install) & [Configure](terms.md#configure) **[Drivers](Driver.md)**, if necessary
+2. [Install](terms.md#install) & [Configure](terms.md#configure) **[Driver](terms.md#driver)**s, if necessary
 3. [Install](terms.md#install) & [Configure](terms.md#configure) & use **[apps](Apps.md)**
 
 [back to toc](#toc)
