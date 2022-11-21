@@ -1,8 +1,8 @@
-# DIY the Software System of your PC - Rufus
+# DIY(Do It Yourself) the [Software](terms.md#software) System of your PC(Personal Computer, NOT Political Correctness) - Rufus
  
 by ***NeverBabel(writer) & Elsa(tester) & Anna(tester)***  
 License: CC BY-SA https://creativecommons.org/licenses/  
-updated on 29th Oct 2022  
+updated on 19th Nov 2022  
 
 <a name="toc" />
 
@@ -10,9 +10,9 @@ updated on 29th Oct 2022
 
 ## Rufus- preface
 
-**Rufus** is an app to make your USB Flash Drive an OS Installer.
+**Rufus** is an app to make your USB Flash Drive an [OS](terms.md#os) [Install](terms.md#install)er.
 
-**pros**: FOSS, powerful, stable, easy of use, lightweigh(1.3MB as of 2022, [Version](terms.md#version) 3.20)  
+**pros**: [FOSS](terms.md#foss), powerful, stable, easy of use, lightweigh(1.3MB as of 2022, [Version](terms.md#version) 3.20)  
 **cons**: only under Windows
 
 **official Website**: https://rufus.ie
@@ -21,51 +21,51 @@ updated on 29th Oct 2022
 
 ## Rufus - Chapter 0: prerequisite
 
-+ you have a **USB Flash Drive** of at least **8G** outside the [PC](terms.md#pc)
-+ you have ***NO*** ***DATA*** you need on this USB Flash Drive, or you have ***[BACKUP](BACKUP.md)***ed them
-+ you have the **[File](terms.md#file) of the OS Installer**
-+ you have a **[PC](terms.md#pc)** [Running](terms.md#run) **Windows**
-+ you have a **network** connection
++ you have a **[PC](terms.md#pc)** [Run](terms.md#run)ning Windows so that it can be used to [Download](#download), [Verify](#verify) & [Run](terms.md#run) Rufus
++ you have a **network** connection 
++ you have the [File](terms.md#file) of the OS [Install](terms.md#install)er
++ you have a **USB Flash Drive** ready for use outside the [PC](terms.md#pc) of at least **8GB**
++ you have ***NO DATA*** you need on this USB Flash Drive, or you have ***[BACKUP](BACKUP.md)***ed them
 
 [back to toc](#toc)
 
-## Rufus - Chapter 1: Download an Installer 
+## Rufus - Chapter 1: [Download](terms.md#download) an [Install](terms.md#install)er <a name="download" /> 
 
-Download simply means to Copy [File](terms.md#file)(s) from another computer to the one you're using via network:
+Download means [this](terms.md#download)
 
 1. launch a Browser
 2. access https://rufus.ie/
 3. Scroll down to the section of `Download`
-4. Click `Rufus 3.20`(as of 2022) to Download <a name="version" />(here '3.20' is the [Version](terms.md#version) number)
+4. Click `Rufus 3.20`(as of 2022) to [Download](terms.md#download) <a name="version" />(here '3.20' is the [Version](terms.md#version) number)
 
 ![IMG](https://www.jea123.tk/img/App-Rufus-DL-1.png)
 
-once done, the *`.exe`* [File](terms.md#file) (*`rufus-3.20.exe`*) should be under such a Path:  
+once done, the *`.exe`* [File](terms.md#file) (*`rufus-3.20.exe`*) should be under such a [Path](terms.md#path):  
 *`C:\Users\YOUR-USERNAME\Downloads\`*
 
-***NOTE***: if you only see *`rufus-3.20`*, that's probably because its Extension is hidden, and it could be shown by [Configuring Windows] (OS-Win10.md#cfg-fs)
+***NOTE***: if you only see *`rufus-3.20`*, that's probably because its [Extension](terms.md#extension) is hidden, and it could be shown by [Configuring Windows] (OS-Win10.md#cfg-fs)
     
-<u>**e.g.**</u> your username is 'BidenCurve', then the Path is:  
+<u>**e.g.**</u> your username is `BidenCurve`, then the [Path](terms.md#path) is:  
 *`C:\Users\BidenCurve\Downloads\`*
 
-PS: '\' is the "Path Separator" in Windows
+PS: *`\`* is the [Path Separator](terms.md#path-separator) in Windows
 
 ![IMG](https://www.jea123.tk/img/App-Rufus-DL-2.png)
  
 ---
 
-by the way, if you're using GNU/Linux to Download, then the *`.exe`* [File](terms.md#file) should be under such a Path:  
+by the way, if you're using GNU/Linux to [Download](terms.md#download), then the *`.exe`* [File](terms.md#file) should be under such a [Path](terms.md#path):  
 *`/home/YOUR-USERNAME/Downloads/`*
 
-PS: '/' is called "Path Separator" in GNU/Linux
+PS: *`/`* is the [Path Separator](terms.md#path-separator) in GNU/Linux
 
-PS2: you may ask why '\' and '/' if you're inquisitive? why not just '/', as '/' was used as "Path Separator" much earlier than '/'? I guess that's because Microsoft wanted to be different :)
+PS2: you may ask why *`\`* and *`/`* if you're inquisitive? Click [here](terms.md#path-separator)
 
 ---
     
 [back to toc](#toc)
 
-## Rufus - Chapter 2: (for ***SECURITY***; optional) Verify the Installer <a name="verify" />
+## Rufus - Chapter 2: (for ***SECURITY***; optional) Verify the [Install](terms.md#install)er <a name="verify" />
 
 (1.) launch a Browser
 
@@ -73,49 +73,50 @@ PS2: you may ask why '\' and '/' if you're inquisitive? why not just '/', as '/'
 
 (3.) Scroll down to the section of `Usage`
 
-(4.) see `Akeo Consulting`? don't know what it means? that's all right, just follow me
+(4.) see `Akeo Consulting`? if yes, go on with our tutorial; if not, look again carefully; if still not, skip Chapter 2: Verify
 
 ![IMG](https://www.jea123.tk/img/App-Rufus-Verify-0.png)
 
-(5.) launch [Windows Explorer](App-WindowsExplorer.md#launch)(a Shortcut is to press the [Hotkey](terms.md#hotkey) `WIN+E`) <a name="hotkey-we" />
+(5.) navigate to the *`.exe`* [File](terms.md#file)(*`rufus-3.20.exe`*) [Download](terms.md#download)ed. details of how:
 
-(6.) Click `Downloads`
+1. launch [Windows Explorer](App-WindowsExplorer.md#launch)(a Shortcut is to press the [Hotkey](terms.md#hotkey) `WIN+E`)
+2. Click `Downloads` on the left panel of [Windows Explorer](App-WindowsExplorer.md)
 
-(7.) Right-Click the *`.exe`* [File](terms.md#file) (*`rufus-3.20.exe`*), then on the [Context Menu](terms.md#context-menu), Click `Properties`
+(6.) Right-Click the *`.exe`* [File](terms.md#file) (*`rufus-3.20.exe`*) [Download](terms.md#download)ed, then on the [Context Menu](terms.md#context-menu), Click `Properties`
 
 ![IMG](https://www.jea123.tk/img/App-Rufus-Verify-1.png)
 
-(8.) in the pop-up Dialog (I call it `Dialog 1`), Click `Digital Signatures`, then Click the 1st item in the `Signature list`, then Click `Details`
+(7.) on the pop-up Dialog (I call it `Dialog 1`), Click `Digital Signatures`, then Click the item with `sha256` in the `Signature list`, then Click `Details`
 
 ![IMG](https://www.jea123.tk/img/App-Rufus-Verify-2.png)
 
-(9.) in the 2nd pop-up Dialog (I call it `Dialog 2`), do you see `This digital signature is OK.` and `Akeo Consulting`? watch carefully: the latter must be identical to what you've seen at https://rufus.ie/
+(8.) on the 2nd pop-up Dialog (I call it `Dialog 2`), do you see `This digital signature is OK.` and `Akeo Consulting`? the latter must be identical to what you've seen at step (4.)
 
 then Click `View Certificate`
 
 ![IMG](https://www.jea123.tk/img/App-Rufus-Verify-3.png)
 
-(10.) in the 3rd pop-up Dialog (I call it `Dialog 3`), do you see `Akeo Consulting` again? 
+(9.) on the 3rd pop-up Dialog (I call it `Dialog 3`), do you see `Akeo Consulting` again? 
 
-also, do you see `Valid from` ... ? ensure it's not expired
+also, do you see `Valid from` ... ? ensure it's ***NOT*** expired
 
 ![IMG](https://www.jea123.tk/img/App-Rufus-Verify-4.png)
 
-(11.) Click `OK` in Dialog 3
+(10.) close Dialog 3 by Clicking `OK` on it
 
-(12.) Click `OK` in Dialog 2
+(10.) close Dialog 2 by Clicking `OK` on it
 
-(13.) Click `OK` in Dialog 1
+(10.) close Dialog 1 by Clicking `OK` on it
 
 [back to toc](#toc)
 
-## Rufus - Chapter 3: Install 
+## Rufus - Chapter 3: [Install](terms.md#install) 
 
 needn't
 
 [back to toc](#toc)
 
-## Rufus - Chapter 4: Configure 
+## Rufus - Chapter 4: [Configure](terms.md#configure) 
 
 needn't
 
@@ -131,15 +132,19 @@ at this moment, you can launch [Windows Explorer](App-WindowsExplorer.md#launch)
 
 <u>**e.g.**</u> I use a USB Flash Drive of 8G Labeled `FLA_D_WIN`, and you can see it's [Mount](terms.md#mount)ed as *`D:`*(read as "Drive D")
 
-PS: sometimes you see nothing, but it's still possible that everything is OK. maybe Windows couldn't recognize the USB Flash Drive but Rufus could.
+***IMPORTANT***: sometimes you see nothing, but it's still possible that everything is OK. maybe Windows couldn't recognize the USB Flash Drive but Rufus could.
 
 ![IMG](https://www.jea123.tk/img/App-Rufus-Run-0PRE.png)
 
 ---
 
-next, launch [Windows Explorer](App-WindowsExplorer.md#launch)(a Shortcut is to press the [Hotkey](terms.md#hotkey) `WIN+E`) & navigate to and Double-Click the Downloaded Rufus *`.exe`* [File](terms.md#file) to launch Rufus (
+next, launch Rufus. details of how:
 
-if out pops a Dialog titled `User Account Control`, just Click `Yes`
+1. launch [Windows Explorer](App-WindowsExplorer.md#launch)(a Shortcut is to press the [Hotkey](terms.md#hotkey) `WIN+E`)
+2. navigate to the *`.exe`* [File](terms.md#file)(*`rufus-3.20.exe`*) [Download](terms.md#download)ed by Clicking `Downloads` on the left panel of [Windows Explorer](App-WindowsExplorer.md)
+3. Double-Click the *`.exe`* [File](terms.md#file) (*`rufus-3.20.exe`*) [Download](terms.md#download)ed
+
+if out pops a Dialog titled `User Account Control`, just Click `Yes` <a name="uac" />
 
 ![IMG](https://www.jea123.tk/img/App-Rufus-Run-0.png)
 
@@ -151,40 +156,41 @@ well, now let' start formally!
 
 ---
 
-(1.) we find `FLA_D_WIN` is already selected in the `Device` section
+(1.) `FLA_D_WIN` is already selected in the `Device` section
 
 ![IMG](https://www.jea123.tk/img/App-Rufus-Run-1.png)
 
-**if not**, select it from from the Dropdown List in the `Device` section. details of how:
+**if not**, select it from the Dropdown List in the `Device` section. details of how:
 
 1. Click `\/` on the rightmost of the bar below `Device`. now you should see a Dropdown List of devices
 2. select our device: 
-    1. Move your mouse so that the mouse Cursor points at the device you select
+    1. Move your mouse so that the mouse Cursor points at the device you are to select
     2. Click on it
 
-(2.) select, in the `Boot selection` section, the [File](terms.md#file) of the OS Installer (an *.iso* [File](terms.md#file)). details of how:
+(2.) select, in the `Boot selection` section, the [File](terms.md#file) of the [OS](terms.md#os) [Install](terms.md#install)er (it's an *`.iso`* [File](terms.md#file)). details of how:
 
 (2.1.) Click `SELECT`
 
 ![IMG](https://www.jea123.tk/img/App-Rufus-Run-2.png)
 
-(2.2.) navigate to the [File](terms.md#file) of the OS Installer & Click it, then Click `Open`
+(2.2.) navigate to the [File](terms.md#file) of the [OS](terms.md#os) [Install](terms.md#install)er & Click it, then Click `Open`
 
 ![IMG](https://www.jea123.tk/img/App-Rufus-Run-2b.png)
+
 ![IMG](https://www.jea123.tk/img/App-Rufus-Run-2c.png)
 
-now you can see the [File](terms.md#file) of the OS Installer is selected
+now you can see the [File](terms.md#file) of the [OS](terms.md#os) [Install](terms.md#install)er is selected
 
 ![IMG](https://www.jea123.tk/img/App-Rufus-Run-2MOD.png)
 
-(3.) (optional) we can also Verify the [File](terms.md#file) of the OS Installer here by Clicking the symbol of check:
+(3.) (optional) we can also Verify the [File](terms.md#file) of the [OS](terms.md#os) [Install](terms.md#install)er here by Clicking the symbol of check:
 
 ![IMG](https://www.jea123.tk/img/App-Rufus-Run-3.png)
 
-after some seconds(or minutes), there pops a Dialog displaying the [Hashes/Checksums](terms.md#hash) of the [File](terms.md#file) of the OS Installer.  
+after some seconds(or minutes), there pops a Dialog displaying the [Hashes/Checksums](terms.md#hash) of the [File](terms.md#file) of the [OS](terms.md#os) [Install](terms.md#install)er.  
 usually there should be nothing wrong.  
 
-Click `OK`
+close the Dialog by Clicking `OK`
 
 ![IMG](https://www.jea123.tk/img/App-Rufus-Run-3b.png)
  
@@ -197,13 +203,13 @@ Click `OK`
 
 ![IMG](https://www.jea123.tk/img/App-Rufus-Run-4.png)
 
-now you can see `MBR` is selected, and also `BIOS` is selected automatically accordingly
+now you can see `MBR` is selected, and `BIOS` is selected automatically accordingly
 
 ![IMG](https://www.jea123.tk/img/App-Rufus-Run-4MOD.png)
 
 PS: how to know that your [PC](terms.md#pc) is too old? one method is:
 
-if you see some Screenshot like below when Installing OS:
+if you see a [Screenshot](terms.md#screenshot) like this when [Install](terms.md#install)ing an [OS](terms.md#os):
 
 (tbd) 
  
@@ -211,11 +217,11 @@ if you see some Screenshot like below when Installing OS:
 
 ![IMG](https://www.jea123.tk/img/App-Rufus-Run-5.png)
 
-if out pops a Dialog like this, Click `OK`
+if out pops a Dialog like this, close it by Clicking `OK`
 
 ![IMG](https://www.jea123.tk/img/App-Rufus-Run-5b.png)
 
-if out pops a Dialog ***WARNING*** you, just confirm. ready? then Click `OK`
+if out pops a Dialog ***WARNING*** you, just make sure that you've selected the correct USB Flash Drive at step (1.) ready? then Click `OK`
 
 ![IMG](https://www.jea123.tk/img/App-Rufus-Run-5c.png)
 
