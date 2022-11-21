@@ -1,8 +1,8 @@
-# DIY the Software System of your PC - terms
+# DIY(Do It Yourself) the [Software](terms.md#software) System of your PC(Personal Computer, NOT Political Correctness) - terms
  
 by ***NeverBabel(writer) & Elsa(tester) & Anna(tester)***  
 License: CC BY-SA https://creativecommons.org/licenses/  
-updated on 16th Oct 2022  
+updated on 19th Nov 2022  
 
 <a name="toc" />
 
@@ -21,6 +21,8 @@ App = Applicaion
 [back to toc](#toc)
 
 ### Associate <a name="associate" />
+
+If multiple Apps are able to Open a particular Type of File(e.g. *.txt*), which App is automatically launched when you double click such a File in a File Manager(e.g. *Readme.txt*)? Well, by default it's the Associated one. How to set an App to be the default App for a certian Type of File? Read [here](Os-linux-use.html#use-asso) for *Linux*, and [here](Os-windows-use.html#use-asso) for *Windows*
 
 when you Open a File, it's either a Program or not:
 
@@ -107,6 +109,10 @@ for Copy/Cut/Paste File(s), SEE [basic File operations](App-WindowsExplorer.md#f
 
 [back to toc](#toc)
 
+### Desktop <a name="desktop" />
+
+[back to toc](#toc)
+
 ### Disk <a name="disk" />
 
 a Disk is where computer Files reside. let me use similarity to help explain:
@@ -158,6 +164,12 @@ as *GNU/Linux* is free, it has many Distributions:
 Download simply means to Copy File(s) from another computer to the one you're using via network
 
 opposite of Upload
+
+[back to toc](#toc)
+
+### Driver <a name="driver" />
+
+ALSO SEE Hardware, OS
 
 [back to toc](#toc)
 
@@ -292,6 +304,9 @@ a kind of Shortkey by pressing a combination of keys or just a key: press and th
 + (Windows only) `WIN+E`: to launch [Windows Explorer](App-WindowsExplorer.md) <u>**e.g.**</u> [here](OS-Win10.md#hotkey-we)
 
 + `ALT+TAB`: to switch between Window-s <u>**e.g.**</u> [here](OS-Win10.md#hotkey-at)
++ `WIN+TAB`: to list all Window-s <u>**e.g.**</u> [here](OS-Win10.md#hotkey-at)
+
++ `WIN+M`: to minimun Desktop
 
 + `ALT+F4`: to close a Window/File
 + `CTRL+W`: to close a Window/File
@@ -404,6 +419,14 @@ PS: I invented the ages names myself, so they're not conventional names.
 
 [back to toc](#toc)
 
+### Local File <a name="local-file" />
+
+Local Files means [File](#file)s on your [PC](#pc)
+
+opposite of Remote Files
+
+[back to toc](#toc)
+
 ### Main Window <a name="main-window" />
 
 when you launch an app, you will see a Window, usually.  
@@ -412,6 +435,7 @@ that Window is called the Main Window (of that app)
 <u>**e.g.**</u>:
 
 + [the Main Window of 7-Zip](App-7-Zip.md#mw)
++ [the Main Window of Bitvise SSH Client](App-Bitvise-SSH-Client.md#mw)
 
 [back to toc](#toc)
 
@@ -447,7 +471,7 @@ opposite of Online Account
 
 ### Online <a name="online" />
 
-Online means your computer is connected to network
+Online means your computer is connected to a network, esp. Internet
 
 opposite of Offline
 
@@ -616,15 +640,67 @@ we use Softwares. however, where do Softwares come from? from Programming
 
 [back to toc](#toc)
 
+### Remote File <a name="remote-file" />
+
+Remote Files means [File](#file)s ***NOT*** on your [PC](#pc)
+
+opposite of Local Files
+
+[back to toc](#toc)
+
 ### Run/Runnable <a name="run" />
 
 Run: if we launch a Software, that Software is called to be 'Running' now, and it doesn't stop Running until exits.
 
 [back to toc](#toc)
 
+### Screencast <a name="screencast" />
+
+a video taken from a screen or part of a screen
+
+[back to toc](#toc)
+
+### Screenshot <a name="screenshot" />
+
+an image taken from a screen or part of a screen
+
+[back to toc](#toc)
+
+### Search Engine <a name="se" />
+
+the list of Search Engines:
+
++ Google: powerful but is being more and more evil
++ DuckDuckGo: once good, but get more and more evil too
++ search.brave.com
++ yandex.com: a Russian one
+
+[back to toc](#toc)
+
+### Secondary Menu <a name="secondary-menu" />
+
+there is a Menu  
+then you Move the mouse Cursor to an Menu item  
+then if you see a new Menu expanding from the Menu item  
+that new Menu is called a Secondary Menu
+
+<u>**examples of Secondary Menu**</u>:
+
++ [the Secondary Menu of 7-Zip](App-7-Zip.md#mm)
+
+[back to toc](#toc)
+
 ### Set/Setting <a name="set" />
 
 Set(verb)/Setting(noun) = Configure(verb)/Configuration(noun)
+
+[back to toc](#toc)
+
+### SFTP <a name="sftp" />
+
+SFTP = Secure File Transfer Protocol
+
+it means to [Download](download)/[Upload](upload) [File](terms.md#file) from/to a Server safely in a Protocol called SFTP
 
 [back to toc](#toc)
 
@@ -664,6 +740,12 @@ roughly means Process (img: (tbd)
 
 [back to toc](#toc)
 
+### Taskbar <a name="taskbar" />
+
+Taskbar is the bottom bar on the Desktop of Windows. it's called 'Taskbar' because it's where the Icons of Tasks(Running Programs) stay. 
+
+[back to toc](#toc)
+
 ### Uninstall <a name="uninstall" />
 
 SEE [Install/Uninstall](#install)
@@ -697,6 +779,12 @@ it usually starts from 1 or 1.0 or 0.1 or 0.0.1, etc, then goes up
 
 [back to toc](#toc)
 
+### VM <a name="vm" />
+
+VM = Virtual Machine
+
+[back to toc](#toc)
+
 ## tbd
 
 * Account
@@ -705,7 +793,6 @@ it usually starts from 1 or 1.0 or 0.1 or 0.0.1, etc, then goes up
 * Admin
 * App Manager
 * Archive
-* Associate
 * AutoUpdate
 
 * Binary
@@ -713,7 +800,7 @@ it usually starts from 1 or 1.0 or 0.1 or 0.0.1, etc, then goes up
 * Boot
 * BT
 * Bug
-* Built-in
+* Built-in = pre-Install
 * Burn
 * Button
 
@@ -735,7 +822,6 @@ it usually starts from 1 or 1.0 or 0.1 or 0.0.1, etc, then goes up
 * Drive
 
 * eBook Manager
-* Edition
 * Editor
 * Encrypt
 * ESNI
@@ -770,7 +856,6 @@ it usually starts from 1 or 1.0 or 0.1 or 0.0.1, etc, then goes up
 
 * Markdown
 * Memory
-* Main Menu
 
 * Network Adapter
 * NFO
@@ -801,7 +886,6 @@ it usually starts from 1 or 1.0 or 0.1 or 0.0.1, etc, then goes up
 * SSR
 * System Proxy
 
-* Tab # Browser/File Manager
 * Task Manager
 * Terminal
 * Text
@@ -810,8 +894,6 @@ it usually starts from 1 or 1.0 or 0.1 or 0.0.1, etc, then goes up
 
 
 * Viewer
-* Virutal Machine
-* VM
 
 * Webpage
 * Webserver
