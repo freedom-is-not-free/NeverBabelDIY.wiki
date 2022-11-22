@@ -416,7 +416,26 @@ if any of them does ***NOT*** work properly, the first thing to do is to **[upda
 
 ---
 
-**video**: if your screen isn't flickering, it's likely that video is OK. if you're still not sure, try and see if you can [adjust the Resolution](#a-r)
+**video**: if your screen isn't flickering, it's likely that video/display is OK. if you're still not sure, try and see if you can adjust the [Resolution](terms.md#resolution) <a name="cfg-hw-v-r" />
+
+(1.) Right-Click anywhere blank on [Desktop](terms.md#desktop)
+
+![IMG](https://www.jea123.tk/img/OS-Win10-Configure-Hardware-video-Reso-1.png)
+
+(2.) here we're at the `Settings` of `Display`
+
+![IMG](https://www.jea123.tk/img/OS-Win10-Configure-Hardware-video-Reso-2.png)
+
+(3.) (you might need to Scroll down first) adjust `Display resolution`. details of how:
+
+1. Click `\/` on the rightmost of the bar with the current [Resolution](terms.md#resolution) just below `Display resolution`. now you should see a Dropdown List of [Resolution](terms.md#resolution)s
+2. select a [Resolution](terms.md#resolution): 
+    1. Move your mouse so that the mouse Cursor points at the [Resolution](terms.md#resolution) you are to select
+    2. Click on it
+
+![IMG](https://www.jea123.tk/img/OS-Win10-Configure-Hardware-video-Reso-3.png) 
+
+![IMG](https://www.jea123.tk/img/OS-Win10-Configure-Hardware-video-Reso-3b.png) 
 
 ---
 
@@ -518,7 +537,8 @@ for ***SECURITY*** reason, I strongly recommend you turn on `File name extension
 + `Rename` PC
 + ***NO*** `Remote Assistance`
 + (for a VM)
-    + ***NO*** `System Protection`/`System Restore` 
+    + ***NO*
+    ** `System Protection`/`System Restore` 
     + (CLI in Admin Mode): `powercfg /h off`
 
 ***ADVANCED ENDs***
@@ -539,27 +559,47 @@ now that the [OS](terms.md#os) is [Install](terms.md#install)ed and [Configure](
 
 tbd: Shortkey
 
-### howto shut down/restart Windows 10 <a name="sd-r-w" />
+### howto shut-down/restart Windows 10 <a name="sd-r" />
 
-(tbd)
+(1.) Click the Windows logo on the bottom-left corner (a Shortcut is to press the [Hotkey](terms.md#hotkey) `WIN`) <a name="hotkey-win" />
 
-### howto adjust the Resolution of a Display in Windows 10 <a name="a-r" />
+![IMG](https://www.jea123.tk/img/OS-Win10-use-Power-1.png)
 
-(tbd)
+(2.) on the Windows menu that appears, Click as either of the images below demostrates:
+
+![IMG](https://www.jea123.tk/img/OS-Win10-use-Power-2.png)
+
+![IMG](https://www.jea123.tk/img/OS-Win10-use-Power-2ALT.png)
+
+(3.) (***WARNING***: [Save](terms.md#save) [Unsaved File](terms.md#unsaved)s first!) Click what you need: `Restart` / `Shut down` / etc.
+
+![IMG](https://www.jea123.tk/img/OS-Win10-use-Power-3.png)
+
+[back to toc](#toc)
+
+### howto adjust the Resolution of a Display in Windows 10 
+
+Click [here](#cfg-hw-v-r)
+
+[back to toc](#toc)
 
 ### howto safely remove a USB Flash in Windows 10? <a name="safely-remove" />
 
 there are multiple means to achieve this:
 
 + you can wait for minutes to tens of minutes
-+ you can [shutdown/restart your Windows](#sd-r)
++ you can [shut-down/restart your Windows](#sd-r)
 +
 
 (tbd)
 
+[back to toc](#toc)
+
 ### howto make USB Flash Write fast again
 
 https://blog.oxplot.com/make-usb-flash-write-fast-again
+
+[back to toc](#toc)
 
 ### howto remove a Drive Letter in Windows 10
 
@@ -584,7 +624,9 @@ attributes volume clear hidden
 
 ***ADVANCED ENDs***
 
-### troubleshoot `The specified path does not exist` in Windows 10
+[back to toc](#toc)
+
+### troubleshoot (in Windows 10) `The specified path does not exist`
 
 #### symptom
 
@@ -593,7 +635,7 @@ you see `The specified path does not exist` on a pop-up Dialog when Double-Click
 #### solution
 
 probably, the *`.exe`* [File](terms.md#file) was [Execute](terms.md#execute)d Remotely, i.e., ***NOT*** on your Local Drive.  
-so [Copy](terms.md#cp) the *`.exe`* [File](terms.md#file) to a [Dir](terms.md#dir) in Local Drive and Double-Click the [Copied ](terms.md#cp) [File](terms.md#file]
+so [Copy](terms.md#cp) the *`.exe`* [File](terms.md#file) to a [Dir/Folder](terms.md#dir) in Local Drive and Double-Click the [Copied ](terms.md#cp) [File](terms.md#file]
 
 [back to toc](#toc)
 
