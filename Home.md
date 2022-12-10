@@ -34,7 +34,7 @@ q: **what** is this tutorial about?
 a: to teach to [Install](terms.md#install) & [Configure](terms.md#configure) & use [Software](terms.md#software) including:
  
 1. [OS](terms.md#os): [GNU/Linux](#linux) or [Windows](#win)
-2. apps: <u>**e.g.**</u> VLC/MPC-HC the Video Player(tbd)
+2. apps: <u>**e.g.**</u> VLC(tbd)/[MPC-HC](App-MPC-HC.md) the [Video Player](terms.md#video-player)
 
 ---
 
