@@ -12,12 +12,65 @@ updated on 19th Nov 2022
 
 **Rufus** is an app to make your USB Flash Drive an [OS](terms.md#os) [Install](terms.md#install)er.
 
-**pros**: [FOSS](terms.md#foss), powerful, stable, easy of use, lightweigh(1.3MB as of 2022, [Version](terms.md#version) 3.20)  
+**pros**: [FOSS](terms.md#foss)([here](#license) is how to find out its license on https://rufus.ie/), powerful, stable, easy of use, lightweigh(1.3MB as of 2022, [Version](terms.md#version) 3.20)  
 **cons**: only under Windows
 
 **official Website**: https://rufus.ie
 
 [back to toc](#toc)
+
+### Rufus- license <a name="license" />
+
+the license of Rufus could be found on https://rufus.ie/. 
+
+(1.) go to https://rufus.ie/, then press the [Hotkey](terms.md#hotkey) `CTRL+F`('F' means 'Find') <a name="hotkey-ctrl-f" /> 
+
+![IMG](https://www.jea123.tk/img/App-Rufus-License-1.png)
+
+(2.) type `license` in the bar illustrated below and you'll see:
+
+1. a `License` is selected & highlighted
+2. `1 of 3 matches`, which means there are three matches for your looking-for, and the `License` selected & highlighted is the 1st of them
+
+now Click the symbol of next-match (like an down arrow `\/`)
+
+![IMG](https://www.jea123.tk/img/App-Rufus-License-2.png)
+
+(3.) see what's happened?
+
+1. another `License` is selected & highlighted
+2. `2 of 3 matches`, which means now the `License` selected & highlighted is the 2nd of them
+
+now Click the symbol of next-match (like an down arrow `\/`)
+
+![IMG](https://www.jea123.tk/img/App-Rufus-License-2b.png)
+
+(4.) now see what?
+
+1. the 3rd `license` is selected & highlighted
+2. `3 of 3 matches`, which means now the `License` selected & highlighted is the 3rd of them
+
+now Click the symbol of next-match (like an down arrow `\/`)
+
+![IMG](https://www.jea123.tk/img/App-Rufus-License-2c.png)
+
+(5.) now what? it's cycled back to the 1st `License`
+
+![IMG](https://www.jea123.tk/img/App-Rufus-License-2d.png)
+
+(6.) in the end let's learn two useful [Option](terms.md#option)s:
+
+Check `Highlight All` (by Clicking the small square right left next to it)  
+see what's happened?
+
+![IMG](https://www.jea123.tk/img/App-Rufus-License-3.png)
+
+Check `Match Case` (by Clicking the small square right left next to it)  
+see what's happened? if you can't understand, here is the explanation:
+
+when `Match Case` is Checked, 'Find' becomes [Case-Sensative](terms.md#case-sensative); since the first two 'License'es are capitalized, they do ***NOT*** match
+
+![IMG](https://www.jea123.tk/img/App-Rufus-License-4.png)
 
 ## Rufus - Chapter 0: prerequisite
 
@@ -33,7 +86,7 @@ updated on 19th Nov 2022
 
 Download means [this](terms.md#download)
 
-1. launch a Browser
+1. launch a [Browser](terms.md#browser)
 2. access https://rufus.ie/
 3. Scroll down to the section of `Download`
 4. Click `Rufus 3.20`(as of 2022) to [Download](terms.md#download) <a name="version" />(here '3.20' is the [Version](terms.md#version) number)
@@ -43,7 +96,7 @@ Download means [this](terms.md#download)
 once done, the *`.exe`* [File](terms.md#file) (*`rufus-3.20.exe`*) should be under such a [Path](terms.md#path):  
 *`C:\Users\YOUR-USERNAME\Downloads\`*
 
-***NOTE***: if you only see *`rufus-3.20`*, that's probably because its [Extension](terms.md#extension) is hidden, and it could be shown by [Configuring Windows] (OS-Win10.md#cfg-fs)
+***NOTE***: if you only see *`rufus-3.20`*, that's probably because its [Extension](terms.md#extension) is hidden, and it could be shown by [Configuring Windows](OS-Win10.md#cfg-fs)
     
 <u>**e.g.**</u> your username is `BidenCurve`, then the [Path](terms.md#path) is:  
 *`C:\Users\BidenCurve\Downloads\`*
@@ -67,7 +120,7 @@ PS2: you may ask why *`\`* and *`/`* if you're inquisitive? Click [here](terms.m
 
 ## Rufus - Chapter 2: (for ***SECURITY***; optional) Verify the [Install](terms.md#install)er <a name="verify" />
 
-(1.) launch a Browser
+(1.) launch a [Browser](terms.md#browser)
 
 (2.) access https://rufus.ie/
 
@@ -86,7 +139,7 @@ PS2: you may ask why *`\`* and *`/`* if you're inquisitive? Click [here](terms.m
 
 ![IMG](https://www.jea123.tk/img/App-Rufus-Verify-1.png)
 
-(7.) on the pop-up Dialog (I call it `Dialog 1`), Click `Digital Signatures`, then Click the item with `sha256` in the `Signature list`, then Click `Details`
+(7.) on the pop-up Dialog (I call it `Dialog 1`), Click `Digital Signatures`, then Click the item with `sha256`(or `sha1`) in the `Signature list`, then Click `Details`
 
 ![IMG](https://www.jea123.tk/img/App-Rufus-Verify-2.png)
 
@@ -156,15 +209,15 @@ well, now let' start formally!
 
 ---
 
-(1.) `FLA_D_WIN` is already selected in the `Device` section
+(1.) `FLA_D_WIN` is already Selected in the `Device` section
 
 ![IMG](https://www.jea123.tk/img/App-Rufus-Run-1.png)
 
-**if not**, select it from the Dropdown List in the `Device` section. details of how:
+**if not**, Select it from the Dropdown List in the `Device` section. details of how:
 
 1. Click `\/` on the rightmost of the bar below `Device`. now you should see a Dropdown List of devices
-2. select our device: 
-    1. Move your mouse so that the mouse Cursor points at the device you are to select
+2. Select our device: 
+    1. Move your mouse so that the mouse Cursor points at the device you are to Select
     2. Click on it
 
 (2.) select, in the `Boot selection` section, the [File](terms.md#file) of the [OS](terms.md#os) [Install](terms.md#install)er (it's an *`.iso`* [File](terms.md#file)). details of how:
@@ -197,13 +250,13 @@ close the Dialog by Clicking `OK`
 (4) if your [PC](terms.md#pc) is too old, `GPT` should be adjust to `MBR` while `UEFI` should be adjust to `BIOS`. details of how:
 
 1. Click `\/` on the rightmost of the bar below `Partition scheme`. now you should see a Dropdown List of 2 items: `GPT` and `MBR`
-2. select `MBR`: 
+2. Select `MBR`: 
     1. Move your mouse so that the mouse Cursor points at `MBR`
     2. Click on it
 
 ![IMG](https://www.jea123.tk/img/App-Rufus-Run-4.png)
 
-now you can see `MBR` is selected, and `BIOS` is selected automatically accordingly
+now you can see `MBR` is Selected, and `BIOS` is Selected automatically accordingly
 
 ![IMG](https://www.jea123.tk/img/App-Rufus-Run-4MOD.png)
 
@@ -221,7 +274,7 @@ if out pops a Dialog like this, close it by Clicking `OK`
 
 ![IMG](https://www.jea123.tk/img/App-Rufus-Run-5b.png)
 
-if out pops a Dialog ***WARNING*** you, just make sure that you've selected the correct USB Flash Drive at step (1.) ready? then Click `OK`
+if out pops a Dialog ***WARNING*** you, just make sure that you've Selected the correct USB Flash Drive at step (1.) ready? then Click `OK`
 
 ![IMG](https://www.jea123.tk/img/App-Rufus-Run-5c.png)
 
