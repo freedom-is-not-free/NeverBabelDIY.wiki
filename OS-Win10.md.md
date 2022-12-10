@@ -82,7 +82,7 @@ nevertheless, in the case you already have bought a laptop with Windows 10 pre-[
 
 you can use Windows or GNU/Linux to Verify. here are the details:
 
-### Windows 10 - Verify using Windows + 7-Zip
+### Windows 10 - Verify by [Hash/Checksum](terms.md#hash), using Windows + 7-Zip <a name="verify-hash-win" />
 
 (1.) if you don't have 7-Zip yet, refer to [here](App-7-Zip.md)
 
@@ -127,7 +127,7 @@ then:
 
 ![IMG](https://www.jea123.tk/img/App-7-Zip-use-Verify-5.png)
 
-### Windows 10 - Verify using GNU/Linux
+### Windows 10 - Verify by [Hash/Checksum](terms.md#hash), using GNU/Linux <a name="verify-hash-lin" />
 
 (tbd)
 
@@ -183,7 +183,7 @@ then, just follow me step by step:
 
 ---
 
-(1.) **language** etc: select what you need, or simply leave it alone(<u>**e.g.**</u> your language is not in the list). then Click `Next`
+(1.) **language** etc: Select what you need, or simply leave it alone(<u>**e.g.**</u> your language is not in the list). then Click `Next`
 
 ![IMG](https://www.jea123.tk/img/OS-Win10-Install-01.png?)
 
@@ -197,7 +197,7 @@ if you see this, just wait.
 
 ![IMG](https://www.jea123.tk/img/OS-Win10-Install-02POST.png?)
 
-(3.) a list of possible **[Edition](#terms.md#edition)s** in the [Install](terms.md#install)er. select one [you've bought](#act-code)(you know, different [Edition](#terms.md#edition) are of different price) by Clicking that [Edition](#terms.md#edition). then Click `Next` <a name="edition"/>
+(3.) a list of possible **[Edition](terms.md#edition)s** in the [Install](terms.md#install)er. Select one [you've bought](#act-code)(you know, different [Edition](terms.md#edition) are of different price) by Clicking that [Edition](terms.md#edition). then Click `Next` <a name="edition"/>
 
 ![IMG](https://www.jea123.tk/img/OS-Win10-Install-03.png?)
 
@@ -219,7 +219,7 @@ if you see this, just wait.
 
 ***NOTE***: the [DISK](terms.md#disk) we've prepared hasn't been used yet. it will be used in the next step
 
-(6.) the sole item highlighted in blue is the **[DISK](terms.md#disk)** where our Windows 10 is to be [Install](terms.md#install)ed. and if there are multiple items, you need to select one of them to use. (***LAST WARNING***: ***ALL DATA*** ON THIS [DISK](terms.md#disk) WILL BE ***ERASED*** BY DOING SO; ***[BACKUP](BACKUP.md)*** WHAT YOU NEED NOW). ready? then Click `Next`
+(6.) the sole item highlighted in blue is the **[DISK](terms.md#disk)** where our Windows 10 is to be [Install](terms.md#install)ed. and if there are multiple items, you need to Select one of them to use. (***LAST WARNING***: ***ALL DATA*** ON THIS [DISK](terms.md#disk) WILL BE ***ERASED*** BY DOING SO; ***[BACKUP](BACKUP.md)*** WHAT YOU NEED NOW). ready? then Click `Next`
 
 ![IMG](https://www.jea123.tk/img/OS-Win10-Install-06.png?)
 
@@ -235,7 +235,7 @@ PS: I call it the main process because this is when Windows is Copied and [Insta
 
 ![IMG](https://www.jea123.tk/img/OS-Win10-Install-08PRE.png?)
 
-**region**: select what you need, or simply leave it alone(<u>**e.g.**</u> your region is not in the list). then Click `Yes`
+**region**: Select what you need, or simply leave it alone(<u>**e.g.**</u> your region is not in the list). then Click `Yes`
 
 ![IMG](https://www.jea123.tk/img/OS-Win10-Install-08.png?)
 
@@ -288,18 +288,18 @@ if you see this, click `Domain join instead` to create a **[Local/Offline Accoun
 
 ![IMG](https://www.jea123.tk/img/OS-Win10-Install-15.png?)
 
-(16.) select a **security question** from the Dropdown List. details of how:
+(16.) Select a **security question** from the Dropdown List. details of how:
 
 1. Click `\/` on the rightmost of the bar highlighted in blue with text `Security question (1 of 3)`. now you should see a Dropdown List of questions
-2. select a question: 
-    1. Move your mouse so that the mouse Cursor points at the question you are to select
+2. Select a question: 
+    1. Move your mouse so that the mouse Cursor points at the question you are to Select
     2. Click on it
 
 ![IMG](https://www.jea123.tk/img/OS-Win10-Install-16.png?)
 
 ![IMG](https://www.jea123.tk/img/OS-Win10-Install-16MOD.png?)
 
-if you've done nothing wrong, now the bar should display the question you've selected.  
+if you've done nothing wrong, now the bar should display the question you've Selected.  
 now type your answer to the question in the `Your answer` field (and remember the answer in case you forget your password). then Click `Next`
 
 ![IMG](https://www.jea123.tk/img/OS-Win10-Install-16MOD2.png?)
@@ -410,7 +410,7 @@ if any of them does ***NOT*** work properly, the first thing to do is to **[upda
 
 <a name="icon" />
 
-**audio**: Click the [Icon](#terms.md#icon) of the loudspeakers, then on the appearing volume scale, Click the small volume bar. normally, you will hear a sound, which indicates that audio is OK. then Click anywhere blank on [Desktop](terms.md#desktop) to disappear the volume scale
+**audio**: Click the [Icon](terms.md#icon) of the loudspeakers, then on the appearing volume scale, Click the small volume bar. normally, you will hear a sound, which indicates that audio is OK. then Click anywhere blank on [Desktop](terms.md#desktop) to disappear the volume scale
 
 ![IMG](https://www.jea123.tk/img/OS-Win10-Configure-Hardware-audio.png) 
 
@@ -429,8 +429,8 @@ if any of them does ***NOT*** work properly, the first thing to do is to **[upda
 (3.) (you might need to Scroll down first) adjust `Display resolution`. details of how:
 
 1. Click `\/` on the rightmost of the bar with the current [Resolution](terms.md#resolution) just below `Display resolution`. now you should see a Dropdown List of [Resolution](terms.md#resolution)s
-2. select a [Resolution](terms.md#resolution): 
-    1. Move your mouse so that the mouse Cursor points at the [Resolution](terms.md#resolution) you are to select
+2. Select a [Resolution](terms.md#resolution): 
+    1. Move your mouse so that the mouse Cursor points at the [Resolution](terms.md#resolution) you are to Select
     2. Click on it
 
 ![IMG](https://www.jea123.tk/img/OS-Win10-Configure-Hardware-video-Reso-3.png) 
@@ -484,11 +484,11 @@ then in the [Secondary Menu](terms.md#secondary-menu), Click `Show search icon`
 
 ![IMG](https://www.jea123.tk/img/OS-Win10-Configure-Taskbar-Search.png) 
 
-now the Search Box is gone and only the Search [Icon](#terms.md#icon) is here:
+now the Search Box is gone and only the Search [Icon](terms.md#icon) is here:
 
 ![IMG](https://www.jea123.tk/img/OS-Win10-Configure-Taskbar-SearchMOD.png) 
 
-(4.) [optional] hide the [Icon](#terms.md#icon) of `Task View` if you would rather use the [Hotkey](terms.md#hotkey) `WIN+TAB`: <a name="hotkey-at" />
+(4.) [optional] hide the [Icon](terms.md#icon) of `Task View` if you would rather use the [Hotkey](terms.md#hotkey) `WIN+TAB`: <a name="hotkey-at" />
 
 Right-Click anywhere blank on the [Taskbar](terms.md#taskbar),  
 then in the [Context Menu](terms.md#context-menu), Uncheck `Show Task View button` by Clicking it
@@ -501,7 +501,7 @@ now it's gone:
 
 (5.) [optional] [Unpin](terms.md#unpin) `Email` if you don't use Email Client app(s) much:
 
-Right-Click on the [Icon](#terms.md#icon) of Email,  
+Right-Click on the [Icon](terms.md#icon) of Email,  
 then in the [Context Menu](terms.md#context-menu), Click `Unpin from Taskbar` <a name="email" />
 
 ![IMG](https://www.jea123.tk/img/OS-Win10-Configure-Taskbar-Email.png) 
@@ -555,11 +555,13 @@ now that the [OS](terms.md#os) is [Install](terms.md#install)ed and [Configure](
 + otherwise go [Install](terms.md#install) [apps](Apps.md)
 + or you can try [GNU/Linux](OS-Deb10.md)
 + or you can even try [VM](terms.md#VM)
-+ or read troubelshoot and howto from below
++ or read troubelshoots and howtos from below
 
 tbd: Shortkey
 
-### howto shut-down/restart Windows 10 <a name="sd-r" />
+### Windows 10 - troubelshoots and howto-s
+
+#### Windows 10 - howto shut-down/restart the OS? <a name="sd-r" />
 
 (1.) Click the Windows logo on the bottom-left corner (a Shortcut is to press the [Hotkey](terms.md#hotkey) `WIN`) <a name="hotkey-win" />
 
@@ -577,13 +579,22 @@ tbd: Shortkey
 
 [back to toc](#toc)
 
-### howto adjust the Resolution of a Display in Windows 10 
+#### Windows 10 - howto know if my [PC](terms.md#pc) is 64-bit (x64) or 32-bit(x86)? <a name="6432" />  
+
+1. press the [Hotkey](terms.md#hotkey) `WIN+BREAK` <a name="hotkey-win-break" />
+2. on the pop-up Window, locate `System Type` and you'll know. <u>**e.g.**</u> the image below tells you that it's 64-bit (x64):
+
+![IMG](https://www.jea123.tk/img/OS-Win10-use-hw-cpu-6432.png)
+
+[back to toc](#toc)
+
+#### Windows 10 - howto adjust the Resolution of a Display?
 
 Click [here](#cfg-hw-v-r)
 
 [back to toc](#toc)
 
-### howto safely remove a USB Flash in Windows 10? <a name="safely-remove" />
+#### Windows 10 - howto safely remove a USB Flash? <a name="safely-remove" />
 
 there are multiple means to achieve this:
 
@@ -595,13 +606,13 @@ there are multiple means to achieve this:
 
 [back to toc](#toc)
 
-### howto make USB Flash Write fast again
+#### howto make USB Flash Write fast again
 
 https://blog.oxplot.com/make-usb-flash-write-fast-again
 
 [back to toc](#toc)
 
-### howto remove a Drive Letter in Windows 10
+#### Windows 10 - howto remove a Drive Letter?
 
 ***ADVANCED BEGINs*** (**ignore** this section if you're a beginner)
 
@@ -626,16 +637,16 @@ attributes volume clear hidden
 
 [back to toc](#toc)
 
-### troubleshoot (in Windows 10) `The specified path does not exist`
+#### Windows 10 - troubleshoot: `The specified path does not exist`
 
-#### symptom
+##### symptom
 
 you see `The specified path does not exist` on a pop-up Dialog when Double-Clicking an *`.exe`* [File](terms.md#file)
   
-#### solution
+##### solution
 
 probably, the *`.exe`* [File](terms.md#file) was [Execute](terms.md#execute)d Remotely, i.e., ***NOT*** on your Local Drive.  
-so [Copy](terms.md#cp) the *`.exe`* [File](terms.md#file) to a [Dir/Folder](terms.md#dir) in Local Drive and Double-Click the [Copied ](terms.md#cp) [File](terms.md#file]
+so [Copy](terms.md#cp) the *`.exe`* [File](terms.md#file) to a [Dir/Folder](terms.md#dir) in Local Drive and Double-Click the [Copied ](terms.md#cp) [File](terms.md#file)
 
 [back to toc](#toc)
 
