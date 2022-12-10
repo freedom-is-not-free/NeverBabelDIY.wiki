@@ -35,6 +35,12 @@ when you Open a File, it's either a Program or not:
 
 [back to toc](#toc)
 
+### Audio Player <a name="audio-player" />
+
+Audio Player: an app to listen to audio [File](#file)(s).  
+
+[back to toc](#toc)
+
 ### Browser <a name="browser" />
 
 Browser = Web Browser: an App to surf on Internet  
@@ -73,6 +79,7 @@ you can take CLI as "a black box" where you type Commands like `ls`
 a Command is:
 
 + an app name: like `firefox`
++ `sudo apt-get install firefox-esr`
 
 [back to toc](#toc)
 
@@ -110,6 +117,17 @@ for Copy/Cut/Paste File(s), SEE [basic File operations](App-WindowsExplorer.md#f
 [back to toc](#toc)
 
 ### Desktop <a name="desktop" />
+
+[back to toc](#toc)
+
+### Desktop Shortcut <a name="desktop-shortcut" />
+
+a Shortcut on Desktop
+
+<u>**e.g.**</u>:
+
++
++ 
 
 [back to toc](#toc)
 
@@ -180,6 +198,7 @@ a Software could have multiple Editions
 <u>**e.g.**</u>
 
 + [Windows](OS-Win10.md#edition)
++ [MPC-HC](App-MPC-HC.md#edition)
 
 [back to toc](#toc)
 
@@ -220,6 +239,12 @@ SEE [Extension](#extension)
 ### File Manager <a name="fm" />
 
 refer to [Windows Explorer](App-WindowsExplorer.md#fm)
+
+[back to toc](#toc)
+
+### File System <a name="fs" />
+
+the System of all Files
 
 [back to toc](#toc)
 
@@ -295,38 +320,45 @@ If two Files share the same Hash, they probably are the same File in practice; b
 
 a kind of Shortkey by pressing a combination of keys or just a key: press and then release all the keys at the same time (although accurately speaking, the 1st key is pressed about 0.1 second earlier)
 
-<u>**e.g.**</u> of a combination of keys:
+<u>**e.g.**</u>:
 
 + `CTRL+ALT+DEL`
 + `CTRL+ALT+F7`
 
++ (Windows only) `WIN`: to Open the Windows menu: <u>**e.g.**</u> [here](App-7-Zip.md#hotkey-win)
++ (Windows only) `WIN+BREAK`: to open the Window of `About` (the System): <u>**e.g.**</u> [here](App-OS-Win10.md#hotkey-win-break)
 + (Windows only) `WIN+R`: to open a Dialog to Execute a Command
 + (Windows only) `WIN+E`: to launch [Windows Explorer](App-WindowsExplorer.md) <u>**e.g.**</u> [here](OS-Win10.md#hotkey-we)
 
 + `ALT+TAB`: to switch between Window-s <u>**e.g.**</u> [here](OS-Win10.md#hotkey-at)
-+ `WIN+TAB`: to list all Window-s <u>**e.g.**</u> [here](OS-Win10.md#hotkey-at)
++ `WIN+TAB`: to list all Window-s <u>**e.g.
+**</u> [here](OS-Win10.md#hotkey-at)
 
-+ `WIN+M`: to minimun Desktop
++ `WIN+D` or `WIN+M`: to minimun all Windows-s to show Desktop: <u>**e.g.**</u> [here](OS-Win10.md#hotkey-win-m)
++ `F5`: to Delete: <u>**e.g.**</u> [here](App-WindowsExplorer.md#hotkey-f5) 
 
-+ `ALT+F4`: to close a Window/File
++ `ALT+F4`: to close a Window/File: <u>**e.g.**</u> [here](App-WindowsExplorer.md#hotkey-alt-f4)
 + `CTRL+W`: to close a Window/File
 
 + `CTRL+O`: to Open a Window/File
 + `CTRL+S`: to Save a Window/File
 
++ `ALT+LEFT-ARROW`: to go back <u>**e.g.**</u> [here](App-WindowsExplorer.md#hotkey-alt-left-arrow)
+
 + `CTRL+HOME`: to go to the beginning of a File
 + `CTRL+END`: to go to the end of a File
 
-+ `CTRL+F`: to Find //its CLI counterpart: [*grep*](How-to-use-grep.html) (tbd)
++ `CTRL+F`: to Find <u>**e.g.**</u> [here](App-Rufus.md#hotkey-ctrl-f) //its CLI counterpart: [*grep*](How-to-use-grep.html) (tbd)
 
-+ `CTRL+A`: to Select All
-+ `CTRL+C`: to Copy 
-+ `CTRL+X`: to Cut
-+ `CTRL+V`: to Paste 
++ `CTRL+A`: to select all:  <u>**e.g.**</u> [here](App-WindowsExplorer.md#hotkey-ctrl-a) 
 
-<u>**e.g.**</u> of just a key:
++ `CTRL+C`: to Copy: <u>**e.g.**</u> [here](App-WindowsExplorer.md#hotkey-ctrl-c) 
++ `CTRL+X`: to Cut: <u>**e.g.**</u> [here](App-WindowsExplorer.md#hotkey-ctrl-x) 
++ `CTRL+V`: to Paste: <u>**e.g.**</u> [here](App-WindowsExplorer.md#hotkey-ctrl-v) 
 
-+ (Windows only) `WIN`: to Open the Windows menu: <u>**e.g.**</u> [here](App-7-Zip.md#hotkey-win)
++ `CTRL+SHIFT+N`: to New a Dir/Folder: <u>**e.g.**</u> [here](App-WindowsExplorer.md#hotkey-ctrl-shift-n)
++ `F2`: to Rename: <u>**e.g.**</u> [here](App-WindowsExplorer.md#hotkey-f2)
++ `DELETE`: to Delete: <u>**e.g.**</u> [here](App-WindowsExplorer.md#hotkey-del) 
 
 VIDEO link of find, switching! (tbd)
 
@@ -350,7 +382,9 @@ Icon = an image representing a Program etc.
 
 <u>**e.g.**</u> 
 
-+ [the Icon for the System Volume in Windows](OS-Win10.md#icon)
++ [the Icon of the System Volume in Windows](OS-Win10.md#icon)
++ [the Icon of Windows Explorer](App-WindowsExplorer.md#icon)
+
 
 [back to toc](#toc)
 
@@ -424,6 +458,12 @@ PS: I invented the ages names myself, so they're not conventional names.
 Local Files means [File](#file)s on your [PC](#pc)
 
 opposite of Remote Files
+
+[back to toc](#toc)
+
+### Install Path <a name="install-path" />
+
+the Path where the main Installed Files will be in
 
 [back to toc](#toc)
 
@@ -598,6 +638,18 @@ PC = Personal Computer, ***NOT*** Political Correctness
 
 [back to toc](#toc)
 
+### PDF <a name="pdf" />
+
+PDF is a File Format of eBooks.  
+PDF Files ends with the Extension *`.pdf`*
+
+[back to toc](#toc)
+
+### PDF Viewer <a name="pdf-viewer" />
+
+PDF Viewer: an app to view, or read, PDF Files.  
+
+[back to toc](#toc)
 ### Performance <a name="performance" />
 
 Performance means whether a computer or a software is running fast or slow
@@ -611,6 +663,7 @@ a kind of Shortcut
 <u>**e.g.**</u>
 
 + [the Pinned Email Icon](OS-Win10.md#email)
++ [Pin Everything](App-Everything.md#pin)/[Unpin Everything](App-Everything.md#unpin)
 
 [back to toc](#toc)
 
@@ -640,6 +693,16 @@ we use Softwares. however, where do Softwares come from? from Programming
 
 [back to toc](#toc)
 
+### Progress Bar <a name="progress-bar" />
+
+Progress Bar: a bar indicating the progress of sth. like an Installation
+
+<u>*e.g.***</u>
+
++ [a Progress Bar in the Installation of foobar2000](App-foobar2000.md#prog-bar)
+
+[back to toc](#toc)
+
 ### Remote File <a name="remote-file" />
 
 Remote Files means [File](#file)s ***NOT*** on your [PC](#pc)
@@ -648,9 +711,38 @@ opposite of Local Files
 
 [back to toc](#toc)
 
+### Removable Storage <a name="r-s" />
+
+Storage that could be easily plugged and unplugged, like a USB Flash Drive
+
+[back to toc](#toc)
+
+### Resolution <a name="resolution" />
+
+Resolution = a Grid which divides the rectangular screen of a display
+
+<u>*e.g.***</u>
+
++ 640 * 480
++ 800 * 600
++ 1024 * 768
++ 1280 * 720
++ 1280 * 960
++ 1280 * 1024
++ 1920 * 1080
++ 3840 * 2160
+
+[back to toc](#toc)
+
 ### Run/Runnable <a name="run" />
 
 Run: if we launch a Software, that Software is called to be 'Running' now, and it doesn't stop Running until exits.
+
+[back to toc](#toc)
+
+### Saved <a name="save" />
+
+SEE [File](#file)
 
 [back to toc](#toc)
 
@@ -729,6 +821,7 @@ some may argue that they can be touched, but technically it's the screen that is
 <u>**examples of Tab**</u>:
 
 + [Tab in 7-Zip](App-7-Zip.md#tab)
++ [Tab in Firefox](App-Firefox.md#tab)
 
 ### Task <a name="task" />
 
@@ -743,6 +836,19 @@ roughly means Process (img: (tbd)
 ### Taskbar <a name="taskbar" />
 
 Taskbar is the bottom bar on the Desktop of Windows. it's called 'Taskbar' because it's where the Icons of Tasks(Running Programs) stay. 
+
+[back to toc](#toc)
+
+### Text Editor <a name="text-editor" />
+
+Text Editor: an app that is able to modify [Text File](#text-file)s
+
+[back to toc](#toc)
+
+### Text File <a name="text-file" />
+
+Text File is a File Format.  
+Text Files usually ends with the Extension *`.txt`*, *`.text`*, or without any Extension
 
 [back to toc](#toc)
 
@@ -764,6 +870,12 @@ SEE [Pin](#pin)
 
 [back to toc](#toc)
 
+### Unsaved Files <a name="unsaved" />
+
+SEE [File](#file)
+
+[back to toc](#toc)
+
 ### Upload <a name="upload" />
 
 Upload simply means to Copy File(s) from the computer you're using to another one via network
@@ -779,9 +891,21 @@ it usually starts from 1 or 1.0 or 0.1 or 0.0.1, etc, then goes up
 
 [back to toc](#toc)
 
+### Video Player <a name="video-player" />
+
+Video Player: an app to watch video [File](#file)(s).  
+
+[back to toc](#toc)
+
 ### VM <a name="vm" />
 
 VM = Virtual Machine
+
+### Webpage <a name="webpage" />
+
+<u>**e.g.**</u>:
+
++ [a Webpage on the Website of foobar2000](App-foobar2000.md#webpage)
 
 [back to toc](#toc)
 
@@ -802,19 +926,15 @@ VM = Virtual Machine
 * Bug
 * Built-in = pre-Install
 * Burn
-* Button
 
 * Certificate
-* CHM
 * Client
 * Cloud
 * Control Panel
 * Convert
 * Converter
 
-* Desktop
 * Dialog
-* DjVu
 * DNS
 * DoH
 * Domain
@@ -844,20 +964,16 @@ VM = Virtual Machine
 
 * IDE
 * IM
-* Image
 * Integrated
 * IP
-* ISO
 
 * Job
 
-* Local
 * Login
 
 * Markdown
 * Memory
 
-* Network Adapter
 * NFO
 
 * Offline/Standalone/Full
@@ -866,7 +982,6 @@ VM = Virtual Machine
 * OS-Burner
 
 * Package
-* PDF
 * Physical Machine
 * Progress-bar
 * Proxy
@@ -874,8 +989,6 @@ VM = Virtual Machine
 * RAM
 * Resolve # about DNS
 
-* Screencast
-* Screenshot
 * Server
 * Shared Directory
 * Shard Folder //VM or LAN?
@@ -892,10 +1005,6 @@ VM = Virtual Machine
 * Text Editor
 * Toolbar
 
-
-* Viewer
-
-* Webpage
 * Webserver
 * Wiki
 * Window
