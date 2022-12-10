@@ -30,7 +30,7 @@ updated on 19th Nov 2022
 
 Download means [this](terms.md#download)
 
-1. launch a Browser
+1. launch a [Browser](terms.md#browser)
 2. go to https://www.bitvise.com/ssh-client-download
 3. Click `Bitvise SSH Client installer`
 
@@ -41,7 +41,7 @@ PS: it's suggested by [Putty](https://www.putty.org/). you can verify that yours
 once done, the *`.exe`* [File](terms.md#file) (*`BvSshClient-Inst.exe`*) should be under such a [Path](terms.md#path):  
 *`C:\Users\YOUR-USERNAME\Downloads\`*
 
-***NOTE***: if you only see *`BvSshClient-Inst`*, that's probably because its [Extension](terms.md#extension) is hidden, and it could be shown by [Configuring Windows] (OS-Win10.md#cfg-fs)
+***NOTE***: if you only see *`BvSshClient-Inst`*, that's probably because its [Extension](terms.md#extension) is hidden, and it could be shown by [Configuring Windows](OS-Win10.md#cfg-fs)
 
 <u>**e.g.**</u> your username is `FirefoxSendWasRuinedByPeopleWithoutHonor`, then the [Path](terms.md#path) is:  
 *`C:\Users\FirefoxSendWasRuinedByPeopleWithoutHonor\Downloads\`*
@@ -85,7 +85,7 @@ if out pops a Dialog titled `User Account Control`, just Click `Yes` (refer to [
 
 ---
 
-(2.) Check `I agree`
+(2.) **license**: just Check `I agree`
 
 ![IMG](https://www.jea123.tk/img/App-Bitvise-SSH-Client-Install-2.png)
 
@@ -114,7 +114,7 @@ as Bitvise SSH Client has launched automatically, let's just start
 (1.) change `Initial Method` from `none` to `password`. details of how:
 
 1. Click `\/` on the rightmost of the bar with text `none` next to `Initial Method`. now you should see a Dropdown List
-2. select the item of `password`:
+2. Select the item of `password`:
     1. Move your mouse so that the mouse Cursor points at `password`
     2. Click on it
 
