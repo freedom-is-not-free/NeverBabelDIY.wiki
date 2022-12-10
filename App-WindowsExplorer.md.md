@@ -14,6 +14,8 @@ updated on 19th Nov 2022
 
 Windows Explorer = Windows File Explorer = Explorer (in Windows) = File Explorer (in Windows)
 
+BTW: actually, a [Browser](terms.md#browser) can work as a [File System](terms.md#fs) Viewer too, but it can't do much about [File Management](terms.md#fm)
+
 [back to toc](#toc)
 
 ## Windows Explorer - Chapter 0: prerequisite
@@ -282,4 +284,13 @@ you can see that unlike [Copy](terms.md#cp), [Cut](terms.md#cp) will cause the B
 
 #### (12.) Delete *`FS`* if you don't need it any more
 
+[back to toc](#toc)
 
+### Windows Explorer - exit <a name="exit" />
+
+any means of the following is OK:
+
++ press the [Hotkey](terms.md#hotkey) `ALT+F4` <a name="hotkey-alt-f4" />
++ Click the cross on the top-right corner
+
+[back to toc](#toc)
