@@ -10,9 +10,10 @@ updated on 19th Nov 2022
 
 ## MPC-HC - preface
 
-**MPC-HC** is a [Video Player](terms.md#video-player) that could also be used as an [Audio Player](terms.md#audio-player); however, if you listen to audio [File](terms.md#file)(s) more that just occasionaly, use a specific [Audio Player](terms.md#audio-player) like [Foobar 2000](tbd) is more recommended.
+**MPC-HC** is a [Video Player](terms.md#video-player) that could also be used as an [Audio Player](terms.md#audio-player)  
+(however, if you listen to audio [File](terms.md#file)(s) more that just occasionaly, use a specific [Audio Player](terms.md#audio-player) like [Foobar 2000](tbd) is more recommended.)
 
-**pros**: [FOSS](terms.md#foss)(https://github.com/mpc-hc/mpc-hc; use the [Hotkey](terms.md#hotkey) `CTRL+F` to find out its license (refer to [Find license of Rufus](App-Rufus.md#license))), powerful, stable, easy of use, lightweigh as a [Video Player](terms.md#video-player)(17.8MB as of 2022, [Version](terms.md#version) 1.9.24)  
+**pros**: [FOSS](terms.md#foss)(use the [Hotkey](terms.md#hotkey) `CTRL+F` to find out its license on https://github.com/mpc-hc/mpc-hc (refer to [Find license of Rufus](App-Rufus.md#license))), powerful, stable, easy of use, lightweigh as a [Video Player](terms.md#video-player)(17.8MB as of 2022, [Version](terms.md#version) 1.9.24)  
 **cons**: only under Windows  
 
 **official Website**: https://mpc-hc.org
@@ -36,7 +37,7 @@ Download means [this](terms.md#download)
 
 (2.) go to https://github.com/clsid2/mpc-hc/releases/
 
-(3.) you can see the current stable [Version](terms.md#version) like `1.9.24`
+(3.) you can see the latest stable [Version](terms.md#version) like `1.9.24`
 
 ![IMG](https://www.jea123.tk/img/App-MPC-HC-DL-1.png)
 
@@ -51,7 +52,7 @@ Download means [this](terms.md#download)
 alternate of this step: (less likely)if your [PC](terms.md#pc) is 32-bit, Click ` MPC-HC.1.9.24.x86.exe `
 
 but how do I know if my [PC](terms.md#pc) is 64-bit or 32-bit?  
-Click [here](OS-Win10.md#6432) if you're using Windows
+Click [here](OS-Win10.md#6432) if you're using Windows (tbd: linux)
 
 ![IMG](https://www.jea123.tk/img/App-MPC-HC-DL-1bMOD.png)
 
@@ -76,9 +77,9 @@ PS2: you may ask why *`\`* and *`/`* if you're inquisitive? Click [here](terms.m
 
 ---
 
-***NOTE***: 
+***NOTE***: <a name="edition" />
 
-(1.) the above is ***NOT*** official but is once recommended by the official after the official stopped developing new [Version](terms.md#version)s: 
+(1.) the above is ***NOT*** the official [Edition](terms.md#edition) but is once recommended by the official after the official stopped developing new [Version](terms.md#version)s: 
 ![IMG](https://www.jea123.tk/img/App-MPC-HC-DL-3.png)
 
 (2.) the last official [Version](terms.md#version) is 1.7.13: https://github.com/mpc-hc/mpc-hc/releases/tag/1.7.13 ![IMG](https://www.jea123.tk/img/App-MPC-HC-DL-2.png)
@@ -91,9 +92,9 @@ PS2: you may ask why *`\`* and *`/`* if you're inquisitive? Click [here](terms.m
 
 ## MPC-HC - Chapter 2: (for ***SECURITY***; optional) Verify the [Install](terms.md#install)er <a name="verify" />
 
-(for official [Version](terms.md#version)s) refer to [Verify Rufus](App-Rufus.md#verify), only this time it's `Fotis Zafiropoulos`(refer to https://mpc-hc.org/2013/02/25/binaries-are-signed/) rather than `Akeo Consulting`
+(for official [Edition](terms.md#edition)) refer to [Verify Rufus](App-Rufus.md#verify), only this time it's `Fotis Zafiropoulos`(refer to https://mpc-hc.org/2013/02/25/binaries-are-signed/) rather than `Akeo Consulting`
 
-(for non-official [Version](terms.md#version)s) https://www.virustotal.com/
+(for non-official [Edition](terms.md#edition)) https://www.virustotal.com/
 
 [back to toc](#toc)
 
@@ -115,7 +116,7 @@ if out pops a Dialog titled `User Account Control`, just Click `Yes`
 
 ---
 
-(2.) **language**: select what you need, or simply leave it alone(<u>**e.g.**</u> your language is not in the list). then Click `OK`
+(2.) **language**: Select what you need, or simply leave it alone(<u>**e.g.**</u> your language is not in the list). then Click `OK`
 
 ![IMG](https://www.jea123.tk/img/App-MPC-HC-Install-2.png)
 
@@ -165,7 +166,7 @@ needn't change, usually. just Click `Next`
 
 ![IMG](https://www.jea123.tk/img/App-MPC-HC-Install-11.png)
 
-(11.) for convenience, you could [Pin](terms.md#pin) MPC-HC. refer to [Pin Everything](App-Everything.md#pin) to learn how
+(11.) [Pin](terms.md#pin) MPC-HC. refer to [Pin Everything](App-Everything.md#pin) to learn how
 
 [back to toc](#toc)
 
