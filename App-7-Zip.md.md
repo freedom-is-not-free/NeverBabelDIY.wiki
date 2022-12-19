@@ -19,7 +19,7 @@ also it could be used to split a big [File](terms.md#file) to smaller ones: <u>*
 
 **official Website**: https://7-zip.org
 
-BTW: actually, [Windows Explorer](App-WindowsExplorer.md) can [Pack/Unpack](terms.md#pack) *`.zip`* [File](terms.md#file)s too, so you needn't 7-Zip if you only deal with simple *`.zip`* [File](terms.md#file)s 
+BTW: actually, by default [Windows Explorer](App-WindowsExplorer.md) can [Pack/Unpack](terms.md#pack) *`.zip`* [File](terms.md#file)s too, so you needn't 7-Zip if you only deal with simple *`.zip`* [File](terms.md#file)s 
 
 [back to toc](#toc)
 
@@ -35,7 +35,7 @@ BTW: actually, [Windows Explorer](App-WindowsExplorer.md) can [Pack/Unpack](term
 Download means [this](terms.md#download)
 
 1. launch a [Browser](terms.md#browser)
-2. go to https://7-zip.org/
+2. go to https://7-zip.org/ (either by Clicking it or by typing `https://7-zip.org/` in the [Address-Bar](terms.md#address-bar) then pressing `ENTER`)
 3. (more likely)if your [PC](terms.md#pc) is 64-bit, Click `Download` which is on the same row as `64-bit x64`
 
 alternate of this step: (less likely)if your [PC](terms.md#pc) is 32-bit, Click `Download` which is on the same row as `32-bit x86` 
@@ -53,14 +53,14 @@ once done, the *`.exe`* [File](terms.md#file) (*`7z2201-x64.exe`* or *`7z2201.ex
 <u>**e.g.**</u> your username is `AntrimCounty`, then the [Path](terms.md#path) is:  
 *`C:\Users\AntrimCounty\Downloads\`*
 
-PS: *`\`* is the [Path Separator](terms.md#path-separator) in Windows
+PS: *`\`* is the [Path-Separator](terms.md#path-separator) in Windows
    
 ---
 
 by the way, if you're using GNU/Linux to [Download](terms.md#download), then the *`.exe`* [File](terms.md#file) should be under such a [Path](terms.md#path):  
 *`/home/YOUR-USERNAME/Downloads/`*
 
-PS: *`/`* is the [Path Separator](terms.md#path-separator) in GNU/Linux
+PS: *`/`* is the [Path-Separator](terms.md#path-separator) in GNU/Linux
 
 PS2: you may ask why *`\`* and *`/`* if you're inquisitive? Click [here](terms.md#path-separator)
 
@@ -76,7 +76,7 @@ https://www.virustotal.com/
 
 ## 7-Zip - Chapter 3: [Install](terms.md#install) 
 
-(1.) launch the [Install](terms.md#install)er of 7-Zip. details of how:
+(1.) launch the [Install](terms.md#install)er. details of how:
 
 1. launch [Windows Explorer](App-WindowsExplorer.md#launch)(a Shortcut is to press the [Hotkey](terms.md#hotkey) `WIN+E`)
 2. navigate to the *`.exe`* [File](terms.md#file)(*`7z2201-x64.exe`* or *`7z2201.exe`*) [Download](terms.md#download)ed by Clicking `Downloads` on the left panel of [Windows Explorer](App-WindowsExplorer.md)
@@ -92,7 +92,7 @@ if out pops a Dialog titled `User Account Control`, just Click `Yes`
 
 ---
 
-(2.) **[Install Path](terms.md#install-path)**: needn't change, usually. just Click `Install`
+(2.) **[Install-Path](terms.md#install-path)**: needn't change, usually. just Click `Install`
 
 ![IMG](https://www.jea123.tk/img/App-7-Zip-Install-2.png)
 
@@ -114,11 +114,11 @@ then on the Windows menu that appears, Click `7-Zip`
 
 ![IMG](https://www.jea123.tk/img/App-7-Zip-Configure-2.png)
 
-(3.) now you should see the [Main Window](terms.md#mw) of 7-Zip <a name="mw" />
+(3.) now you should see the [Main-Window](terms.md#mw) of 7-Zip <a name="mw" />
 
 ![IMG](https://www.jea123.tk/img/App-7-Zip-Configure-3.png)
 
-(4.) on the [Main Menu](terms.md#mm) of 7-Zip, Click `Tools`, then on the [Secondary Menu](terms.md#secondary-menu), Click `Options...` <a name="mm" />
+(4.) on the [Main-Menu](terms.md#mm) of 7-Zip, Click `Tools`, then on the [Secondary Menu](terms.md#secondary-menu), Click `Options...` <a name="mm" />
 
 ![IMG](https://www.jea123.tk/img/App-7-Zip-Configure-4.png)
 
@@ -126,7 +126,7 @@ then on the Windows menu that appears, Click `7-Zip`
 
 ![IMG](https://www.jea123.tk/img/App-7-Zip-Configure-5.png)
 
-(6.) see the effect? this means [File Type](terms.md#file-type)s like *`.zip`*, *`.rar`*, *`.7z`*, *`.tar`*, *`.iso`* ... etc. are [Associate](terms.md#associate)d with 7-Zip now.
+(6.) see the effect? this means [File-Type](terms.md#file-type)s like *`.zip`*, *`.rar`*, *`.7z`*, *`.tar`*, *`.iso`* ... etc. are [Associate](terms.md#associate)d with 7-Zip now.
 
 close the Dialog by Clicking `OK` on it
 
@@ -138,19 +138,9 @@ close the Dialog by Clicking `OK` on it
 
 [back to toc](#toc)
 
-7-Zip is usually used via [Context Menu](terms.md#context-menu)
+7-Zip is usually used via [Context-Menu](terms.md#context-menu)
 
-below: tbd 
- also: notepad: tbd
- also: review WindowsExplorer
 
-also: terms.md
-
-search 'tbd'
-
-those in notes
-
-ilovexjp.pages.dev 
 
 Double click the Extracted Folder to go inside it
 Double click the *.exe* File e.g. *SumatraPDF-3.2-64.exe* to launch the App
@@ -174,7 +164,7 @@ if you're ***NOT*** familar with basic File Operations, please refer to [here](A
 
 1. on Desktop, select both *`my-app`* and *`my-app2`*
 2. Right-Click on them
-3. on the pop-up [Context Menu](terms.md#context-menu), click `7-Zip` -> `Add to "Desktop.zip"` // or if you prefer the *.7z* Format, choose `Add to "Desktop.7z"`, which is smaller in File Size but **not** as popular as the *.zip* Format
+3. on the pop-up [Context-Menu](terms.md#context-menu), click `7-Zip` -> `Add to "Desktop.zip"` // or if you prefer the *.7z* Format, choose `Add to "Desktop.7z"`, which is smaller in File Size but **not** as popular as the *.zip* Format
 4. select and Delete *`my-app`* and *`my-app2`*. Click `Yes` to confirm if asked by a pop-up Dialog.
 
 now you can see *`Desktop.zip`* on Desktop
@@ -188,7 +178,7 @@ now you can see *`Desktop.zip`* on Desktop
 ### Unpack *`Desktop.zip`*, which was generated at the previous-previous step; then Delete the Unpacked Dir
 
 1. Right-Click on *`Desktop.zip`*
-2. on the pop-up [Context Menu](terms.md#context-menu), click `7-Zip` -> `Extract to "Desktop\"`
+2. on the pop-up [Context-Menu](terms.md#context-menu), click `7-Zip` -> `Extract to "Desktop\"`
 3. see *`Desktop`*?
     * Open *Desktop* to have a look. See *my-app* and *my-app2*? close *`Desktop`*
 4. select and Delete *`Desktop`*. Click `Yes` to confirm if asked by a pop-up Dialog.
@@ -196,7 +186,7 @@ now you can see *`Desktop.zip`* on Desktop
 ### V. Unpack *`Desktop.zip`*, which was generated at previous-previous-previous step, the 2nd means, and Delete the Unpacked Files
 
 1. Right-Click on *`Desktop.zip`*
-2. on the pop-up [Context Menu](terms.md#context-menu), click `7-Zip` -> `Extract Here`
+2. on the pop-up [Context-Menu](terms.md#context-menu), click `7-Zip` -> `Extract Here`
 3. See *`my-app`* and *`my-app2`*?
 4. select and Delete *`my-app`* and *`my-app2`*. Click `Yes` to confirm if asked by a pop-up Dialog.
 
@@ -210,7 +200,7 @@ Prerequisite: See [I. Prepare](#prepare)
 
 1. On Desktop, select both *my-app* and *my-app2*
 2. Right click on them
-3. On the pop-out Context Menu, click `7-Zip` -> `Add to archive...`
+3. On the pop-out Context-Menu, click `7-Zip` -> `Add to archive...`
 4. In the pop-up Dialog, below `Encryption`, you'll see `Enter password:` with a long bar below. Type in your password, e.g. `111111`. Then retype the password in the long bar below `Reenter password:`
 5. Check `Encrypt file names` if you like. But what does it mean? It means if unchecked, you can still see the File name although the File itself is Encrypted. We'll see it later.
 6. If you prefer the *.zip* Format, which is bigger in File Size than the defautl *.7z* Format but is the most popular Pack/Unpack Format, click the triangle right to `Archive format:`, then select `zip` in the dropdown list.
